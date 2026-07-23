@@ -276,15 +276,57 @@ html[data-theme="dark"] .btn-project-link:hover {
   border-color: #3b82f6 !important;
 }
 
-/* Footer CTA Card Buttons (Always High Contrast White Text) */
-.footer-cta-card .btn-cta-outline,
-.footer-cta-card .btn-cta-outline span,
-.footer-cta-card .btn-cta-outline i {
-  color: #ffffff !important;
+/* Footer CTA Card Buttons (Strict High Contrast in Both Light & Dark Themes) */
+.footer-cta-card .btn-cta-primary,
+.footer-cta-card .btn-cta-primary span,
+.footer-cta-card .btn-cta-primary i,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary span,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary i,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary span,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary i {
+  background-color: #ffffff !important;
+  color: #0f172a !important;
 }
 
+.footer-cta-card .btn-cta-primary:hover,
+.footer-cta-card .btn-cta-primary:hover span,
+.footer-cta-card .btn-cta-primary:hover i,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary:hover,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary:hover span,
+html[data-theme="dark"] .footer-cta-card .btn-cta-primary:hover i,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary:hover,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary:hover span,
+html[data-theme="light"] .footer-cta-card .btn-cta-primary:hover i {
+  background-color: #f1f5f9 !important;
+  color: #2563eb !important;
+}
+
+.footer-cta-card .btn-cta-outline,
+.footer-cta-card .btn-cta-outline span,
+.footer-cta-card .btn-cta-outline i,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline span,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline i,
 html[data-theme="light"] .footer-cta-card .btn-cta-outline,
 html[data-theme="light"] .footer-cta-card .btn-cta-outline span,
 html[data-theme="light"] .footer-cta-card .btn-cta-outline i {
+  background-color: rgba(255, 255, 255, 0.15) !important;
   color: #ffffff !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.footer-cta-card .btn-cta-outline:hover,
+.footer-cta-card .btn-cta-outline:hover span,
+.footer-cta-card .btn-cta-outline:hover i,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline:hover,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline:hover span,
+html[data-theme="dark"] .footer-cta-card .btn-cta-outline:hover i,
+html[data-theme="light"] .footer-cta-card .btn-cta-outline:hover,
+html[data-theme="light"] .footer-cta-card .btn-cta-outline:hover span,
+html[data-theme="light"] .footer-cta-card .btn-cta-outline:hover i {
+  background-color: rgba(255, 255, 255, 0.3) !important;
+  color: #ffffff !important;
+  border-color: #ffffff !important;
 }
