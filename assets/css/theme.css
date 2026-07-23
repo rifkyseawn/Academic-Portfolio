@@ -484,8 +484,42 @@ html[data-theme="dark"] .navbar-toggler-icon{
 .clickable{
   pointer-events: none;            /* area kartu tidak menerima klik */
   cursor: default;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+.clickable:hover {
+  transform: translateY(-2px);
 }
 .clickable a,
 .clickable button{
   pointer-events: auto;            /* link/tombol tetap aktif */
 }
+
+/* Surface Cards & Skill Boxes */
+.surface-card {
+  background: var(--surface);
+  border: 1px solid var(--border) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.surface-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+/* Academic & Work Experience Timeline Blocks */
+.academic-block {
+  position: relative;
+  padding-left: 20px;
+  border-left: 3px solid var(--border);
+  margin-bottom: 1.5rem;
+  transition: border-color 0.2s ease;
+}
+.academic-block:hover {
+  border-left-color: #3b82f6;
+}
+.academic-name {
+  font-weight: 600;
+  color: var(--head);
+}
+
