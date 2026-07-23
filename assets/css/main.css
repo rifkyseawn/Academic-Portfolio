@@ -249,10 +249,10 @@
   flex-direction: column;
   justify-content: space-between;
   padding: 28px;
-  border-radius: 18px;
+  border-radius: 20px;
   background: var(--bg-surface);
   border: 1px solid var(--border-glass);
-  transition: all 0.3s ease;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .project-card:hover {
@@ -261,31 +261,72 @@
   box-shadow: var(--shadow-lg), var(--shadow-glow);
 }
 
+.project-card-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
 .project-title {
-  font-size: 1.25rem;
+  font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 12px;
+  line-height: 1.35;
 }
 
 .project-desc {
   font-size: 0.92rem;
   color: var(--text-muted);
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   line-height: 1.6;
+  flex-grow: 1;
+}
+
+.project-tech-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  align-items: center;
+}
+
+.tech-pill {
+  font-size: 0.78rem;
+  font-weight: 600;
+  height: 28px;
+  padding: 0 12px;
+  border-radius: 20px;
+  background: var(--chip-bg);
+  color: var(--chip-text) !important;
+  border: 1px solid var(--chip-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.tech-pill:hover {
+  border-color: var(--accent-primary);
+  transform: translateY(-1px);
 }
 
 .project-actions {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
+  gap: 10px;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-glass);
+  margin-top: auto;
 }
 
 .btn-project-link {
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 600;
-  padding: 6px 14px;
-  border-radius: 8px;
+  padding: 8px 16px;
+  border-radius: 10px;
   background: var(--bg-surface-elevated);
   color: var(--text-main) !important;
   border: 1px solid var(--border-subtle);
@@ -300,6 +341,7 @@
   background: var(--accent-primary);
   color: #ffffff !important;
   border-color: var(--accent-primary);
+  transform: translateY(-1px);
 }
 
 /* Leadership & Impact Cards */
@@ -320,10 +362,17 @@
 /* Skills Matrix */
 .skill-category-card {
   padding: 24px;
-  border-radius: 16px;
+  border-radius: 18px;
   background: var(--bg-surface);
   border: 1px solid var(--border-glass);
   height: 100%;
+  transition: all 0.3s ease;
+}
+
+.skill-category-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-primary);
+  box-shadow: var(--shadow-md);
 }
 
 .skill-category-title {
