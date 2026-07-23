@@ -307,13 +307,13 @@
       </div>
 
       <div class="row g-4">
-        <!-- Project 1 -->
+        <!-- Project 1: Safety-Critical Text -->
         <div class="col-md-6 col-lg-4">
           <div class="project-card glass-card">
             <div>
               <h3 class="project-title" data-en="🛡️ Multi-Task Learning for Safety-Critical Text" data-id="🛡️ Multi-Task Learning untuk Teks Kritis Keamanan" data-ja="🛡️ 安全関連テキスト分類のマルチタスク学習">🛡️ Multi-Task Learning for Safety-Critical Text</h3>
-              <p class="project-desc" data-en="Calibrated multi-task NLP model (shared encoder) classifying emotion, GBV, and hate speech across 30,000+ tweets. Temperature & isotonic scaling achieved <10% error at ~90% prediction coverage." data-id="Model NLP multi-task terkalibrasi (shared encoder) untuk klasifikasi emosi, GBV, dan hate speech di 30.000+ tweet. Temperature & isotonic scaling mencapai error <10% pada cakupan prediksi ~90%." data-ja="3万件以上のツイートを対象に感情・GBV・ヘイトスピーチを分類する較正済みマルチタスクNLPモデル。温度法とアイソトニック較正で〜90%のカバレッジ時にエラー10%未満を達成。">
-                Calibrated multi-task NLP model (shared encoder) classifying emotion, GBV, and hate speech across 30,000+ tweets. Temperature & isotonic scaling achieved &lt;10% error at ~90% prediction coverage.
+              <p class="project-desc" data-en="Built a calibrated multi-task model for emotion, GBV, and hate/offense across 30,000+ tweets using a shared encoder and stratified subsets. Applied temperature and isotonic scaling to reduce low-confidence errors, enabling abstention with <10% error at ~90% coverage." data-id="Membangun model multi-task terkalibrasi untuk emosi, GBV, dan hate/offense di 30.000+ tweet menggunakan shared encoder. Menerapkan temperature & isotonic scaling untuk mengurangi error dengan error <10% pada cakupan ~90%." data-ja="3万件以上のツイートを対象に感情・GBV・ヘイト/攻撃を分類する較正済みマルチタスクモデル。温度法とアイソトニック較正で90%カバレッジ時にエラー10%未満を達成。">
+                Built a calibrated multi-task model for emotion, GBV, and hate/offense across 30,000+ tweets using a shared encoder and stratified subsets. Applied temperature and isotonic scaling to reduce low-confidence errors, enabling abstention with &lt;10% error at ~90% coverage.
               </p>
               <div class="d-flex flex-wrap gap-1 mb-3">
                 <span class="tech-pill">PyTorch</span>
@@ -333,18 +333,18 @@
           </div>
         </div>
 
-        <!-- Project 2 -->
+        <!-- Project 2: RAM-Safe FLAN-T5 -->
         <div class="col-md-6 col-lg-4">
           <div class="project-card glass-card">
             <div>
-              <h3 class="project-title" data-en="🧾 RAM-Safe Dialogue Summarization with FLAN-T5" data-id="🧾 Ringkasan Dialog RAM-Safe dengan FLAN-T5" data-ja="🧾 FLAN-T5 による RAM セーフな対話要約">🧾 RAM-Safe Dialogue Summarization with FLAN-T5</h3>
-              <p class="project-desc" data-en="Fine-tuned FLAN-T5 Small on 13,460 dialogues with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3/19.7/38.2 with entailment checks in &lt;1.3 GB memory deployment." data-id="Mentuning FLAN-T5 Small pada 13.460 dialog dengan prefixing instruksi dan safe batching, mencapai ROUGE-1/2/L sebesar 41.3/19.7/38.2 dengan pengujian fakta di memori &lt;1.3 GB." data-ja="13,460件の対話データでFLAN-T5 Smallをファインチューニング。1.3 GB未満のメモリ消費でROUGE-1/2/L (41.3/19.7/38.2) と事実性チェックを実現。">
-                Fine-tuned FLAN-T5 Small on 13,460 dialogues with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3/19.7/38.2 with entailment checks in &lt;1.3 GB memory deployment.
+              <h3 class="project-title" data-en="🧾 RAM-Safe Dialogue Summarization with FLAN-T5 Small" data-id="🧾 Ringkasan Dialog RAM-Safe dengan FLAN-T5 Small" data-ja="🧾 FLAN-T5 Small による RAM セーフな対話要約">🧾 RAM-Safe Dialogue Summarization with FLAN-T5 Small</h3>
+              <p class="project-desc" data-en="Fine-tuned FLAN-T5 Small on 13,460 dialogues (DialogSum) with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3 / 19.7 / 38.2. Maintained factuality with entailment checks and constrained decoding while keeping memory usage under 1.3 GB." data-id="Mentuning FLAN-T5 Small pada 13.460 dialog dengan prefixing instruksi dan safe batching, mencapai ROUGE-1/2/L 41.3 / 19.7 / 38.2. Menjaga faktualitas dengan entailment checks pada memori di bawah 1.3 GB." data-ja="13,460件の対話データでFLAN-T5 Smallをファインチューニング。1.3 GB未満のメモリでROUGE-1/2/L (41.3 / 19.7 / 38.2) と事実性チェックを実現。">
+                Fine-tuned FLAN-T5 Small on 13,460 dialogues (DialogSum) with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3 / 19.7 / 38.2. Maintained factuality with entailment checks and constrained decoding while keeping memory usage under 1.3 GB.
               </p>
               <div class="d-flex flex-wrap gap-1 mb-3">
                 <span class="tech-pill">FLAN-T5</span>
                 <span class="tech-pill">Hugging Face</span>
-                <span class="tech-pill">ROUGE</span>
+                <span class="tech-pill">Summarization</span>
                 <span class="tech-pill">LLM</span>
               </div>
             </div>
@@ -358,20 +358,19 @@
             </div>
           </div>
         </div>
-
-        <!-- Project 3 -->
+        <!-- Project 3: Audio Sentiment -->
         <div class="col-md-6 col-lg-4">
           <div class="project-card glass-card">
             <div>
-              <h3 class="project-title" data-en="🎧 Audio Sentiment Classification (MFCC + LSTM)" data-id="🎧 Klasifikasi Sentimen Audio (MFCC + LSTM)" data-ja="🎧 MFCC と LSTM による音声感情分類">🎧 Audio Sentiment Classification (MFCC + LSTM)</h3>
-              <p class="project-desc" data-en="Lightweight MFCC audio sentiment classifier for constrained edge devices. Compact LSTM architecture with GRU baselines and macro-F1 evaluation across seven emotion categories." data-id="Klasifikasi sentimen audio MFCC ringan untuk perangkat terbatas. Arsitektur LSTM kompak dengan baseline GRU dan evaluasi macro-F1 pada tujuh kategori emosi." data-ja="制約のあるデバイス向け軽量MFCC音声感情分類器。7つの感情カテゴリにおいてMacro-F1で評価したコンパクトなLSTMおよびGRUモデル。">
-                Lightweight MFCC audio sentiment classifier for constrained edge devices. Compact LSTM architecture with GRU baselines and macro-F1 evaluation across seven emotion categories.
+              <h3 class="project-title" data-en="🎧 Audio Sentiment Classification with MFCC and LSTM" data-id="🎧 Klasifikasi Sentimen Audio dengan MFCC dan LSTM" data-ja="🎧 MFCC と LSTM による音声感情分類">🎧 Audio Sentiment Classification with MFCC and LSTM</h3>
+              <p class="project-desc" data-en="Developed a lightweight sentiment classifier using MFCC and LSTM on 2,800 samples from the TESS dataset (7 emotions), achieving macro-F1 optimization. Deployed memory-efficient inference (&lt;25 MB RAM), supporting single &amp; batch audio prediction with CPU latency under 100 ms." data-id="Mengembangkan klasifikasi sentimen ringan menggunakan MFCC dan LSTM pada 2.800 sampel TESS dataset (7 emosi). Inferensi hemat memori (&lt;25 MB RAM) dengan latensi CPU di bawah 100 ms." data-ja="TESSデータセット2,800サンプルでMFCCとLSTMを用いた軽量感情分類器を開発。メモリ25MB未満、CPUレイテンシ100ms未満で動作。">
+                Developed a lightweight sentiment classifier using MFCC and LSTM on 2,800 samples from the TESS dataset (7 emotions), achieving macro-F1 optimization. Deployed memory-efficient inference (&lt;25 MB RAM), supporting single &amp; batch audio prediction with CPU latency under 100 ms.
               </p>
               <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">PyTorch</span>
                 <span class="tech-pill">Audio Processing</span>
                 <span class="tech-pill">MFCC</span>
                 <span class="tech-pill">LSTM</span>
-                <span class="tech-pill">PyTorch</span>
               </div>
             </div>
             <div class="project-actions">
@@ -385,45 +384,42 @@
           </div>
         </div>
 
-        <!-- Project 4 -->
+        <!-- Project 4: Car Detection -->
         <div class="col-md-6 col-lg-4">
           <div class="project-card glass-card">
             <div>
-              <h3 class="project-title" data-en="🚭 Quit-Smoking Dialogue Chatbot" data-id="🚭 Chatbot Dialog Berhenti Merokok" data-ja="🚭 禁煙対話チャットボット">🚭 Quit-Smoking Dialogue Chatbot</h3>
-              <p class="project-desc" data-en="Empathetic dialogue system with explicit safety guardrails, lightweight intent recognition, and finite state machine backed by trusted medical knowledge bases." data-id="Sistem dialog empatis dengan guardrail keamanan terenkripsi, pengenalan intent ringan, dan finite state machine berdasar basis pengetahuan medis terverifikasi." data-ja="軽量なインテント認識とステートマシンで、共感的な対話と明示的なセーフティガードレールを備えた禁煙支援チャットボット。">
-                Empathetic dialogue system with explicit safety guardrails, lightweight intent recognition, and finite state machine backed by trusted medical knowledge bases.
+              <h3 class="project-title" data-en="🚗 Real-Time Car Detection with YOLOv11n" data-id="🚗 Deteksi Mobil Real-Time dengan YOLOv11n" data-ja="🚗 YOLOv11n によるリアルタイム車両検出">🚗 Real-Time Car Detection with YOLOv11n</h3>
+              <p class="project-desc" data-en="Trained a 1-class vehicle detector on 355 labeled images with YOLOv11n, reaching mAP@0.5 ≈ 0.99 and mAP@[0.5:0.95] ≈ 0.73. Delivered CPU-only inference at ~123 ms/image (≈8 FPS) and ~5.8 FPS end-to-end video processing with annotated MP4 output." data-id="Melatih detektor kendaraan 1-kelas pada 355 gambar berlabel dengan YOLOv11n (mAP@0.5 ≈ 0,99, mAP@[0.5:0.95] ≈ 0,73). Inferensi CPU-only pada ~123 ms/gambar (≈8 FPS) dan pemrosesan video ~5,8 FPS." data-ja="YOLOv11nで355枚の画像を用いて車両検出器を学習 (mAP@0.5 ≈ 0.99)。CPU推論~123ms/枚 (≈8 FPS) および動画処理~5.8 FPSを実現。">
+                Trained a 1-class vehicle detector on 355 labeled images with YOLOv11n, reaching mAP@0.5 ≈ 0.99 and mAP@[0.5:0.95] ≈ 0.73. Delivered CPU-only inference at ~123 ms/image (≈8 FPS) and ~5.8 FPS end-to-end video processing with annotated MP4 output.
               </p>
               <div class="d-flex flex-wrap gap-1 mb-3">
-                <span class="tech-pill">NLP</span>
-                <span class="tech-pill">Dialogue Agents</span>
-                <span class="tech-pill">RAG</span>
-                <span class="tech-pill">Python</span>
+                <span class="tech-pill">YOLOv11n</span>
+                <span class="tech-pill">Computer Vision</span>
+                <span class="tech-pill">Object Detection</span>
+                <span class="tech-pill">PyTorch</span>
               </div>
             </div>
             <div class="project-actions">
-              <a href="https://colab.research.google.com/drive/1xYvUTvkMezokuqlgfcWEY5nMh9IkUtmY?usp=sharing" target="_blank" class="btn-project-link">
-                <i class="fa-solid fa-code"></i> Colab
-              </a>
-              <a href="assets/documents/Notebook/RifkySetiawan_UGM_Qudud_QuitSmokingChatbot.ipynb" target="_blank" class="btn-project-link">
-                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              <a href="https://github.com/rifkyseawn" target="_blank" class="btn-project-link">
+                <i class="fa-brands fa-github"></i> Repository
               </a>
             </div>
           </div>
         </div>
 
-        <!-- Project 5 -->
+        <!-- Project 5: Skin Lesion Classification -->
         <div class="col-md-6 col-lg-4">
           <div class="project-card glass-card">
             <div>
-              <h3 class="project-title" data-en="🩺 Skin Lesion Classification (GLCM & LBP)" data-id="🩺 Klasifikasi Lesi Kulit (GLCM & LBP)" data-ja="🩺 GLCM と LBP による皮膚病変分類">🩺 Skin Lesion Classification (GLCM & LBP)</h3>
-              <p class="project-desc" data-en="Interpretable dermatological triage model combining hair suppression, spatial normalization, GLCM texture features, and LBP descriptors across 900+ skin lesion images." data-id="Model triase dermatologi yang terinterpretasikan menggabungkan penekanan rambut, normalisasi spasial, fitur tekstur GLCM, dan deskriptor LBP di 900+ gambar." data-ja="毛髪抑制、空間正規化、GLCMテクスチャ特徴量、LBP記述子を組合せた900枚以上の皮膚病変画像に対する透明性の高い皮膚科トリアージモデル。">
-                Interpretable dermatological triage model combining hair suppression, spatial normalization, GLCM texture features, and LBP descriptors across 900+ skin lesion images.
+              <h3 class="project-title" data-en="🩺 Skin Lesion Classification with GLCM and LBP" data-id="🩺 Klasifikasi Lesi Kulit dengan GLCM dan LBP" data-ja="🩺 GLCM と LBP による皮膚病変分類">🩺 Skin Lesion Classification with GLCM and LBP</h3>
+              <p class="project-desc" data-en="Built a classical pipeline with GLCM and LBP features using Logistic Regression, SVM, k-NN, and Decision Tree (best validation accuracy 0.619 with macro-F1 0.62). Ran a stratified evaluation on a 181-image test set with CPU-only inference." data-id="Membangun pipeline klasikal dengan fitur GLCM & LBP menggunakan SVM, Regresi Logistik, k-NN, dan Decision Tree (akurasi validasi terbaik 0,619 dengan macro-F1 0,62). Evaluasi terstratifikasi pada 181 gambar uji." data-ja="GLCMとLBP特徴量を用いたSVM、ロジスティック回帰、k-NN、決定木の分類パイプラインを構築 (最高検証精度0.619)。181枚のテスト集計で再現性を確保。">
+                Built a classical pipeline with GLCM and LBP features using Logistic Regression, SVM, k-NN, and Decision Tree (best validation accuracy 0.619 with macro-F1 0.62). Ran a stratified evaluation on a 181-image test set with CPU-only inference.
               </p>
               <div class="d-flex flex-wrap gap-1 mb-3">
-                <span class="tech-pill">Computer Vision</span>
-                <span class="tech-pill">GLCM</span>
-                <span class="tech-pill">LBP</span>
                 <span class="tech-pill">Scikit-learn</span>
+                <span class="tech-pill">Computer Vision</span>
+                <span class="tech-pill">GLCM &amp; LBP</span>
+                <span class="tech-pill">Classical ML</span>
               </div>
             </div>
             <div class="project-actions">
@@ -432,29 +428,6 @@
               </a>
               <a href="assets/documents/Notebook/RifkySetiawan_UGM_SkinLesionClassification_GLCM_LBP.ipynb" target="_blank" class="btn-project-link">
                 <i class="fa-solid fa-book-journal-whills"></i> Notebook
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Project 6 -->
-        <div class="col-md-6 col-lg-4">
-          <div class="project-card glass-card">
-            <div>
-              <h3 class="project-title" data-en="📊 Market Sentiment Divergence Warehouse" data-id="📊 Gudang Data & Sentimen Pasar IDX" data-ja="📊 市場感情・ファンダメンタル分析">📊 Market Sentiment Divergence Warehouse</h3>
-              <p class="project-desc" data-en="Medallion data architecture pipeline consolidating financial datasets and IndoBERT-labeled stock news into a Star Schema SQLite data warehouse & Power BI dashboard." data-id="Pipeline data Medallion yang mengkonsolidasikan dataset keuangan dan berita berlabel IndoBERT ke dalam data warehouse Star Schema SQLite & dashboard Power BI." data-ja="金融データセットとIndoBERTラベル付きニュースをスター・スキーマSQLiteデータウェアハウスおよびPower BIダッシュボードに統合。">
-                Medallion data architecture pipeline consolidating financial datasets and IndoBERT-labeled stock news into a Star Schema SQLite data warehouse & Power BI dashboard.
-              </p>
-              <div class="d-flex flex-wrap gap-1 mb-3">
-                <span class="tech-pill">Medallion ETL</span>
-                <span class="tech-pill">Power BI</span>
-                <span class="tech-pill">SQLite</span>
-                <span class="tech-pill">IndoBERT</span>
-              </div>
-            </div>
-            <div class="project-actions">
-              <a href="#experience" class="btn-project-link">
-                <i class="fa-solid fa-circle-info"></i> Details
               </a>
             </div>
           </div>
