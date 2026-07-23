@@ -394,6 +394,50 @@
   margin: 0 auto 28px auto;
 }
 
+.btn-cta-primary {
+  background: #ffffff !important;
+  color: #1e3a8a !important;
+  font-weight: 700;
+  border-radius: 12px;
+  padding: 12px 28px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none !important;
+}
+
+.btn-cta-primary:hover {
+  transform: translateY(-2px);
+  background: #f8fafc !important;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  color: #1d4ed8 !important;
+}
+
+.btn-cta-outline {
+  background: rgba(255, 255, 255, 0.15) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.4) !important;
+  backdrop-filter: blur(8px);
+  font-weight: 600;
+  border-radius: 12px;
+  padding: 12px 28px;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  text-decoration: none !important;
+}
+
+.btn-cta-outline:hover {
+  background: rgba(255, 255, 255, 0.3) !important;
+  border-color: #ffffff !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
 /* Language and Theme Switcher Dropdown */
 .theme-btn {
   background: transparent;

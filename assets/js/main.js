@@ -153,13 +153,15 @@ function initCopyEmail() {
       navigator.clipboard.writeText(email).then(() => {
         const originalHtml = copyBtn.innerHTML;
         copyBtn.innerHTML = '<i class="fa-solid fa-check me-1"></i> Copied!';
-        copyBtn.classList.add('btn-success');
-        copyBtn.classList.remove('btn-outline-glass');
+        copyBtn.style.backgroundColor = '#10b981';
+        copyBtn.style.color = '#ffffff';
+        copyBtn.style.borderColor = '#10b981';
 
         setTimeout(() => {
           copyBtn.innerHTML = originalHtml;
-          copyBtn.classList.remove('btn-success');
-          copyBtn.classList.add('btn-outline-glass');
+          copyBtn.style.backgroundColor = '';
+          copyBtn.style.color = '';
+          copyBtn.style.borderColor = '';
         }, 2000);
       });
     });

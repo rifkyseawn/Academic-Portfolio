@@ -275,3 +275,16 @@ html[data-theme="dark"] .btn-project-link:hover {
   color: #ffffff !important;
   border-color: #3b82f6 !important;
 }
+
+/* Footer CTA Card Buttons (Always High Contrast White Text) */
+.footer-cta-card .btn-cta-outline,
+.footer-cta-card .btn-cta-outline span,
+.footer-cta-card .btn-cta-outline i {
+  color: #ffffff !important;
+}
+
+html[data-theme="light"] .footer-cta-card .btn-cta-outline,
+html[data-theme="light"] .footer-cta-card .btn-cta-outline span,
+html[data-theme="light"] .footer-cta-card .btn-cta-outline i {
+  color: #ffffff !important;
+}
