@@ -1,1153 +1,804 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
-  <!-- Meta basics -->
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
 
   <!-- Identity & SEO -->
-  <title>Rifky Setiawan</title>
-  <meta name="description" content="Rifky Setiawan — Computer Science undergraduate at Universitas Gadjah Mada. Research focus: deep learning, statistical pattern recognition, and NLP, with emphasis on robustness, calibration, selective abstention, and reproducible evaluation.">
-  <meta name="keywords" content="Rifky Setiawan, UGM, Universitas Gadjah Mada, deep learning, pattern recognition, NLP, ASR, summarization, Indonesia, research internship">
+  <title>Rifky Setiawan | AI Engineer & Data Analytics Portfolio</title>
+  <meta name="description" content="Portfolio of Rifky Setiawan — Computer Science at Universitas Gadjah Mada, AI Research Intern at Institute of Science Tokyo. Experienced in AI Engineering, Temporal Knowledge Graphs, LLMs, and Data Analytics pipelines.">
+  <meta name="keywords" content="Rifky Setiawan, UGM, Science Tokyo, Komdigi, IDX, AI Engineer, Data Analytics, Knowledge Graph, Neo4j, PyTorch, Power BI, Python">
   <meta name="author" content="Rifky Setiawan">
-  <meta name="copyright" content="Work protected by copyright; no distribution without permission.">
-  <meta name="robots" content="index,follow">
-  <meta name="theme-color" content="#0f172a">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#090d16">
 
-  <!-- Open Graph / Twitter -->
+  <!-- Open Graph / Social Media -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Rifky Setiawan">
-  <meta property="og:description" content="Deep learning, pattern recognition, and NLP with a focus on robust and reliable models.">
-  <meta property="og:url" content="https://rifkysetiawan.site/"> <!-- update -->
-  <meta property="og:image" content="assets/img/og-card.png">       <!-- update -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Rifky Setiawan">
-  <meta name="twitter:description" content="Deep learning, pattern recognition, and NLP with a focus on robust and reliable models.">
-  <meta name="twitter:image" content="assets/img/og-card.png">      <!-- update -->
-
-  <!-- Canonical -->
-  <link rel="canonical" href="https://rifkysetiawan.site/"><!-- update -->
+  <meta property="og:title" content="Rifky Setiawan — AI Engineer & Data Analytics Portfolio">
+  <meta property="og:description" content="Computer Science undergraduate @ UGM | AI Research Intern @ Science Tokyo. Building scalable AI systems, knowledge graphs, and data pipelines.">
+  <meta property="og:url" content="https://rifkysetiawan.space/">
+  <meta property="og:image" content="assets/documents/imgs/RifkySetiawan.png">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico"><!-- update path if needed -->
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
 
-  <!-- Styles -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
-  <link rel="stylesheet" href="https://site-assets.fontawesome.com/releases/v6.2.1/css/all.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
-  <link rel="stylesheet" href="https://cdn.rawgit.com/jpswalsh/academicons/master/css/academicons.min.css">
-  <link rel="stylesheet" href="assets/css/main.css?v=20251101a">
-  <link rel="stylesheet" href="assets/css/theme.css?v=20251103a">
+  <!-- Google Fonts & FontAwesome -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <!-- JSON-LD (Person) -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Rifky Setiawan",
-    "url": "https://rifkysetiawan.site/",
-    "image": "https://your-domain.example/assets/documents/imgs/RifkySetiawan.png",
-    "affiliation": {
-      "@type": "CollegeOrUniversity",
-      "name": "Universitas Gadjah Mada"
-    },
-    "jobTitle": "Undergraduate, Department of Computer Science",
-    "knowsAbout": [
-      "Deep learning",
-      "Statistical pattern recognition",
-      "Natural language processing",
-      "Automatic speech recognition",
-      "Abstractive summarization",
-      "Model calibration"
-    ],
-    "knowsLanguage": ["id", "en", "ja"],
-    "sameAs": [
-      "https://github.com/rifkyseawn",
-      "https://www.linkedin.com/in/setiawanrifky"
-    ]
-  }
-  </script>
-
-  <!-- Language switcher: uses data-en / data-ja on any .language element -->
-  <script>
-    document.addEventListener('DOMContentLoaded', () => {
-      const lang = (document.documentElement.getAttribute('lang') || 'en').toLowerCase();
-      document.querySelectorAll('.language').forEach(el => {
-        const content = el.dataset[lang] || el.dataset.en || '';
-        if (content) el.textContent = content;
-      });
-    });
-  </script>
+  <!-- Custom Theme & Main Styles -->
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <link rel="stylesheet" href="assets/css/main.css">
 </head>
+<body>
 
+  <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg fixed-top glass-nav py-3">
+    <div class="container">
+      <a class="navbar-brand text-decoration-none d-flex align-items-center gap-2" href="#">
+        <span class="gradient-text">Rifky Setiawan</span>
+        <span class="tech-pill ms-2 d-none d-sm-inline-flex">AI & Data</span>
+      </a>
 
-	
-  </head>
+      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars fs-4"></i>
+      </button>
 
-	<!-- Google tag (gtag.js) & Google Analytics -->
-	<script>
-        fetch('./assets/js/config.json')
-            .then(response => response.json())
-            .then(config => {
-                const scriptTag = document.createElement('script');
-                scriptTag.async = true;
-                scriptTag.src = `https://www.googletagmanager.com/gtag/js?id=${config.googleAnalyticsMeasurementId}`;
-                document.head.appendChild(scriptTag);
+      <div class="collapse navbar-collapse" id="navContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" href="#about" data-en="About" data-id="Tentang" data-ja="概要">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#experience" data-en="Experience" data-id="Pengalaman" data-ja="職務経験">Experience</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#projects" data-en="Projects" data-id="Proyek" data-ja="プロジェクト">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#leadership" data-en="Leadership" data-id="Kepemimpinan" data-ja="リーダーシップ">Leadership</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#education" data-en="Education" data-id="Pendidikan" data-ja="学歴">Education</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#skills" data-en="Skills" data-id="Keahlian" data-ja="スキル">Skills</a>
+          </li>
+        </ul>
 
-                window.dataLayer = window.dataLayer || [];
-                function gtag(){dataLayer.push(arguments);}
-                gtag('js', new Date());
+        <div class="d-flex align-items-center gap-3">
+          <!-- Language Dropdown -->
+          <div class="dropdown">
+            <button class="theme-btn dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="fa-solid fa-globe me-1"></i> <span id="active-lang">EN</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end glass-card shadow border-0" aria-labelledby="langDropdown">
+              <li><a class="dropdown-item lang-option" href="#" data-lang="en">English</a></li>
+              <li><a class="dropdown-item lang-option" href="#" data-lang="id">Bahasa Indonesia</a></li>
+              <li><a class="dropdown-item lang-option" href="#" data-lang="ja">日本語</a></li>
+            </ul>
+          </div>
 
-                gtag('config', config.googleAnalyticsMeasurementId);
-            })
-            .catch(error => console.error('Error loading the configuration:', error));
-    </script>
-
-	<body>
-
-		<!-- Bottom rounded button -->
-		<div class="options-button" id="options-toggler"><i class="fa-light fa-arrows-repeat"></i></div>
-		<div class="options-button" id="theme"><i class="fa-duotone fa-lightbulb"></i></div>
-		<div class="options-button" id="lan"><img class="lang-flag" src="https://flagcdn.com/w20/us.png" alt="Flag indicating the english language is selected"></div>
-
-
-		<!-- Navbar -->
-<nav id="top-nav" class="navbar navbar-expand-md">
-  <div class="container">
-    <!-- Toggler (mobile) -->
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent"
-            aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <div class="collapse navbar-collapse" id="navContent">
-      <!-- Menu tengah -->
-      <ul class="navbar-nav mx-auto" id="navbarList">
-        <li class="nav-item">
-          <a class="nav-link active" id="aboutme" href="#" data-en="About Me" data-ja="自己紹介"></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" id="education" href="#" data-en="Education" data-ja="学歴"></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" id="blog" href="#" data-en="Projects" data-ja="プロジェクト"></a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" id="academic" href="#" data-en="Experience" data-ja="経験・活動"></a>
-        </li>
-      </ul>
-
-      <!-- Kontrol kanan: bahasa + tema -->
-      <ul class="navbar-nav ms-auto align-items-center gap-2">
-        <!-- Language -->
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle py-1" href="#" id="langMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            <span id="active-lang">EN</span>
-          </a>
-          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langMenu">
-            <li><a class="dropdown-item lang-option" href="#" data-lang="en">English</a></li>
-            <li><a class="dropdown-item lang-option" href="#" data-lang="ja">日本語</a></li>
-          </ul>
-        </li>
-
-        <!-- Theme -->
-        <li class="nav-item">
-          <button class="btn btn-icon nav-link px-2 py-1" id="theme-toggle" type="button" aria-label="Toggle theme">
-            <!-- Sun / Moon inline SVG (ikut warna teks) -->
-            <svg id="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="12" cy="12" r="4"></circle>
-              <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M5 19l1.5-1.5"/>
-            </svg>
-            <svg id="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" style="display:none">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-            </svg>
+          <!-- Theme Toggle -->
+          <button class="theme-btn" id="theme-toggle" aria-label="Toggle theme">
+            <i class="fa-solid fa-sun" id="icon-sun" style="display:none;"></i>
+            <i class="fa-solid fa-moon" id="icon-moon"></i>
           </button>
-        </li>
-      </ul>
+
+          <!-- Download CV Button -->
+          <a href="assets/documents/Rifky_Setiawan_CV.pdf" class="btn-accent-primary d-none d-md-inline-flex" target="_blank">
+            <i class="fa-solid fa-file-arrow-down"></i>
+            <span data-en="CV" data-id="Unduh CV" data-ja="履歴書">CV</span>
+          </a>
+        </div>
+      </div>
     </div>
-  </div>
-</nav>
+  </nav>
 
+  <!-- Hero Section -->
+  <section id="about" class="hero-section">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-7">
+          <div class="hero-status-badge">
+            <span class="status-dot"></span>
+            <span data-en="AI Research Intern @ Institute of Science Tokyo" data-id="AI Research Intern @ Institute of Science Tokyo" data-ja="AIリサーチ・インターン @ 東京科学大学">AI Research Intern @ Institute of Science Tokyo</span>
+          </div>
 
-		<div class="container" id="main-content">
-			<div class="row content" id="section-content">
-				
-				<!-- Profile and contact info -->
-				<div id="leftPanel" class="col-md-3 language">
-					<div class="row mb-3">
-						<div class="col">
-							<img src="assets/documents/imgs/RifkySetiawan.png" class="rounded me-auto d-block img-fluid profilepicture" alt="Rifky Setiawan profile picture">
-						</div>
-					</div>
+          <h1 class="hero-title">
+            <span data-en="Building End-to-End" data-id="Membangun Sistem" data-ja="エンドツーエンドの">Building End-to-End</span><br>
+            <span class="gradient-text" data-en="AI & Data Intelligence" data-id="Kecerdasan AI & Data" data-ja="AI・データインテリジェンス">AI & Data Intelligence</span>
+          </h1>
 
-				<h3 class="mb-2">Rifky Setiawan</h3>
+          <p class="hero-subtitle" data-en="Computer Science undergraduate at Universitas Gadjah Mada (UGM) with hands-on experience in AI engineering, temporal event knowledge graphs, LLM corpus engineering, and business data analytics." data-id="Mahasiswa Ilmu Komputer Universitas Gadjah Mada (UGM) dengan pengalaman praktis dalam AI engineering, temporal knowledge graph, korpus LLM, dan analisis data bisnis." data-ja="ガジャマダ大学（UGM）コンピュータサイエンス専攻。AIエンジニアリング、時系列ナレッジグラフ、LLMコーパス構築、およびビジネスデータアナリティクスを専門としています。">
+            Computer Science undergraduate at Universitas Gadjah Mada (UGM) with hands-on experience in AI engineering, temporal event knowledge graphs, LLM corpus engineering, and business data analytics.
+          </p>
 
-<p class="mb-3">
-  <span class="t-secondary language"
-        data-en="Undergraduate Computer Science Student at Universitas Gadjah Mada | AI Engineering & Data Analytics"
-        data-ja="ガジャマダ大学（UGM）コンピュータサイエンス専攻 | AIエンジニアリング＆データ分析"></span>
-</p>
+          <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+            <a href="assets/documents/Rifky_Setiawan_CV.pdf" class="btn-accent-primary" target="_blank">
+              <i class="fa-solid fa-download"></i>
+              <span data-en="Download Resume" data-id="Unduh Resume" data-ja="履歴書ダウンロード">Download Resume</span>
+            </a>
+            <a href="#experience" class="btn-outline-glass">
+              <span data-en="Explore Work" data-id="Lihat Pengalaman" data-ja="実績を見る">Explore Work</span>
+              <i class="fa-solid fa-arrow-down-long"></i>
+            </a>
+          </div>
 
-<div class="row mb-2">
-  <div class="col-1">
-    <i class="fal fa-map-marker-alt" aria-hidden="true"></i>
-  </div>
+          <div class="d-flex align-items-center gap-3 text-muted fs-5">
+            <a href="https://github.com/rifkyseawn" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/setiawanrifky" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+            <a href="mailto:rifkysetiawan@mail.ugm.ac.id" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="Email">
+              <i class="fa-solid fa-envelope"></i>
+            </a>
+            <a href="https://rifkysetiawan.space" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="Website">
+              <i class="fa-solid fa-globe"></i>
+            </a>
+          </div>
+        </div>
 
-  <div class="col-10">
-    <span class="language"
-          data-en="Yogyakarta, Indonesia"
-          data-ja="ジョグジャカルタ（インドネシア）"></span>
-  </div>
-</div>
+        <div class="col-lg-5 text-center">
+          <div class="hero-profile-frame">
+            <img src="assets/documents/imgs/RifkySetiawan.png" alt="Rifky Setiawan Profile" class="hero-profile-img">
+            
+            <div class="hero-floating-badge badge-top-left">
+              <i class="fa-solid fa-diagram-project text-primary fs-6"></i>
+              <span>Neo4j & GDELT</span>
+            </div>
 
+            <div class="hero-floating-badge badge-bottom-right">
+              <i class="fa-solid fa-chart-pie text-success fs-6"></i>
+              <span>Power BI & DAX</span>
+            </div>
+          </div>
+        </div>
+      </div>
 
-					<div class="row mb-2">
-						<div class="col-1">
-							<i class="ai ai-cv" aria-hidden="true"></i>
-						</div>
+      <!-- Stats Highlight Strip -->
+      <div class="stats-strip">
+        <div class="row g-4">
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <div class="stat-number">50,000+</div>
+              <div class="stat-label" data-en="GDELT Political Events Processed into Neo4j" data-id="Peristiwa Politik GDELT di Neo4j" data-ja="GDELT政治イベント処理 (Neo4j)">GDELT Political Events Processed into Neo4j</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <div class="stat-number">200M+</div>
+              <div class="stat-label" data-en="Token Indonesian Corpus & 20k SFT Samples" data-id="Token Korpus Indonesia & 20rb Sampel SFT" data-ja="インドネシア語コーパス (2億トークン)">Token Indonesian Corpus & 20k SFT Samples</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <div class="stat-number">3,500+</div>
+              <div class="stat-label" data-en="Weekly Transactions in Medallion ETL Pipeline" data-id="Transaksi Mingguan di Pipeline Medallion" data-ja="週次取引データ処理 (Medallion ETL)">Weekly Transactions in Medallion ETL Pipeline</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-card">
+              <div class="stat-number">3.54</div>
+              <div class="stat-label" data-en="GPA @ Universitas Gadjah Mada" data-id="IPK @ Universitas Gadjah Mada" data-ja="GPA (ガジャマダ大学)">GPA @ Universitas Gadjah Mada</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-						<div class="col-10 language">
-  <a href="assets/documents/Rifky_Setiawan_CV.pdf"
-     class="link-dark" target="_blank"
-     data-en="Download CV"
-     data-ja="履歴書をダウンロード"></a>
-</div>
+  <!-- Work Experience Section -->
+  <section id="experience" class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="Career & Internships" data-id="Karir & Magang" data-ja="キャリア・インターン">Career & Internships</span>
+        <h2 class="section-title" data-en="Work Experience" data-id="Pengalaman Kerja" data-ja="職務経験">Work Experience</h2>
+      </div>
 
-					</div>
-
-					<div class="row mb-2">
-						<div class="col-1">
-							<i class="fa-regular fa-envelope" aria-hidden="true"></i>
-						</div>
-
-						<div class="col-10">
-							<a href="mailto:rifkysetiawan@mail.ugm.ac.id" class="link-dark">rifkysetiawan@mail.ugm.ac.id</a>
-						</div>
-					</div>
-
-					<div class="row mb-2">
-						<div class="col-1">
-							<i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-						</div>
-
-						<div class="col-10">
-							<a href="https://www.linkedin.com/in/setiawanrifky/" class="link-dark" target="_blank">LinkedIn</a>
-						</div>
-					</div>
-
-					<div class="row mb-2">
-						<div class="col-1">
-							<i class="fab fa-github" aria-hidden="true"></i>
-						</div>
-
-						<div class="col-10">
-							<a href="https://github.com/rifkyseawn" class="link-dark" target="_blank">GitHub</a>
-						</div>
-					</div>
-
-					<div class="row mb-2">
-						<div class="col-1">
-							<i class="fa-regular fa-globe" aria-hidden="true"></i>
-						</div>
-
-						<<!-- About Me -->
-    <div class="col-md-8 offset-md-1 mb-5 active" id="aboutmeContent">
-      <div class="container">
-        <div class="row language">
-          <p class="mt-2 justify language"
-  data-en="Computer Science undergraduate at Universitas Gadjah Mada with hands-on experience in AI engineering, data analytics, and research. Proficient in building end-to-end AI systems and translating large datasets into actionable insights using Python, SQL, BigQuery, and Power BI. Currently conducting large-scale political event research at the Institute of Science Tokyo. Interested in applying data science and AI to large-scale behavioral and business problems."
-  data-ja="ガジャマダ大学（UGM）のコンピュータサイエンス学部に在籍する学部生で、AIエンジニアリング、データアナリティクス、および研究の実務経験を有しています。Python、SQL、BigQuery、Power BIを用いてエンドツーエンドのAIシステムを構築し、大規模データから実用的なインサイトを導き出すことに長けています。現在は東京科学大学（Institute of Science Tokyo）にて大規模な政治イベント研究に従事しています。データサイエンスとAIを大規模な行動・ビジネス課題に応用することに関心を持っています。">
-</p>
-
-          <h4 id="researchinterestsH4" class="mt-3 language"
-    data-en="Research & Specializations"
-    data-ja="研究・専門分野"></h4>
-
-<p class="mt-1 language"
-   data-en="My technical focus spans end-to-end AI engineering, statistical pattern recognition, and scalable data analytics:"
-   data-ja="技術的焦点はエンドツーエンドのAIエンジニアリング、統計的パターン認識、およびスケーラブルなデータアナリティクスに及びます："></p>
-
-<ul class="mt-1" id="researchInterestsList">
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="AI Engineering & Temporal Knowledge Graphs"
-            data-ja="AIエンジニアリング＆時系列ナレッジグラフ"></strong>
-    <div class="language"
-         data-en="Constructing temporal event knowledge graphs (GDELT, Neo4j, Cypher, SQL), actor normalization, entity resolution, and training Temporal Graph Networks (TGN) with subgraph features."
-         data-ja="時系列イベントナレッジグラフの構築（GDELT、Neo4j、Cypher、SQL）、アクター正規化、エンティティ解消、サブグラフ特徴量を備えたTemporal Graph Networks（TGN）の学習。"></div>
-  </li>
-
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="Natural Language Processing & LLMs"
-            data-ja="自然言語処理＆LLM"></strong>
-    <div class="language"
-         data-en="Corpus engineering (200M+ tokens), synthetic instruction generation (20k SFT samples), fine-tuning Qwen foundation models, multi-task NLP, and factuality-aware dialogue summarization."
-         data-ja="コーパスエンジニアリング（2億+トークン）、合成指示文生成（2万SFTサンプル）、Qwen基盤モデルのファインチューニング、マルチタスクNLP、ファクトチェック付き対話要約。"></div>
-  </li>
-
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="Data Warehousing & Medallion Analytics Pipelines"
-            data-ja="データウェアハウス＆メダリオン・アナリティクスパイプライン"></strong>
-    <div class="language"
-         data-en="Building Medallion architecture (Bronze-Silver-Gold) ETL pipelines, Star Schema data warehouses, Power BI DAX dashboards, and market sentiment-fundamental divergence visualization."
-         data-ja="メダリオンアーキテクチャ（Bronze-Silver-Gold）ETLパイプライン、スター・スキーマデータウェアハウス、Power BI DAXダッシュボード、市場感情・ファンダメンタル乖離の可視化。"></div>
-  </li>
-</ul>
-
-          <h4 id="technical-skills-h4" class="mt-4 language"
-              data-en="Technical Skills"
-              data-ja="技術スキル"></h4>
-
-          <div class="row mt-2 g-3">
-            <div class="col-md-6">
-              <div class="p-3 border rounded surface-card">
-                <strong class="d-block mb-1 text-primary language" data-en="💻 Programming & Databases" data-ja="💻 プログラミング＆DB"></strong>
-                <span class="small">Python, SQL, Golang, C++, JavaScript, BigQuery, Neo4j (Cypher)</span>
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          
+          <!-- Experience Item 1: Science Tokyo -->
+          <div class="timeline-card glass-card">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+              <div>
+                <span class="company-badge">Institute of Science Tokyo (Science Tokyo)</span>
+                <h3 class="role-title" data-en="AI Research Intern" data-id="AI Research Intern" data-ja="AIリサーチ・インターン">AI Research Intern</h3>
+              </div>
+              <div class="role-meta">
+                <span><i class="fa-solid fa-location-dot me-1"></i> Tokyo, Japan</span>
+                <span><i class="fa-solid fa-calendar me-1"></i> Apr 2026 – Present</span>
               </div>
             </div>
-            <div class="col-md-6">
-              <div class="p-3 border rounded surface-card">
-                <strong class="d-block mb-1 text-primary language" data-en="📊 Data & Analytics" data-ja="📊 データ＆アナリティクス"></strong>
-                <span class="small">Power BI, Excel (Pivot Tables, VBA), ETL Pipelines (Medallion), Statistical Analysis</span>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="p-3 border rounded surface-card">
-                <strong class="d-block mb-1 text-primary language" data-en="🤖 ML & Frameworks" data-ja="🤖 ML＆フレームワーク"></strong>
-                <span class="small">PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, Ultralytics (YOLO)</span>
-              </div>
-            </div>
-            <div class="col-md-6">
-              <div class="p-3 border rounded surface-card">
-                <strong class="d-block mb-1 text-primary language" data-en="🛠️ Tools & Languages" data-ja="🛠️ ツール＆言語"></strong>
-                <span class="small">Git, Docker, Jupyter, LaTeX | Indonesian (Native), English (Advanced, DET 120), Japanese (JLPT N5)</span>
-              </div>
+            <ul class="experience-list">
+              <li data-en="Constructed temporal event knowledge graphs from 50,000 GDELT political events each for the USA and Indonesia via a SQL-Cypher pipeline into Neo4j, applying actor normalization and entity resolution, and identifying a 115–138 day cooperative-to-conflict causal latency across 468,000+ actor interaction sequences." data-id="Membangun knowledge graph peristiwa temporal dari 50.000 peristiwa politik GDELT masing-masing untuk AS dan Indonesia via pipeline SQL-Cypher ke Neo4j, menerapkan normalisasi aktor dan resolusi entitas, serta mengidentifikasi latensi kausal kooperatif-ke-konflik 115–138 hari di lebih dari 468.000 urutan interaksi aktor." data-ja="米国およびインドネシアの各5万件のGDELT政治イベントからSQL-Cypherパイプライン経由でNeo4jへ時系列ナレッジグラフを構築。アクター正規化とエンティティ解消を適用し、46.8万件以上の相互作用シーケンスにおいて115〜138日間の協調・対立因果レイテンシーを特定。">
+                Constructed temporal event knowledge graphs from <strong>50,000 GDELT political events</strong> each for the USA and Indonesia via a SQL-Cypher pipeline into Neo4j, applying actor normalization and entity resolution, and identifying a 115–138 day cooperative-to-conflict causal latency across <strong>468,000+ actor interaction sequences</strong>.
+              </li>
+              <li data-en="Trained a dual-head Temporal Graph Network (TGN) with gSpan-lite subgraph features for 4-class relation type prediction on the Indonesian political event graph, outperforming XGBoost and logistic regression baselines across single-era and multi-year data scopes." data-id="Melatih dual-head Temporal Graph Network (TGN) dengan fitur subgraf gSpan-lite untuk prediksi tipe relasi 4-kelas pada graf peristiwa politik Indonesia, mengungguli baseline XGBoost dan regresi logistik pada cakupan data tunggal maupun multi-tahun." data-ja="インドネシアの政治イベントグラフ上で4クラス関係タイプ予測を行うgSpan-liteサブグラフ特徴量を備えたデュアルヘッドTemporal Graph Network（TGN）を学習し、単一 bucket・複数年スコープでXGBoostやロジスティック回帰のベースラインを凌駕。">
+                Trained a dual-head <strong>Temporal Graph Network (TGN)</strong> with gSpan-lite subgraph features for 4-class relation type prediction on the Indonesian political event graph, outperforming XGBoost and logistic regression baselines.
+              </li>
+            </ul>
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <span class="tech-pill">Neo4j</span>
+              <span class="tech-pill">Cypher</span>
+              <span class="tech-pill">GDELT</span>
+              <span class="tech-pill">PyTorch</span>
+              <span class="tech-pill">Temporal Graph Networks</span>
+              <span class="tech-pill">Python</span>
             </div>
           </div>
 
-          <h4 id="honors-and-awards" class="mt-4"
-              data-en="Honors and Awards"
-              data-ja="受賞歴・表彰"></h4>
+          <!-- Experience Item 2: Komdigi -->
+          <div class="timeline-card glass-card">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+              <div>
+                <span class="company-badge">Ministry of Communications and Digital Affairs (Komdigi)</span>
+                <h3 class="role-title" data-en="AI Engineer (Part-time)" data-id="AI Engineer (Part-time)" data-ja="AIエンジニア（パートタイム）">AI Engineer (Part-time)</h3>
+              </div>
+              <div class="role-meta">
+                <span><i class="fa-solid fa-location-dot me-1"></i> Remote, Indonesia</span>
+                <span><i class="fa-solid fa-calendar me-1"></i> Feb 2026 – Jun 2026</span>
+              </div>
+            </div>
+            <ul class="experience-list">
+              <li data-en="Engineered a 200M+ token Indonesian language corpus with strict preprocessing (deduplication, toxic text filtering, and character encoding correction) optimized for government, public news, and informal social media domains." data-id="Mengembangkan korpus bahasa Indonesia 200Juta+ token dengan pra-pemrosesan ketat (deduplikasi, pemfilteran teks toksik, dan koreksi enkoding karakter) yang dioptimalkan untuk domain pemerintah, berita publik, dan media sosial informal." data-ja="政府、ニュース、ソーシャルメディア領域向けに最適化された2億トークン以上のインドネシア語コーパスを厳密な前処理（重複除去、有害テキストフィルタリング、文字エンコーディング補正）により構築。">
+                Engineered a <strong>200M+ token Indonesian language corpus</strong> with strict preprocessing (deduplication, toxic text filtering, and character encoding correction) optimized for government and news domains.
+              </li>
+              <li data-en="Produced 20,000 synthetic SFT instruction samples across 4 task types (article summarization, issue analysis, ABSA, and contextual chatbot) to fine-tune a Qwen3-4B-Base model on digital dialect, sarcasm, and aspect-based sentiment patterns in Indonesian text." data-id="Memproduksi 20.000 sampel instruksi SFT sintetis di 4 jenis tugas (pemeringkasan artikel, analisis isu, ABSA, dan chatbot kontekstual) untuk mentuning model Qwen3-4B-Base pada dialek digital, sarkasme, dan pola sentimen berbasis aspek dalam teks Indonesia." data-ja="4つのタスクタイプ（記事要約、課題分析、ABSA、文脈チャットボット）にわたる2万件の合成SFT指示文サンプルを生成し、Qwen3-4B-Baseモデルをインドネシア語の方言・皮肉・アスペクト指向感情パターンにファインチューニング。">
+                Produced <strong>20,000 synthetic SFT instruction samples</strong> across 4 task types (summarization, issue analysis, ABSA, chatbot) to fine-tune a Qwen3-4B-Base model.
+              </li>
+            </ul>
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <span class="tech-pill">LLM Fine-Tuning</span>
+              <span class="tech-pill">Qwen3-4B</span>
+              <span class="tech-pill">Corpus Engineering</span>
+              <span class="tech-pill">Hugging Face</span>
+              <span class="tech-pill">Synthetic SFT</span>
+            </div>
+          </div>
 
-          <ul class="mt-1">
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="🏆 Top 10 UGM Delegate (out of 23 teams)"
-            data-ja="🏆 UGM代表 トップ10（23チーム中）"></strong>
-    <span class="language"
-          data-en=" — Data Mining, GEMASTIK 2024 (Advancing to National Semifinal)"
-          data-ja="：データマイニング部門 — GEMASTIK 2024（全国準決勝進出）"></span>
-    — <span class="language" data-en="2024" data-ja="2024年"></span>
-  </li>
+          <!-- Experience Item 3: IDX -->
+          <div class="timeline-card glass-card">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+              <div>
+                <span class="company-badge">Indonesia Stock Exchange (IDX)</span>
+                <h3 class="role-title" data-en="Data Management Intern (Market Development)" data-id="Data Management Intern (Market Development)" data-ja="データマネジメント・インターン（市場開発部門）">Data Management Intern (Market Development)</h3>
+              </div>
+              <div class="role-meta">
+                <span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands, Indonesia</span>
+                <span><i class="fa-solid fa-calendar me-1"></i> Jan 2026 – Mar 2026</span>
+              </div>
+            </div>
+            <ul class="experience-list">
+              <li data-en="Built a Medallion data pipeline (Bronze-Silver-Gold) using Python and SQLite, consolidating 6 public datasets covering 604 listed companies, 55-day OHLCV trends, and 3,300+ IndoBERT-labeled news articles into a Star Schema data warehouse with a fully automated ETL script." data-id="Membangun pipeline data Medallion (Bronze-Silver-Gold) menggunakan Python dan SQLite, mengkonsolidasikan 6 dataset publik mencakup 604 perusahaan terdaftar, tren OHLCV 55 hari, dan 3.300+ artikel berita berlabel IndoBERT ke dalam gudang data Star Schema dengan skrip ETL terotomatisasi penuh." data-ja="PythonとSQLiteを用いてメダリオン・データパイプライン（Bronze-Silver-Gold）を構築。上場企業604社、55日間のOHLCVトレンド、3,300件以上のIndoBERTラベル付きニュース記事を統合するスター・スキーマデータウェアハウスを自動化ETLスクリプトで開発。">
+                Built a <strong>Medallion data pipeline (Bronze-Silver-Gold)</strong> using Python and SQLite, consolidating 6 datasets (604 companies, 55-day OHLCV, 3,300+ IndoBERT-labeled news) into a Star Schema data warehouse.
+              </li>
+              <li data-en="Developed a Power BI dashboard with SQL views and DAX measures to visualize fundamental-sentiment divergence across 114 liquid stocks, using the January 2026 MSCI rebalancing panic as a case study for the Market Development team's Sekolah Pasar Modal (SPM) program." data-id="Mengembangkan dashboard Power BI dengan SQL views dan DAX measures untuk memvisualisasikan divergensi fundamental-sentimen di 114 saham likuid, menggunakan panik rebalancing MSCI Januari 2026 sebagai studi kasus untuk program Sekolah Pasar Modal (SPM) tim Market Development." data-ja="114銘柄の流動株におけるファンダメンタルと感情の乖離を可視化するPower BIダッシュボード（SQLビュー＆DAXメジャー）を開発し、2026年1月のMSCIリバランスパニックをケーススタディとして市場開発チームのSPMプログラムに貢献。">
+                Developed a <strong>Power BI dashboard with DAX & SQL views</strong> visualizing fundamental-sentiment divergence across 114 liquid stocks for the Sekolah Pasar Modal (SPM) program.
+              </li>
+            </ul>
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <span class="tech-pill">Medallion ETL</span>
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">DAX</span>
+              <span class="tech-pill">SQLite</span>
+              <span class="tech-pill">Star Schema</span>
+              <span class="tech-pill">IndoBERT</span>
+            </div>
+          </div>
 
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="🎖️ 7th Place out of 65 teams"
-            data-ja="🎖️ 第7位（65チーム中）"></strong>
-    <span class="language"
-          data-en=" — Data Science Competition, GELAR RASA 2023 (UPN Veteran Jawa Timur)"
-          data-ja="：データサイエンスコンペティション — GELAR RASA 2023（東ジャワUPNヴェテラン大学）"></span>
-    — <span class="language" data-en="2023" data-ja="2023年"></span>
-  </li>
-
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="🥈 1st Runner-Up"
-            data-ja="🥈 準優勝"></strong>
-    <span class="language"
-          data-en=" — Contest of Wits, Festival Karakter 2023 (Universitas Gadjah Mada)"
-          data-ja="：Contest of Wits — Festival Karakter 2023（ガジャマダ大学）"></span>
-    — <span class="language" data-en="2023" data-ja="2023年"></span>
-  </li>
-</ul>"
-              data-ja="受賞歴・表彰"></h4>
-
-
-          <ul class="mt-1">
-  <!-- 1) 1st Runner-Up -->
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="🥈 1st Runner-Up"
-            data-ja="🥈 準優勝"></strong>
-    <span class="language"
-          data-en=", Contest of Wits – Festival Karakter 2023, Universitas Gadjah Mada"
-          data-ja="：Contest of Wits – Festival Karakter 2023（ガジャマダ大学）"></span>
-    — <span class="language" data-en="2023" data-ja="2023年"></span>
-  </li>
-
-  <!-- 2) 7th Place -->
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="7th Place"
-            data-ja="第7位"></strong>
-    <span class="language"
-          data-en=", Data Science – Gerakan Belajar Bersama Sains Data 2023, Universitas Pembangunan Nasional 'Veteran' Jawa Timur"
-          data-ja="：データサイエンス部門 — Gerakan Belajar Bersama Sains Data 2023（東ジャワ“ヴェテラン”国立開発大学〈UPN〉）"></span>
-    — <span class="language" data-en="2023" data-ja="2023年"></span>
-  </li>
-
-  <!-- 3) Top 10 Finalist -->
-  <li class="abme-honors-bullet mt-2">
-    <strong class="language"
-            data-en="Top 10 Finalist"
-            data-ja="トップ10入り（ファイナリスト）"></strong>
-    <span class="language"
-          data-en=", Data Mining – Universitas Gadjah Mada, Pagelaran Mahasiswa Nasional Bidang Teknologi Informasi dan Komunikasi 2024"
-          data-ja="：データマイニング — ガジャマダ大学，インドネシア全国情報通信技術学生大会（GEMASTIK）2024"></span>
-    — <span class="language" data-en="2024" data-ja="2024年"></span>
-  </li>
-</ul>
-
-
-
-          <h4 id="hobbiesH4" class="mt-2 language"
-    data-en="Hobbies"
-    data-ja="趣味"></h4>
-
-<div class="container">
-  <!-- 1) Data Science -->
-  <div class="row mt-3">
-    <div class="thumbnail col-md-3">
-      <img class="rounded mx-auto d-block img-fluid"
-           src="/assets/documents/imgs/hobbies/Data.png"
-           alt="Data Science">
-    </div>
-    <div class="col-md-9" id="hobbie1">
-      <b class="language"
-         data-en="Data Science"
-         data-ja="データサイエンス"></b>
-      <br/>
-      <p class="mt-2 d-inline justify language"
-         data-en="I enjoy the intersection of programming and mathematics applied to real data. In my spare time I build small projects, clean datasets, write baselines, check metrics, and keep everything reproducible. I take short courses and join competitions to maintain a steady learning rhythm and measure progress objectively."
-         data-ja="プログラミングと数学を実データに応用する交差点に魅力を感じています。空き時間には小さなプロジェクトを作り、データ前処理、ベースラインの実装、指標の確認までを行い、再現性を保つよう全体を整えます。学習リズムを途切れさせないために短期講座を受講し、客観的な成長測定のためにコンペにも参加しています。">
-      </p>
-    </div>
-  </div>
-
-  <!-- 2) Language Learning -->
-  <div class="row mt-5">
-    <div class="thumbnail col-md-3">
-      <img class="rounded mx-auto d-block img-fluid"
-           src="/assets/documents/imgs/hobbies/Language.png"
-           alt="Language Learning">
-    </div>
-    <div class="col-md-9" id="hobbie2">
-      <b class="language"
-         data-en="Language Learning"
-         data-ja="語学学習"></b>
-      <br/>
-      <p class="mt-2 d-inline justify language"
-         data-en="I use English for daily academic work and I am learning Japanese for future research in Japan. My routine is brief and consistent with reading papers or documentation, collecting technical vocabulary, and writing short summaries. This aligns with my work in NLP where I aim for accurate and responsible language systems."
-         data-ja="日々の学術業務では英語を使い、将来の日本での研究に向けて日本語を学んでいます。日課は短く一貫しており、論文やドキュメントの読解、技術語彙の収集、プロジェクトの短い要約執筆で構成されています。これは、正確で責任ある言語システムを目指す私のNLP研究とも整合しています。">
-      </p>
-    </div>
-  </div>
-
-  <!-- 3) Basketball -->
-  <div class="row mt-5">
-    <div class="thumbnail col-md-3">
-      <img class="rounded mx-auto d-block img-fluid"
-           src="/assets/documents/imgs/hobbies/Basketball.png"
-           alt="Basketball">
-    </div>
-    <div class="col-md-9" id="hobbie3">
-      <b class="language"
-         data-en="Basketball"
-         data-ja="バスケットボール"></b>
-      <br/>
-      <p class="mt-2 d-inline justify language"
-         data-en="I play as a shooting guard and practice reading space, managing tempo, and shooting under pressure. Each session has one focus such as footwork or release followed by a short note on progress. The same habits guide my research with measured experiments, short feedback loops, and steady iteration."
-         data-ja="ポジションはシューティングガードで、スペース認識、テンポ管理、プレッシャー下でのシュートを鍛えています。各セッションはフットワークやリリースなど一つのテーマに絞り、最後に簡単な進捗メモを残します。測定可能な実験、短いフィードバックループ、着実な反復という同じ習慣を研究にも当てはめています。">
-      </p>
-    </div>
-  </div>
-</div>
-
+          <!-- Experience Item 4: Pertamina Patra Niaga -->
+          <div class="timeline-card glass-card">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+              <div>
+                <span class="company-badge">Pertamina Patra Niaga</span>
+                <h3 class="role-title" data-en="Data Analyst Intern" data-id="Data Analyst Intern" data-ja="データアナリスト・インターン">Data Analyst Intern</h3>
+              </div>
+              <div class="role-meta">
+                <span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands, Indonesia</span>
+                <span><i class="fa-solid fa-calendar me-1"></i> Jul 2025 – Aug 2025</span>
+              </div>
+            </div>
+            <ul class="experience-list">
+              <li data-en="Developed an interactive Power BI dashboard for Batam's only Green Energy Station (GES) consolidating 500+ daily transactions, covering sales trend monitoring, daily and weekly performance tracking, and station ranking analysis against regional targets." data-id="Mengembangkan dashboard Power BI interaktif untuk Green Energy Station (GES) satu-satunya di Batam yang mengkonsolidasikan 500+ transaksi harian, mencakup pemantauan tren penjualan, pelacakan kinerja harian dan mingguan, serta analisis pemeringkatan stasiun terhadap target regional." data-ja="バタム唯一のグリーンエナジーステーション（GES）向けに1日500件以上の取引を統合するPower BIダッシュボードを開発。売上トレンド監視、日次・週次パフォーマンス追跡、地域目標に対するランキング分析を実現。">
+                Developed an interactive <strong>Power BI dashboard</strong> for Batam's only Green Energy Station (GES) consolidating <strong>500+ daily transactions</strong>.
+              </li>
+              <li data-en="Built a Python-based script processing 3,500+ weekly transactions to identify underperforming periods and surface actionable sales insights, presenting findings to management as data-driven operational recommendations." data-id="Membangun skrip berbasis Python yang memproses 3.500+ transaksi mingguan untuk mengidentifikasi periode berkinerja rendah dan memunculkan wawasan penjualan yang dapat ditindaklanjuti, mempresentasikan temuan kepada manajemen sebagai rekomendasi operasional berbasis data." data-ja="週3,500件以上の取引を処理するPythonスクリプトを構築し、売上不振の期間を特定。実行可能な販売インサイトを経営陣へデータ駆動型オペレーション提言として発表。">
+                Built Python automation scripts processing <strong>3,500+ weekly transactions</strong> to surface actionable sales insights to regional management.
+              </li>
+            </ul>
+            <div class="mt-3 d-flex flex-wrap gap-2">
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">Python Data Analytics</span>
+              <span class="tech-pill">Operational Analytics</span>
+              <span class="tech-pill">Data Pipelines</span>
+            </div>
+          </div>
 
         </div>
       </div>
     </div>
+  </section>
 
-
-				<!-- Education -->
-				<div class="col-md-8 offset-md-1 mb-5" id="educationContent">
-					<div class="container">
-						<div class="row mt-2 language">
-  <!-- Degree title -->
-  <h2
-    data-en="B.Sc. in Computer Science"
-    data-ja="コンピュータサイエンス学士（B.Sc.）"></h2>
-
-  <!-- Institution + dates -->
-  <div class="trnsf-thin"
-       data-en="(Universitas Gadjah Mada, 2023 – present)"
-       data-ja="（ガジャマダ大学、2023年〜在学中）"></div>
-
-  <!-- Expected graduation -->
-  <div class="trnsf-thin">
-    <span data-en="Expected graduation:" data-ja="卒業見込み："></span>
-    <span class="trnsf-italic"
-          data-en="August 2027"
-          data-ja="2027年8月"></span>
-  </div>
-
-  <!-- GPA -->
-  <div class="trnsf-thin">
-    <span data-en="Current GPA:" data-ja="現在のGPA："></span>
-    <span class="trnsf-italic"
-          data-en="3.54 / 4.00"
-          data-ja="3.54 / 4.00"></span>
-  </div>
-
-<!-- Overview paragraph -->
-<p class="mt-1 justify"
-   data-en="I study deep learning, statistical pattern recognition, and natural language processing with emphasis on robustness to noise and domain shift, confidence calibration, selective abstention, and reproducible evaluation. My coursework spans algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, and computer networks. I work mainly in Python and SQL, using PyTorch, TensorFlow, scikit-learn, NumPy, and pandas, plus Hugging Face Transformers and tokenizers and torchaudio for log-mel features. I present results with clear tables and plots that link metrics to the intended decision."
-   data-ja="深層学習、統計的パターン認識、自然言語処理を学び、雑音やドメインシフトに対する頑健性、信頼度の較正、選択的アブステンション、再現可能な評価に重点を置いています。履修は、アルゴリズムとデータ構造、確率・統計、線形代数、微積分、データベース、オペレーティングシステム、コンピュータネットワークにわたります。主に Python と SQL を用い、PyTorch・TensorFlow・scikit-learn・NumPy・pandas に加え、Hugging Face Transformers／tokenizers および torchaudio（log-mel 特徴量）を実務的に使用します。成果は、意図する意思決定に結び付く指標が一目で分かる表や図で提示します。">
-</p>
-
-<!-- Selected projects -->
-<div class="trnsf-thin">
-  <span class="language"
-        data-en="Selected projects"
-        data-ja="主要プロジェクト"></span>
-</div>
-<ul class="mt-1">
-  <li>
-    <span class="language"
-          data-en="Audio Sentiment Classification with MFCC and LSTM"
-          data-ja="MFCC と LSTM による音声感情分類"></span>
-  </li>
-  <li>
-    <span class="language"
-          data-en="Multi-Task Learning for Safety-Relevant Text Classification"
-          data-ja="安全関連テキスト分類のマルチタスク学習"></span>
-  </li>
-  <li>
-    <span class="language"
-          data-en="RAM-Safe Dialogue Summarization with FLAN T5 Small"
-          data-ja="FLAN T5 Small による RAM セーフな対話要約"></span>
-  </li>
-</ul>
-
-
-
-
- 
-
-  <!-- Current academic focus -->
-  
-</div>
-
-					</div>
-				</div>
-
-<!-- Blog -->
-<div class="col-md-8 offset-md-1 mb-5" id="blogContent">
-  <div class="container">
-
-    <!-- 1) Audio Sentiment Classification with MFCC & LSTM -->
-    <div class="clickable mt-4">
-      <div class="h5">
-        <span class="language"
-              data-en="🎧 Audio Sentiment Classification with MFCC and LSTM"
-              data-ja="🎧 MFCC と LSTM による音声感情分類"></span>
+  <!-- Selected Projects Section -->
+  <section id="projects" class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="AI & Analytics Systems" data-id="Sistem AI & Analisis" data-ja="AI・データ分析システム">AI & Analytics Systems</span>
+        <h2 class="section-title" data-en="Selected Projects" data-id="Proyek Pilihan" data-ja="主要プロジェクト">Selected Projects</h2>
       </div>
 
-      <div class="d-none">https://example.com/audio-rnn</div>
+      <div class="row g-4">
+        <!-- Project 1 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="🛡️ Multi-Task Learning for Safety-Critical Text" data-id="🛡️ Multi-Task Learning untuk Teks Kritis Keamanan" data-ja="🛡️ 安全関連テキスト分類のマルチタスク学習">🛡️ Multi-Task Learning for Safety-Critical Text</h3>
+              <p class="project-desc" data-en="Calibrated multi-task NLP model (shared encoder) classifying emotion, GBV, and hate speech across 30,000+ tweets. Temperature & isotonic scaling achieved <10% error at ~90% prediction coverage." data-id="Model NLP multi-task terkalibrasi (shared encoder) untuk klasifikasi emosi, GBV, dan hate speech di 30.000+ tweet. Temperature & isotonic scaling mencapai error <10% pada cakupan prediksi ~90%." data-ja="3万件以上のツイートを対象に感情・GBV・ヘイトスピーチを分類する較正済みマルチタスクNLPモデル。温度法とアイソトニック較正で〜90%のカバレッジ時にエラー10%未満を達成。">
+                Calibrated multi-task NLP model (shared encoder) classifying emotion, GBV, and hate speech across 30,000+ tweets. Temperature & isotonic scaling achieved &lt;10% error at ~90% prediction coverage.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">PyTorch</span>
+                <span class="tech-pill">NLP</span>
+                <span class="tech-pill">Calibration</span>
+                <span class="tech-pill">Multi-Task</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://colab.research.google.com/drive/1AOFmFH8OResrtoWCTvxs2zxkZmXsRzgs?usp=sharing" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-code"></i> Colab
+              </a>
+              <a href="assets/documents/Notebook/RifkySetiawan_UGM_MTL_SafetyRelevantTextClassification.ipynb" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              </a>
+            </div>
+          </div>
+        </div>
 
-      <div class="blog-short mt-2 language"
-           data-en="Lightweight MFCC audio sentiment classifier for constrained devices with RAM-friendly preprocessing. Compact LSTM with a GRU baseline, macro-F1 focus with per-class confusion analysis, using TESS with two female speakers and seven emotions with a stratified split and a fixed seed."
-           data-ja="制約のあるデバイス向けの軽量 MFCC 音声感情分類器。RAM に優しい前処理、コンパクトな LSTM と GRU ベースライン、macro-F1 とクラス別混同行列に基づく評価。女性話者 2 名・感情 7 種の TESS を用い、固定シードの層化分割を採用。"></div>
+        <!-- Project 2 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="🧾 RAM-Safe Dialogue Summarization with FLAN-T5" data-id="🧾 Ringkasan Dialog RAM-Safe dengan FLAN-T5" data-ja="🧾 FLAN-T5 による RAM セーフな対話要約">🧾 RAM-Safe Dialogue Summarization with FLAN-T5</h3>
+              <p class="project-desc" data-en="Fine-tuned FLAN-T5 Small on 13,460 dialogues with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3/19.7/38.2 with entailment checks in &lt;1.3 GB memory deployment." data-id="Mentuning FLAN-T5 Small pada 13.460 dialog dengan prefixing instruksi dan safe batching, mencapai ROUGE-1/2/L sebesar 41.3/19.7/38.2 dengan pengujian fakta di memori &lt;1.3 GB." data-ja="13,460件の対話データでFLAN-T5 Smallをファインチューニング。1.3 GB未満のメモリ消費でROUGE-1/2/L (41.3/19.7/38.2) と事実性チェックを実現。">
+                Fine-tuned FLAN-T5 Small on 13,460 dialogues with instruction prefixing and safe batching, achieving ROUGE-1/2/L of 41.3/19.7/38.2 with entailment checks in &lt;1.3 GB memory deployment.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">FLAN-T5</span>
+                <span class="tech-pill">Hugging Face</span>
+                <span class="tech-pill">ROUGE</span>
+                <span class="tech-pill">LLM</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://colab.research.google.com/drive/1Jgw6KNWPdpixVXI8UzZ6Q_ovUPyvjLUh?usp=sharing" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-code"></i> Colab
+              </a>
+              <a href="assets/documents/Notebook/RifkySetiawan_UGM_DialogueSummarization_FLANT5Small.ipynb" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              </a>
+            </div>
+          </div>
+        </div>
 
-      <div class="blog-actions mt-2">
-  <a class="btn-pill colab"
-     href="https://colab.research.google.com/drive/1LsYR1B59HFoc9dTd7dGA28A8IZCvxBQc?usp=sharing"
-     target="_blank" rel="noopener">
-    <svg class="colab" role="img" aria-label="Colab"><use href="#icon-colab"/></svg>
-    <span class="language" data-en="Open in Colab" data-ja="Colabで開く"></span>
-  </a>
-  <a class="btn-pill" href="/assets/documents/Notebook/RifkySetiawan_UGM_AudioSentiment_MFCC_LSTM.ipynb" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-lines" aria-hidden="true"></i>
-    <span class="language" data-en="Notebook" data-ja="ノートブック"></span>
-  </a>
-  <a class="btn-pill" href="/assets/reports/AudioSentiment_RNN_Report.pdf" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-pdf" aria-hidden="true"></i>
-    <span class="language" data-en="Report (PDF)" data-ja="レポート（PDF）"></span>
-  </a>
-</div>
+        <!-- Project 3 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="🎧 Audio Sentiment Classification (MFCC + LSTM)" data-id="🎧 Klasifikasi Sentimen Audio (MFCC + LSTM)" data-ja="🎧 MFCC と LSTM による音声感情分類">🎧 Audio Sentiment Classification (MFCC + LSTM)</h3>
+              <p class="project-desc" data-en="Lightweight MFCC audio sentiment classifier for constrained edge devices. Compact LSTM architecture with GRU baselines and macro-F1 evaluation across seven emotion categories." data-id="Klasifikasi sentimen audio MFCC ringan untuk perangkat terbatas. Arsitektur LSTM kompak dengan baseline GRU dan evaluasi macro-F1 pada tujuh kategori emosi." data-ja="制約のあるデバイス向け軽量MFCC音声感情分類器。7つの感情カテゴリにおいてMacro-F1で評価したコンパクトなLSTMおよびGRUモデル。">
+                Lightweight MFCC audio sentiment classifier for constrained edge devices. Compact LSTM architecture with GRU baselines and macro-F1 evaluation across seven emotion categories.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">Audio Processing</span>
+                <span class="tech-pill">MFCC</span>
+                <span class="tech-pill">LSTM</span>
+                <span class="tech-pill">PyTorch</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://colab.research.google.com/drive/1LsYR1B59HFoc9dTd7dGA28A8IZCvxBQc?usp=sharing" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-code"></i> Colab
+              </a>
+              <a href="assets/documents/Notebook/RifkySetiawan_UGM_AudioSentiment_MFCC_LSTM.ipynb" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              </a>
+            </div>
+          </div>
+        </div>
 
+        <!-- Project 4 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="🚭 Quit-Smoking Dialogue Chatbot" data-id="🚭 Chatbot Dialog Berhenti Merokok" data-ja="🚭 禁煙対話チャットボット">🚭 Quit-Smoking Dialogue Chatbot</h3>
+              <p class="project-desc" data-en="Empathetic dialogue system with explicit safety guardrails, lightweight intent recognition, and finite state machine backed by trusted medical knowledge bases." data-id="Sistem dialog empatis dengan guardrail keamanan terenkripsi, pengenalan intent ringan, dan finite state machine berdasar basis pengetahuan medis terverifikasi." data-ja="軽量なインテント認識とステートマシンで、共感的な対話と明示的なセーフティガードレールを備えた禁煙支援チャットボット。">
+                Empathetic dialogue system with explicit safety guardrails, lightweight intent recognition, and finite state machine backed by trusted medical knowledge bases.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">NLP</span>
+                <span class="tech-pill">Dialogue Agents</span>
+                <span class="tech-pill">RAG</span>
+                <span class="tech-pill">Python</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://colab.research.google.com/drive/1xYvUTvkMezokuqlgfcWEY5nMh9IkUtmY?usp=sharing" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-code"></i> Colab
+              </a>
+              <a href="assets/documents/Notebook/RifkySetiawan_UGM_Qudud_QuitSmokingChatbot.ipynb" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              </a>
+            </div>
+          </div>
+        </div>
 
-      <div class="blog-tags mt-2">
-        <span class="chip language" data-en="speech" data-ja="音声"></span>
-        <span class="chip language" data-en="audio" data-ja="オーディオ"></span>
-        <span class="chip language" data-en="mfcc" data-ja="MFCC"></span>
-        <span class="chip language" data-en="lstm" data-ja="LSTM"></span>
-        <span class="chip language" data-en="macro-f1" data-ja="Macro-F1"></span>
+        <!-- Project 5 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="🩺 Skin Lesion Classification (GLCM & LBP)" data-id="🩺 Klasifikasi Lesi Kulit (GLCM & LBP)" data-ja="🩺 GLCM と LBP による皮膚病変分類">🩺 Skin Lesion Classification (GLCM & LBP)</h3>
+              <p class="project-desc" data-en="Interpretable dermatological triage model combining hair suppression, spatial normalization, GLCM texture features, and LBP descriptors across 900+ skin lesion images." data-id="Model triase dermatologi yang terinterpretasikan menggabungkan penekanan rambut, normalisasi spasial, fitur tekstur GLCM, dan deskriptor LBP di 900+ gambar." data-ja="毛髪抑制、空間正規化、GLCMテクスチャ特徴量、LBP記述子を組合せた900枚以上の皮膚病変画像に対する透明性の高い皮膚科トリアージモデル。">
+                Interpretable dermatological triage model combining hair suppression, spatial normalization, GLCM texture features, and LBP descriptors across 900+ skin lesion images.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">Computer Vision</span>
+                <span class="tech-pill">GLCM</span>
+                <span class="tech-pill">LBP</span>
+                <span class="tech-pill">Scikit-learn</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="https://colab.research.google.com/drive/1peSG_FxQ5GynxEQRoEuRCQ4z7G-n4yXt?usp=sharing" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-code"></i> Colab
+              </a>
+              <a href="assets/documents/Notebook/RifkySetiawan_UGM_SkinLesionClassification_GLCM_LBP.ipynb" target="_blank" class="btn-project-link">
+                <i class="fa-solid fa-book-journal-whills"></i> Notebook
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="col-md-6 col-lg-4">
+          <div class="project-card glass-card">
+            <div>
+              <h3 class="project-title" data-en="📊 Market Sentiment Divergence Warehouse" data-id="📊 Gudang Data & Sentimen Pasar IDX" data-ja="📊 市場感情・ファンダメンタル分析">📊 Market Sentiment Divergence Warehouse</h3>
+              <p class="project-desc" data-en="Medallion data architecture pipeline consolidating financial datasets and IndoBERT-labeled stock news into a Star Schema SQLite data warehouse & Power BI dashboard." data-id="Pipeline data Medallion yang mengkonsolidasikan dataset keuangan dan berita berlabel IndoBERT ke dalam data warehouse Star Schema SQLite & dashboard Power BI." data-ja="金融データセットとIndoBERTラベル付きニュースをスター・スキーマSQLiteデータウェアハウスおよびPower BIダッシュボードに統合。">
+                Medallion data architecture pipeline consolidating financial datasets and IndoBERT-labeled stock news into a Star Schema SQLite data warehouse & Power BI dashboard.
+              </p>
+              <div class="d-flex flex-wrap gap-1 mb-3">
+                <span class="tech-pill">Medallion ETL</span>
+                <span class="tech-pill">Power BI</span>
+                <span class="tech-pill">SQLite</span>
+                <span class="tech-pill">IndoBERT</span>
+              </div>
+            </div>
+            <div class="project-actions">
+              <a href="#experience" class="btn-project-link">
+                <i class="fa-solid fa-circle-info"></i> Details
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- 2) Multi-Task Learning for Safety-Relevant Text Classification -->
-    <div class="clickable mt-4">
-      <div class="h5">
-        <span class="language"
-              data-en="🛡️ Multi-Task Learning for Safety-Relevant Text Classification"
-              data-ja="🛡️ 安全関連テキスト分類のマルチタスク学習"></span>
+  <!-- Leadership Experience Section -->
+  <section id="leadership" class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="Community & Direction" data-id="Komunitas & Organisasi" data-ja="組織・リーダーシップ">Community & Direction</span>
+        <h2 class="section-title" data-en="Leadership Experience" data-id="Pengalaman Kepemimpinan" data-ja="リーダーシップ経験">Leadership Experience</h2>
       </div>
 
-      <div class="d-none">https://example.com/mtl-safety-text</div>
+      <div class="row g-4">
+        <!-- Leadership 1 -->
+        <div class="col-md-4">
+          <div class="leadership-card glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="tech-pill">UGM KOMATIK</span>
+              <span class="small text-muted">Oct 2024 – Oct 2025</span>
+            </div>
+            <h3 class="h5 brand-font mb-1" data-en="Vice Head, Data Mining & AI Division" data-id="Vice Head, Divisi Data Mining & AI" data-ja="副責任者（データマイニング＆AI部門）">Vice Head, Data Mining & AI Division</h3>
+            <p class="small text-muted mb-3">Komunitas Mahasiswa TIK UGM | Yogyakarta, Indonesia</p>
+            <p class="small text-muted mb-0" data-en="Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops." data-id="Memimpin seleksi internal GEMASTIK (divisi Data Mining), meninjau 20+ proposal untuk mengamankan 10 delegasi nasional, serta menjalin kemitraan dengan 2 organisasi eksternal untuk menyelenggarakan workshop pelatihan AI." data-ja="GEMASTIK（データマイニング部門）の学内選考を主導し、20件以上の企画書を審査して全国代表10名を獲得。外部2団体と連携しAI・データマイニング研修を開催。">
+              Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops.
+            </p>
+          </div>
+        </div>
 
-      <div class="blog-short mt-2 language"
-           data-en="Shared encoder model for emotion, GBV, and hate or offense with label alignment and stratified splits. Confidence calibration via temperature or isotonic scaling, risk–coverage curves, per-class error analysis, and an analyst-assist framing with low-confidence abstention."
-           data-ja="感情・GBV・ヘイト／攻撃を対象とする共有エンコーダ。ラベル整合と層化分割を実施。温度法またはアイソトニック回帰による信頼度較正、リスクとカバレッジ曲線、クラス別誤差分析を含む。低信頼時の棄権を備え、アナリスト支援として設計。"></div>
+        <!-- Leadership 2 -->
+        <div class="col-md-4">
+          <div class="leadership-card glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="tech-pill">Batam Campus Expo</span>
+              <span class="small text-muted">Aug 2024 – Feb 2025</span>
+            </div>
+            <h3 class="h5 brand-font mb-1" data-en="Founder & General Coordinator" data-id="Founder & General Coordinator" data-ja="創設者・総合コーディネーター">Founder & General Coordinator</h3>
+            <p class="small text-muted mb-3">Batam Campus Expo 2025 | Riau Islands, Indonesia</p>
+            <p class="small text-muted mb-0" data-en="Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors and garnering coverage across 9 regional media outlets." data-id="Mendirikan dan mengarahkan campus expo berskala besar pertama di Batam, memimpin tim beranggotakan 138 orang untuk menghubungkan 2.000+ siswa dari 70 SMA dengan 32 institusi, mengamankan sponsor ~IDR 30Juta dari 10 perusahaan." data-ja="バタム初の大型キャンパスエキスポを創考・統括し、138名のチームを率いて高校70校2,000名以上の生徒と32機関を繋ぐ。企業10社から約3,000万ルピアのスポンサーシップを獲得。">
+              Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors.
+            </p>
+          </div>
+        </div>
 
-      <div class="blog-actions mt-2">
-  <a class="btn-pill colab"
-     href="https://colab.research.google.com/drive/1AOFmFH8OResrtoWCTvxs2zxkZmXsRzgs?usp=sharing"
-     target="_blank" rel="noopener">
-    <svg class="colab" role="img" aria-label="Colab"><use href="#icon-colab"/></svg>
-    <span class="language" data-en="Open in Colab" data-ja="Colabで開く"></span>
-  </a>
-  <a class="btn-pill" href="/assets/documents/Notebook/RifkySetiawan_UGM_MTL_SafetyRelevantTextClassification.ipynb" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-lines" aria-hidden="true"></i>
-    <span class="language" data-en="Notebook" data-ja="ノートブック"></span>
-  </a>
-  <a class="btn-pill" href="/assets/reports/MTL_Safety_Text_Report.pdf" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-pdf" aria-hidden="true"></i>
-    <span class="language" data-en="Report (PDF)" data-ja="レポート（PDF）"></span>
-  </a>
-</div>
-
-
-      <div class="blog-tags mt-2">
-        <span class="chip language" data-en="nlp" data-ja="NLP"></span>
-        <span class="chip language" data-en="multitask" data-ja="マルチタスク"></span>
-        <span class="chip language" data-en="calibration" data-ja="較正"></span>
-        <span class="chip language" data-en="reliability" data-ja="信頼性"></span>
-        <span class="chip language" data-en="safety" data-ja="安全性"></span>
+        <!-- Leadership 3 -->
+        <div class="col-md-4">
+          <div class="leadership-card glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <span class="tech-pill">Awak Gadjah Mada</span>
+              <span class="small text-muted">Feb 2024 – Feb 2025</span>
+            </div>
+            <h3 class="h5 brand-font mb-1" data-en="Chairman" data-id="Ketua Umum" data-ja="代表">Chairman</h3>
+            <p class="small text-muted mb-3">Awak Gadjah Mada | Yogyakarta, Indonesia</p>
+            <p class="small text-muted mb-0" data-en="Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities to fund university preparation programs." data-id="Memimpin organisasi beranggotakan 36 orang untuk mengulirkan inisiatif penjangkauan pendidikan di 16 sekolah, mengamankan sponsor IDR 12Juta dan kemitraan dengan 3 entitas pemerintah daerah." data-ja="36名の組織を指揮して16高校への教育アウトリーチイニシアチブを立ち上げ、企業スポンサーシップ1,200万ルピアおよび地方政府3機関との連携を確保。">
+              Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- 3) RAM-Safe Dialogue Summarization with FLAN T5 Small -->
-    <div class="clickable mt-4">
-      <div class="h5">
-        <span class="language"
-              data-en="🧾 RAM-Safe Dialogue Summarization with FLAN T5 Small"
-              data-ja="🧾 FLAN-T5 Small による RAM セーフな対話要約"></span>
+  <!-- Education & Honors Section -->
+  <section id="education" class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="Academic Background" data-id="Latar Belakang Akademik" data-ja="学歴・受賞歴">Academic Background</span>
+        <h2 class="section-title" data-en="Education & Achievements" data-id="Pendidikan & Prestasi" data-ja="学歴と受賞歴">Education & Achievements</h2>
       </div>
 
-      <div class="d-none">https://example.com/ram-safe-t5</div>
+      <div class="row g-4">
+        <!-- Education Card -->
+        <div class="col-lg-6">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="p-3 rounded-3 bg-primary bg-opacity-10 text-primary fs-3">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <div>
+                <h3 class="h4 brand-font mb-0">Universitas Gadjah Mada</h3>
+                <span class="text-muted small">Yogyakarta, Indonesia | 2023 – Present</span>
+              </div>
+            </div>
+            <h4 class="h5 fw-bold text-primary mb-2">B.Sc. in Computer Science</h4>
+            <p class="mb-3">
+              <strong data-en="Current GPA:" data-id="IPK Saat Ini:" data-ja="現在のGPA：">Current GPA:</strong> 
+              <span class="badge bg-success bg-opacity-20 text-success fs-6 px-3 py-2">3.54 / 4.00</span>
+            </p>
+            <p class="text-muted small mb-0" data-en="Coursework covers algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, machine learning, and computer networks." data-id="Mata kuliah mencakup algoritma dan struktur data, probabilitas dan statistik, aljabar linier, kalkulus, basis data, sistem operasi, machine learning, dan jaringan komputer." data-ja="アルゴリズムとデータ構造、確率・統計、線形代数、微積分、データベース、オペレーティングシステム、機械学習、ネットワーク等を履修。">
+              Coursework covers algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, machine learning, and computer networks.
+            </p>
+          </div>
+        </div>
 
-      <div class="blog-short mt-2 language"
-           data-en="FLAN T5 Small with instruction prefixing, safe batching, and controlled decoding. Reproducible ROUGE-1/-2/-L pipeline with simple entailment-based factuality checks on DialogSum under CC BY-NC-SA 4.0."
-           data-ja="FLAN-T5 Small。命令プレフィックス、安全なバッチング、制御付きデコードを採用。DialogSum（CC BY-NC-SA 4.0）で ROUGE-1／-2／-L を再現可能に評価し、含意に基づく簡易ファクトチェックを実施。"></div>
-
-      <div class="blog-actions mt-2">
-  <a class="btn-pill colab"
-     href="https://colab.research.google.com/drive/1Jgw6KNWPdpixVXI8UzZ6Q_ovUPyvjLUh?usp=sharing"
-     target="_blank" rel="noopener">
-    <svg class="colab" role="img" aria-label="Colab"><use href="#icon-colab"/></svg>
-    <span class="language" data-en="Open in Colab" data-ja="Colabで開く"></span>
-  </a>
-  <a class="btn-pill" href="/assets/documents/Notebook/RifkySetiawan_UGM_DialogueSummarization_FLANT5Small.ipynb" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-lines" aria-hidden="true"></i>
-    <span class="language" data-en="Notebook" data-ja="ノートブック"></span>
-  </a>
-  <a class="btn-pill" href="/assets/reports/RAMSafe_T5_Summarization.pdf" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-pdf" aria-hidden="true"></i>
-    <span class="language" data-en="Report (PDF)" data-ja="レポート（PDF）"></span>
-  </a>
-</div>
-
-
-      <div class="blog-tags mt-2">
-        <span class="chip language" data-en="nlp" data-ja="NLP"></span>
-        <span class="chip language" data-en="summarization" data-ja="要約"></span>
-        <span class="chip language" data-en="flan-t5" data-ja="FLAN-T5"></span>
-        <span class="chip language" data-en="rouge" data-ja="ROUGE"></span>
-        <span class="chip language" data-en="factuality" data-ja="事実性"></span>
-      </div>
-    </div>
-
-    <!-- 4) Quit-Smoking Dialogue Chatbot -->
-    <div class="clickable mt-4">
-      <div class="h5">
-        <span class="language"
-              data-en="🚭 Quit-Smoking Dialogue Chatbot"
-              data-ja="🚭 禁煙対話チャットボット"></span>
-      </div>
-
-      <div class="d-none">https://example.com/quit-smoking-chatbot</div>
-
-      <div class="blog-short mt-2 language"
-           data-en="Empathetic dialogue with explicit safety guardrails using lightweight intents and slots and a simple state machine. Knowledge base curated from WebMD, Mayo Clinic, and Quit Australia with URLs and timestamps preserved and non-medical-advice disclaimers."
-           data-ja="軽量インテントとスロット、簡易ステートマシンで、共感的な対話と明示的ガードレールを提供。WebMD・Mayo Clinic・Quit Australia 由来の知識ベースを整備し、URL と取得時刻を保持。医療助言ではない旨を明記。"></div>
-
-      <div class="blog-actions mt-2">
-  <a class="btn-pill colab"
-     href="https://colab.research.google.com/drive/1xYvUTvkMezokuqlgfcWEY5nMh9IkUtmY?usp=sharing"
-     target="_blank" rel="noopener">
-    <svg class="colab" role="img" aria-label="Colab"><use href="#icon-colab"/></svg>
-    <span class="language" data-en="Open in Colab" data-ja="Colabで開く"></span>
-  </a>
-  <a class="btn-pill" href="/assets/documents/Notebook/RifkySetiawan_UGM_Qudud_QuitSmokingChatbot.ipynb" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-lines" aria-hidden="true"></i>
-    <span class="language" data-en="Notebook" data-ja="ノートブック"></span>
-  </a>
-</div>
-
-
-      <div class="blog-tags mt-2">
-        <span class="chip language" data-en="nlp" data-ja="NLP"></span>
-        <span class="chip language" data-en="dialogue" data-ja="対話"></span>
-        <span class="chip language" data-en="hci" data-ja="HCI"></span>
-        <span class="chip language" data-en="safety" data-ja="安全性"></span>
-        <span class="chip language" data-en="rag" data-ja="RAG"></span>
+        <!-- Honors & Competitions Card -->
+        <div class="col-lg-6">
+          <div class="glass-card p-4 h-100">
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="p-3 rounded-3 bg-warning bg-opacity-10 text-warning fs-3">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div>
+                <h3 class="h4 brand-font mb-0" data-en="Honors & Awards" data-id="Penghargaan & Kompetisi" data-ja="受賞歴・表彰">Honors & Awards</h3>
+                <span class="text-muted small" data-en="Competitions & Recognition" data-id="Kompetisi Tingkat Nasional" data-ja="コンペティション実績">Competitions & Recognition</span>
+              </div>
+            </div>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-3 d-flex gap-3 align-items-start">
+                <span class="badge bg-warning text-dark px-2 py-1 mt-1">2024</span>
+                <div>
+                  <strong class="d-block" data-en="🏆 Top 10 UGM Delegate (out of 23 teams)" data-id="🏆 Top 10 UGM Delegate (dari 23 tim)" data-ja="🏆 UGM代表 トップ10（23チーム中）">🏆 Top 10 UGM Delegate (out of 23 teams)</strong>
+                  <span class="small text-muted" data-en="Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)" data-id="Data Mining — GEMASTIK 2024 (Lolos Semifinal Nasional)" data-ja="データマイニング部門 — GEMASTIK 2024（全国準決勝進出）">Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)</span>
+                </div>
+              </li>
+              <li class="mb-3 d-flex gap-3 align-items-start">
+                <span class="badge bg-secondary text-white px-2 py-1 mt-1">2023</span>
+                <div>
+                  <strong class="d-block" data-en="🎖️ 7th Place out of 65 teams" data-id="🎖️ Juara 7 dari 65 tim" data-ja="🎖️ 第7位（65チーム中）">🎖️ 7th Place out of 65 teams</strong>
+                  <span class="small text-muted" data-en="Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-id="Kompetisi Data Science — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-ja="データサイエンスコンペ — GELAR RASA 2023（東ジャワUPNヴェテラン大学）">Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)</span>
+                </div>
+              </li>
+              <li class="d-flex gap-3 align-items-start">
+                <span class="badge bg-secondary text-white px-2 py-1 mt-1">2023</span>
+                <div>
+                  <strong class="d-block" data-en="🥈 1st Runner-Up" data-id="🥈 Juara 2 (1st Runner-Up)" data-ja="🥈 準優勝">🥈 1st Runner-Up</strong>
+                  <span class="small text-muted" data-en="Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)" data-id="Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)" data-ja="Contest of Wits — Festival Karakter 2023（ガジャマダ大学）">Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- 5) Skin Lesion Classification with GLCM & LBP -->
-    <div class="clickable mt-4">
-      <div class="h5">
-        <span class="language"
-              data-en="🩺 Skin Lesion Classification with GLCM and LBP"
-              data-ja="🩺 GLCM と LBP による皮膚病変分類"></span>
+  <!-- Technical Skills Section -->
+  <section id="skills" class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="Stack & Competencies" data-id="Teknologi & Keahlian" data-ja="技術スタック">Stack & Competencies</span>
+        <h2 class="section-title" data-en="Technical Skills" data-id="Keahlian Teknis" data-ja="技術スキル">Technical Skills</h2>
       </div>
 
-      <div class="d-none">https://example.com/skin-disease-classical</div>
-
-      <div class="blog-short mt-2 language"
-           data-en="Transparent baseline for dermatology triage with hair suppression, inpainting, spatial normalization, and Gaussian smoothing. Global color stats with GLCM and LBP features plus classic classifiers with grid search on about 900 images across nine classes."
-           data-ja="皮膚科トリアージ向けの透明なベースライン。毛髪抑制とインペインティング、空間正規化とガウシアン平滑化、色統計、GLCM と LBP 特徴を使用。約 900 枚・9 クラスで、グリッドサーチ付きの古典的分類器を比較。"></div>
-
-      <div class="blog-actions mt-2">
-  <a class="btn-pill colab"
-     href="https://colab.research.google.com/drive/1peSG_FxQ5GynxEQRoEuRCQ4z7G-n4yXt?usp=sharing"
-     target="_blank" rel="noopener">
-    <svg class="colab" role="img" aria-label="Colab"><use href="#icon-colab"/></svg>
-    <span class="language" data-en="Open in Colab" data-ja="Colabで開く"></span>
-  </a>
-  <a class="btn-pill" href="/assets/documents/Notebook/RifkySetiawan_UGM_SkinLesionClassification_GLCM_LBP.ipynb" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-lines" aria-hidden="true"></i>
-    <span class="language" data-en="Notebook" data-ja="ノートブック"></span>
-  </a>
-  <a class="btn-pill" href="/assets/reports/SkinDisease_Handcrafted_Report.pdf" target="_blank" rel="noopener">
-    <i class="fa-light fa-file-pdf" aria-hidden="true"></i>
-    <span class="language" data-en="Report (PDF)" data-ja="レポート（PDF）"></span>
-  </a>
-</div>
-
-
-      <div class="blog-tags mt-2">
-        <span class="chip language" data-en="classical-ml" data-ja="クラシカルML"></span>
-        <span class="chip language" data-en="interpretability" data-ja="説明性"></span>
-        <span class="chip language" data-en="healthcare" data-ja="ヘルスケア"></span>
-        <span class="chip language" data-en="glcm" data-ja="GLCM"></span>
-        <span class="chip language" data-en="lbp" data-ja="LBP"></span>
-        <span class="chip language" data-en="reproducibility" data-ja="再現性"></span>
-      </div>
-    </div>
-
-  </div>
-</div>
-
-
-
-
-
-
-<!-- Academic / Work & Leadership Experience -->
-<div class="col-md-8 offset-md-1 mb-5" id="academicContent">
-  <div class="container">
-
-    <!-- Work Experience -->
-    <div class="row mt-2 language">
-      <h2 class="academic-year-h2" data-en="Work Experience" data-ja="職務経験"></h2>
-
-      <!-- 1. Science Tokyo -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="AI Research Intern — Institute of Science Tokyo (Science Tokyo)"
-                data-ja="AIリサーチ・インターン — 東京科学大学（Science Tokyo）"></span>
+      <div class="row g-4">
+        <!-- Programming & DB -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category-card glass-card">
+            <div class="skill-category-title">
+              <i class="fa-solid fa-code"></i>
+              <span data-en="Programming & DB" data-id="Pemrograman & DB" data-ja="プログラミング & DB">Programming & DB</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-pill">Python</span>
+              <span class="tech-pill">SQL</span>
+              <span class="tech-pill">Golang</span>
+              <span class="tech-pill">C++</span>
+              <span class="tech-pill">JavaScript</span>
+              <span class="tech-pill">BigQuery</span>
+              <span class="tech-pill">Neo4j (Cypher)</span>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Tokyo, Japan | Apr 2026 – Present" data-ja="東京（日本） | 2026年4月 – 現在"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Constructed temporal event knowledge graphs from 50,000 GDELT political events each for the USA and Indonesia via a SQL-Cypher pipeline into Neo4j, applying actor normalization and entity resolution, and identifying a 115–138 day cooperative-to-conflict causal latency across 468,000+ actor interaction sequences."
-            data-ja="米国およびインドネシアの各5万件のGDELT政治イベントからSQL-Cypherパイプライン経由でNeo4jへ時系列ナレッジグラフを構築。アクター正規化とエンティティ解消を適用し、46.8万件以上の相互作用シーケンスにおいて115〜138日間の協調・対立因果レイテンシーを特定。"></span></li>
-          <li><span class="language"
-            data-en="Trained a dual-head Temporal Graph Network (TGN) with gSpan-lite subgraph features for 4-class relation type prediction on the Indonesian political event graph, outperforming XGBoost and logistic regression baselines across single-era and multi-year data scopes."
-            data-ja="インドネシアの政治イベントグラフ上で4クラス関係タイプ予測を行うgSpan-liteサブグラフ特徴量を備えたデュアルヘッドTemporal Graph Network（TGN）を学習し、単一 bucket・複数年スコープでXGBoostやロジスティック回帰のベースラインを凌駕。"></span></li>
-        </ul>
-      </div>
 
-      <!-- 2. Komdigi -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="AI Engineer (Part-time) — Ministry of Communications and Digital Affairs (Komdigi)"
-                data-ja="AIエンジニア（パートタイム） — インドネシア通信デジタル省（Komdigi）"></span>
+        <!-- Data & Analytics -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category-card glass-card">
+            <div class="skill-category-title">
+              <i class="fa-solid fa-chart-column"></i>
+              <span data-en="Data & Analytics" data-id="Data & Analitis" data-ja="データ & 分析">Data & Analytics</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-pill">Power BI</span>
+              <span class="tech-pill">DAX</span>
+              <span class="tech-pill">Excel (VBA)</span>
+              <span class="tech-pill">Medallion ETL</span>
+              <span class="tech-pill">Star Schema</span>
+              <span class="tech-pill">Statistical Analysis</span>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Remote, Indonesia | Feb 2026 – Jun 2026" data-ja="リモート（インドネシア） | 2026年2月 – 2026年6月"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Engineered a 200M+ token Indonesian language corpus with strict preprocessing (deduplication, toxic text filtering, and character encoding correction) optimized for government, public news, and informal social media domains."
-            data-ja="政府、ニュース、ソーシャルメディア領域向けに最適化された2億トークン以上のインドネシア語コーパスを厳密な前処理（重複除去、有害テキストフィルタリング、文字エンコーディング補正）により構築。"></span></li>
-          <li><span class="language"
-            data-en="Produced 20,000 synthetic SFT instruction samples across 4 task types (article summarization, issue analysis, ABSA, and contextual chatbot) to fine-tune a Qwen3-4B-Base model on digital dialect, sarcasm, and aspect-based sentiment patterns in Indonesian text."
-            data-ja="4つのタスクタイプ（記事要約、課題分析、ABSA、文脈チャットボット）にわたる2万件の合成SFT指示文サンプルを生成し、Qwen3-4B-Baseモデルをインドネシア語の方言・皮肉・アスペクト指向感情パターンにファインチューニング。"></span></li>
-        </ul>
-      </div>
 
-      <!-- 3. IDX -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="Data Management Intern (Market Development) — Indonesia Stock Exchange (IDX)"
-                data-ja="データマネジメント・インターン（市場開発部門） — インドネシア証券取引所（IDX）"></span>
+        <!-- ML & Frameworks -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category-card glass-card">
+            <div class="skill-category-title">
+              <i class="fa-solid fa-brain"></i>
+              <span data-en="ML & Frameworks" data-id="ML & Framework" data-ja="ML & フレームワーク">ML & Frameworks</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-pill">PyTorch</span>
+              <span class="tech-pill">TensorFlow</span>
+              <span class="tech-pill">Hugging Face</span>
+              <span class="tech-pill">Scikit-learn</span>
+              <span class="tech-pill">Temporal Graph Net</span>
+              <span class="tech-pill">Ultralytics (YOLO)</span>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Riau Islands, Indonesia | Jan 2026 – Mar 2026" data-ja="リアウ諸島（インドネシア） | 2026年1月 – 2026年3月"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Built a Medallion data pipeline (Bronze-Silver-Gold) using Python and SQLite, consolidating 6 public datasets covering 604 listed companies, 55-day OHLCV trends, and 3,300+ IndoBERT-labeled news articles into a Star Schema data warehouse with a fully automated ETL script."
-            data-ja="PythonとSQLiteを用いてメダリオン・データパイプライン（Bronze-Silver-Gold）を構築。上場企業604社、55日間のOHLCVトレンド、3,300件以上のIndoBERTラベル付きニュース記事を統合するスター・スキーマデータウェアハウスを自動化ETLスクリプトで開発。"></span></li>
-          <li><span class="language"
-            data-en="Developed a Power BI dashboard with SQL views and DAX measures to visualize fundamental-sentiment divergence across 114 liquid stocks, using the January 2026 MSCI rebalancing panic as a case study for the Market Development team's Sekolah Pasar Modal (SPM) program."
-            data-ja="114銘柄の流動株におけるファンダメンタルと感情の乖離を可視化するPower BIダッシュボード（SQLビュー＆DAXメジャー）を開発し、2026年1月のMSCIリバランスパニックをケーススタディとして市場開発チームのSPMプログラムに貢献。"></span></li>
-        </ul>
-      </div>
 
-      <!-- 4. Pertamina Patra Niaga -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="Data Analyst Intern — Pertamina Patra Niaga"
-                data-ja="データアナリスト・インターン — Pertamina Patra Niaga"></span>
+        <!-- Tools & Languages -->
+        <div class="col-md-6 col-lg-3">
+          <div class="skill-category-card glass-card">
+            <div class="skill-category-title">
+              <i class="fa-solid fa-toolbox"></i>
+              <span data-en="Tools & Languages" data-id="Alat & Bahasa" data-ja="ツール & 言語">Tools & Languages</span>
+            </div>
+            <div class="d-flex flex-wrap gap-2">
+              <span class="tech-pill">Git</span>
+              <span class="tech-pill">Docker</span>
+              <span class="tech-pill">Jupyter</span>
+              <span class="tech-pill">LaTeX</span>
+              <span class="tech-pill">Indonesian (Native)</span>
+              <span class="tech-pill">English (DET 120)</span>
+              <span class="tech-pill">Japanese (JLPT N5)</span>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Riau Islands, Indonesia | Jul 2025 – Aug 2025" data-ja="リアウ諸島（インドネシア） | 2025年7月 – 2025年8月"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Developed an interactive Power BI dashboard for Batam's only Green Energy Station (GES) consolidating 500+ daily transactions, covering sales trend monitoring, daily and weekly performance tracking, and station ranking analysis against regional targets."
-            data-ja="バタム唯一のグリーンエナジーステーション（GES）向けに1日500件以上の取引を統合するPower BIダッシュボードを開発。売上トレンド監視、日次・週次パフォーマンス追跡、地域目標に対するランキング分析を実現。"></span></li>
-          <li><span class="language"
-            data-en="Built a Python-based script processing 3,500+ weekly transactions to identify underperforming periods and surface actionable sales insights, presenting findings to management as data-driven operational recommendations."
-            data-ja="週3,500件以上の取引を処理するPythonスクリプトを構築し、売上不振の期間を特定。実行可能な販売インサイトを経営陣へデータ駆動型オペレーション提言として発表。"></span></li>
-        </ul>
       </div>
     </div>
+  </section>
 
-    <!-- Leadership Experience -->
-    <div class="row mt-5 language" id="leadershipSection">
-      <h2 class="academic-year-h2" data-en="Leadership Experience" data-ja="リーダーシップ経験"></h2>
-
-      <!-- Vice Head, KOMATIK UGM -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="Vice Head, Data Mining & AI Division — Komunitas Mahasiswa Teknologi Informasi dan Komunikasi UGM"
-                data-ja="副責任者（データマイニング＆AI部門） — UGM KOMATIK"></span>
-        </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Yogyakarta, Indonesia | Oct 2024 – Oct 2025" data-ja="ジョグジャカルタ（インドネシア） | 2024年10月 – 2025年10月"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops."
-            data-ja="GEMASTIK（データマイニング部門）の学内選考を主導し、20件以上の企画書を審査して全国代表10名を獲得。外部2団体と連携しAI・データマイニング研修ワークショップを開催。"></span></li>
-        </ul>
+  <!-- Hobbies / Personal Gallery Section -->
+  <section class="py-5">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag" data-en="Beyond the Screen" data-id="Di Luar Pekerjaan" data-ja="趣味・活動">Beyond the Screen</span>
+        <h2 class="section-title" data-en="Personal Pursuits" data-id="Kegiatan & Hobi" data-ja="個人活動">Personal Pursuits</h2>
       </div>
 
-      <!-- Founder & General Coordinator, BCE 2025 -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="Founder & General Coordinator — Batam Campus Expo 2025"
-                data-ja="創設者・総合コーディネーター — Batam Campus Expo 2025"></span>
+      <div class="row g-4">
+        <!-- Hobby 1 -->
+        <div class="col-md-4">
+          <div class="hobby-card glass-card">
+            <div class="hobby-img-wrapper">
+              <img src="assets/documents/imgs/hobbies/Data.png" alt="Data Science Hobby" class="hobby-img">
+            </div>
+            <div class="hobby-content">
+              <h3 class="h5 brand-font mb-2" data-en="Data Science & Baseline Building" data-id="Data Science & Eksperimen Data" data-ja="データサイエンス & 実験">Data Science & Baseline Building</h3>
+              <p class="small text-muted mb-0" data-en="I enjoy building small data projects, cleaning datasets, writing reproducible baselines, and participating in machine learning competitions to maintain a steady learning rhythm." data-id="Saya menikmati membangun proyek data, membersihkan dataset, menulis baseline yang dapat direplikasi, dan mengikuti kompetisi machine learning untuk menjaga ritme belajar." data-ja="データ前処理、ベースラインの実装、再現性の確保を行い、成長のためにコンペに参加しています。">
+                I enjoy building small data projects, cleaning datasets, writing reproducible baselines, and participating in machine learning competitions to maintain a steady learning rhythm.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Yogyakarta & Riau Islands, Indonesia | Aug 2024 – Feb 2025" data-ja="ジョグジャカルタ＆リアウ諸島 | 2024年8月 – 2025年2月"></span>
-        </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors and garnering coverage across 9 regional media outlets."
-            data-ja="バタム初の大型キャンパスエキスポを創考・統括し、138名のチームを率いて高校70校2,000名以上の生徒と32機関を繋ぐ。企業10社から約3,000万ルピアのスポンサーシップを獲得し地域メディア9社に掲載。"></span></li>
-        </ul>
-      </div>
 
-      <!-- Chairman, Awak Gadjah Mada -->
-      <div class="academic-block mt-4">
-        <div class="h5 academic-name">
-          <span class="language"
-                data-en="Chairman — Awak Gadjah Mada"
-                data-ja="代表 — Awak Gadjah Mada"></span>
+        <!-- Hobby 2 -->
+        <div class="col-md-4">
+          <div class="hobby-card glass-card">
+            <div class="hobby-img-wrapper">
+              <img src="assets/documents/imgs/hobbies/Language.png" alt="Language Learning Hobby" class="hobby-img">
+            </div>
+            <div class="hobby-content">
+              <h3 class="h5 brand-font mb-2" data-en="Language Learning" data-id="Pembelajaran Bahasa" data-ja="語学学習">Language Learning</h3>
+              <p class="small text-muted mb-0" data-en="Daily English academic work combined with Japanese study (JLPT N5) for research at Institute of Science Tokyo, aligning with my NLP interest in multilingual language models." data-id="Penggunaan bahasa Inggris harian ditambah studi bahasa Jepang (JLPT N5) untuk riset di Institute of Science Tokyo, sejalan dengan minat NLP saya pada model bahasa multibahasa." data-ja="東京科学大学での研究に向けた日本語学習（JLPT N5）と英語論文の読解で語学力向上に努めています。">
+                Daily English academic work combined with Japanese study (JLPT N5) for research at Institute of Science Tokyo, aligning with my NLP interest in multilingual language models.
+              </p>
+            </div>
+          </div>
         </div>
-        <div class="academic-rol mt-1 text-muted small">
-          <i class="fa-regular fa-location-dot me-1"></i><span class="language" data-en="Yogyakarta, Indonesia | Feb 2024 – Feb 2025" data-ja="ジョグジャカルタ（インドネシア） | 2024年2月 – 2025年2月"></span>
+
+        <!-- Hobby 3 -->
+        <div class="col-md-4">
+          <div class="hobby-card glass-card">
+            <div class="hobby-img-wrapper">
+              <img src="assets/documents/imgs/hobbies/Basketball.png" alt="Basketball Hobby" class="hobby-img">
+            </div>
+            <div class="hobby-content">
+              <h3 class="h5 brand-font mb-2" data-en="Basketball (Shooting Guard)" data-id="Bola Basket (Shooting Guard)" data-ja="バスケットボール (SG)">Basketball (Shooting Guard)</h3>
+              <p class="small text-muted mb-0" data-en="Playing as a shooting guard teaches spatial reading, tempo management, and shooting under pressure — habits that transfer directly into structured research iterations." data-id="Bermain sebagai shooting guard melatih pembacaan ruang, tempo, dan tembakan di bawah tekanan — kebiasaan yang berdampak positif pada iterasi riset terstruktur." data-ja="シューティングガードとしてスペース認識やプレッシャー下での判断力を鍛え、研究におけるフィードバックループに活かしています。">
+                Playing as a shooting guard teaches spatial reading, tempo management, and shooting under pressure — habits that transfer directly into structured research iterations.
+              </p>
+            </div>
+          </div>
         </div>
-        <ul class="mt-2">
-          <li><span class="language"
-            data-en="Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities to fund university preparation programs."
-            data-ja="36名の組織を指揮して16高校への教育アウトリーチイニシアチブを立ち上げ、企業スポンサーシップ1,200万ルピアおよび地方政府3機関との連携を確保して大学進学準備プログラムを支援。"></span></li>
-        </ul>
       </div>
     </div>
+  </section>
 
-  </div>
-</div>
+  <!-- Contact Section & Footer CTA -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="footer-cta-card">
+        <h2 class="footer-cta-title" data-en="Let's Work & Collaborate Together" data-id="Mari Bekerjasama & Berkolaborasi" data-ja="コラボレーション・お問い合わせ">Let's Work & Collaborate Together</h2>
+        <p class="footer-cta-desc" data-en="I am actively open to AI engineering, data science research, and analytics opportunities. Feel free to reach out!" data-id="Saya terbuka untuk peluang AI engineering, riset data science, dan analitik. Jangan ragu untuk menghubungi saya!" data-ja="AIエンジニアリング、データサイエンス研究、アナリティクスの機会を歓迎しています。お気軽にご連絡ください。">
+          I am actively open to AI engineering, data science research, and analytics opportunities. Feel free to reach out!
+        </p>
 
+        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
+          <a href="mailto:rifkysetiawan@mail.ugm.ac.id" class="btn-accent-primary">
+            <i class="fa-solid fa-paper-plane"></i>
+            <span>Send Email</span>
+          </a>
+          <button id="btn-copy-email" class="btn-outline-glass">
+            <i class="fa-solid fa-copy"></i>
+            <span data-en="Copy Email" data-id="Salin Email" data-ja="メールアドレスをコピー">Copy Email</span>
+          </button>
+        </div>
+      </div>
 
+      <footer class="text-center py-4 border-top border-secondary border-opacity-10 text-muted small">
+        <div class="mb-2 d-flex justify-content-center gap-4">
+          <a href="https://github.com/rifkyseawn" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">GitHub</a>
+          <a href="https://www.linkedin.com/in/setiawanrifky" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">LinkedIn</a>
+          <a href="https://rifkysetiawan.space" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">rifkysetiawan.space</a>
+        </div>
+        <p class="mb-0">&copy; 2026 Rifky Setiawan. All rights reserved.</p>
+      </footer>
+    </div>
+  </section>
 
-				<!-- Photos -->
-				<!-- <div class="col-md-8 offset-md-1 mb-5" id="photosContent">
-					<h2 class="section-title language" 
-						data-en="Photos" 
-						data-es="Fotos">
-					</h2>
-					<p class="language" 
-						data-en="Here you can find some of my photos." 
-						data-es="Aquí puedes encontrar algunas de mis fotos.">
-					</p>
-				</div> -->
-		</div>
-
-
-
-    
-<script>
-/* Blok semua klik di dalam .clickable kecuali pada .btn-pill */
-document.addEventListener('click', function(e){
-  const card = e.target.closest('#blogContent .clickable');
-  if (!card) return; // bukan di dalam kartu
-
-  const isBtn = e.target.closest('.btn-pill');
-  if (isBtn) return; // biarkan tombol bekerja normal
-
-  // Cegah handler lain yang mungkin mengarahkan berdasarkan judul/d-none
-  e.preventDefault();
-  e.stopPropagation();
-  e.stopImmediatePropagation();
-}, true); // capture agar menang sebelum handler lain
-</script>
-
-
-<script>
-(function () {
-  const targets = [document.documentElement, document.body];
-  const ATTRS = ['lang','data-lang','class'];
-
-  function getLangKey() {
-    const htmlLang = (document.documentElement.getAttribute('lang')||'').toLowerCase();
-    if (htmlLang.startsWith('ja')) return 'ja';
-
-    const bodyLang = (document.body.getAttribute('lang')||document.body.dataset.lang||'').toLowerCase();
-    if (bodyLang.startsWith('ja')) return 'ja';
-
-    const classes = (document.documentElement.className + ' ' + document.body.className);
-    if (/\b(ja|ja-jp|lang-ja|jp)\b/i.test(classes)) return 'ja';
-
-    return 'en';
-  }
-
-  function update() {
-    const key = getLangKey();
-    document.querySelectorAll('#blogContent .language').forEach(function (el) {
-      const ja = el.getAttribute('data-ja');
-      const en = el.getAttribute('data-en');
-      el.textContent = (key === 'ja' ? (ja || en || '') : (en || ja || ''));
-    });
-  }
-
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', update);
-  } else {
-    update();
-  }
-
-  const obs = new MutationObserver(update);
-  targets.forEach(t => obs.observe(t, { attributes: true, attributeFilter: ATTRS }));
-
-  // optional helper for tombol manual
-  window.setProjectsLang = function (lang) {
-    const key = /^ja/i.test(lang) ? 'ja' : 'en';
-    document.documentElement.setAttribute('lang', key);
-    update();
-  };
-})();
-</script>
-
-
-		<!-- Scripts -->
-		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.0-beta1/dist/js/bootstrap.bundle.min.js" integrity="sha384-pprn3073KE6tl6bjs2QrFaJGz5/SUsLqktiwsUTF55Jfv3qYSDhgCecCxMW52nD2" crossorigin="anonymous"></script>
-		<script src="https://code.jquery.com/jquery-3.6.0.min.js" integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
-		<script src="assets/js/languageManager.js"></script>
-		<script src="assets/js/main.js"></script>
-
-    <!-- Colab icon (reuse via <use href="#icon-colab">) -->
-<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden">
-  <symbol id="icon-colab" viewBox="0 0 256 256">
-    <path fill="#F9AB00"
-      d="M83 48c-35 0-63 28-63 63s28 63 63 63c17 0 32-6 43-18l-14-14c-7 8-17 12-29 12-23 0-41-18-41-43s18-43 41-43c12 0 22 4 29 12l14-14C115 54 100 48 83 48zM173 48c-35 0-63 28-63 63s28 63 63 63c17 0 32-6 43-18l-14-14c-7 8-17 12-29 12-23 0-41-18-41-43s18-43 41-43c12 0 22 4 29 12l14-14C205 54 190 48 173 48z"/>
-  </symbol>
-</svg>
-
-	
-
-  <script>
-(() => {
-  const root = document.documentElement;
-
-  // Default SELALU light saat load (abaikan preferensi OS & simpanan lama)
-  root.setAttribute('data-theme', 'light');
-  try { localStorage.removeItem('theme'); } catch(e){}
-
-  document.addEventListener('DOMContentLoaded', () => {
-    const btn  = document.getElementById('theme');
-    if (!btn) return;
-
-    const icon = btn.querySelector('i'); // contoh: <i class="fa-duotone fa-lightbulb"></i>
-    // Set ikon sesuai default Light
-    if (icon) {
-      icon.classList.remove('fa-lightbulb-slash');
-      icon.classList.add('fa-lightbulb');
-    }
-
-    btn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      // Ikon: Light = bulb, Dark = bulb-slash
-      if (icon) {
-        icon.classList.toggle('fa-lightbulb');
-        icon.classList.toggle('fa-lightbulb-slash');
-      }
-      try { localStorage.setItem('theme', next); } catch(e){}
-    });
-  });
-})();
-</script>
-
-<script>
-(() => {
-  const root = document.documentElement;
-
-  // Init: pakai yang tersimpan, kalau belum ada pakai 'light'
-  const savedTheme = (localStorage.getItem('theme') === 'dark') ? 'dark' : 'light';
-  root.setAttribute('data-theme', savedTheme);
-
-  const showIcon = (t) => {
-    const sun = document.getElementById('icon-sun');
-    const moon = document.getElementById('icon-moon');
-    if (!sun || !moon) return;
-    if (t === 'dark') { sun.style.display = 'none'; moon.style.display = 'block'; }
-    else { sun.style.display = 'block'; moon.style.display = 'none'; }
-  };
-
-  document.addEventListener('DOMContentLoaded', () => {
-    // Set ikon sesuai tema awal
-    showIcon(savedTheme);
-
-    // Theme toggle
-    const themeBtn = document.getElementById('theme-toggle');
-    themeBtn?.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
-      showIcon(next);
-    });
-
-    // Language: apply dari storage (default EN)
-    const activeLang = document.getElementById('active-lang');
-    const applyLang = (lang) => {
-      root.setAttribute('lang', lang);
-      document.querySelectorAll('.language').forEach(el => {
-        const html = el.dataset[lang] || el.dataset.en || el.innerHTML;
-        el.innerHTML = html; // jaga <br> tetap
-      });
-      if (activeLang) activeLang.textContent = lang.toUpperCase();
-      localStorage.setItem('lang', lang);
-    };
-    const savedLang = (localStorage.getItem('lang') === 'ja') ? 'ja' : 'en';
-    applyLang(savedLang);
-    document.querySelectorAll('.lang-option').forEach(a => {
-      a.addEventListener('click', e => { e.preventDefault(); applyLang(a.getAttribute('data-lang')); });
-    });
-  });
-})();
-</script>
-
-<script>
-(() => {
-  const root = document.documentElement;
-
-  function applyLanguage(lang) {
-    root.setAttribute('lang', lang);
-    // Hanya elemen yang punya data-en / data-ja yang diubah
-    document.querySelectorAll('[data-en],[data-ja]').forEach(el => {
-      const txt = el.getAttribute(`data-${lang}`);
-      if (txt != null) el.innerHTML = txt; // pakai innerHTML agar <br> tetap
-    });
-    const badge = document.getElementById('active-lang');
-    if (badge) badge.textContent = lang.toUpperCase();
-    try { localStorage.setItem('lang', lang); } catch(e) {}
-  }
-
-  document.addEventListener('DOMContentLoaded', () => {
-    // set bahasa awal
-    let saved = 'en';
-    try {
-      const s = localStorage.getItem('lang');
-      if (s === 'ja' || s === 'en') saved = s;
-    } catch(e) {}
-    applyLanguage(saved);
-
-    // handler dropdown
-    document.querySelectorAll('.lang-option').forEach(a => {
-      a.addEventListener('click', e => {
-        e.preventDefault();
-        const chosen = a.getAttribute('data-lang');
-        if (chosen) applyLanguage(chosen);
-      });
-    });
-  });
-})();
-</script>
-
-
-<script>
-document.addEventListener('DOMContentLoaded', () => {
-  // 1) Area kartu hanya buka URL default kalau klik BUKAN pada <a> / <button>
-  document.querySelectorAll('.clickable').forEach(card => {
-    // Ambil URL default kartu (mis: <div class="d-none" data-card-url="..."></div>)
-    const holder = card.querySelector('[data-card-url]');
-    const url = holder ? holder.getAttribute('data-card-url') : '';
-
-    card.addEventListener('click', (e) => {
-      if (e.target.closest('a,button')) return; // tombol/link: biarkan
-      if (url) window.open(url, '_blank', 'noopener');
-    });
-  });
-
-  // 2) Cegah bubbling dari tombol/link agar handler kartu tak ikut terpanggil
-  document.querySelectorAll('.clickable a, .clickable button').forEach(el => {
-    el.addEventListener('click', (e) => e.stopPropagation());
-  });
-});
-</script>
-
-
-
-
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
 </body>
-
 </html>

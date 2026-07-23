@@ -1,338 +1,167 @@
-$(document).ready(function(){
-	// By default, all the divs are hidden, if you were to add a new div, you should hide it here.
-	// If you want to show a div, you should clic on the corresponding link on the navbar.
-	$('#educationContent').hide();
-	$('#publicationsContent').hide();
-	$('#experienceContent').hide();
-	$('#conferencesContent').hide();
-	$('#projectsContent').hide();
-	$('#blogContent').hide();
-	$('#academicContent').hide();
-	$('#particularContent').hide();
-	// $('#photosContent').hide();
+/* ==========================================================================
+   Interactive JS Engine - Rifky Setiawan Portfolio
+   ========================================================================== */
 
-	// Options menu is hidden by default
-	$('#theme').hide();
-	$('#lan').hide();
-
-	// Handle 'About Me' content
-	$('#aboutme').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#aboutmeContent');
-		}
-
-	});
-
-	// Handle 'Education' content
-	$('#education').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#educationContent');
-		}
-	});
-
-	// Handle 'Publications' content
-	$('#publications').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#publicationsContent');
-		}
-	});
-
-	// Handle 'Blog' content
-	$('#blog').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#blogContent');
-		}
-	});
-
-	// Handle 'Academic' content
-	$('#academic').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#academicContent');
-		}
-	});
-
-	// Handle 'Particular' content
-	$('#particular').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#particularContent');
-		}
-	});
-
-	// Handle 'Conferences' content
-	$('#conferences').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#conferencesContent');
-		}
-	});
-
-	// Handle 'Experience' content
-	$('#experience').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#experienceContent');
-		}
-	});
-
-	// Handle 'Projects' content
-	$('#projects').click(function(e) {
-
-		// If the div has already the class active, no need to reload the divs...
-		if(!$(e.target).hasClass('active')) {
-			// Update navbar
-			clearActiveLinks();
-			activateLink(e);
-
-			// Hide other contents
-			clearActiveDivs();
-
-			// Show current content
-			activateDiv('#projectsContent');
-		}
-	});
-
-
-	// Handle 'Photos' content
-	// $('#photos').click(function(e) {
-
-	// 	// If the div has already the class active, no need to reload the divs...
-	// 	if(!$(e.target).hasClass('active')) {
-	// 		// Update navbar
-	// 		clearActiveLinks();
-	// 		activateLink(e);
-
-	// 		// Hide other contents
-	// 		clearActiveDivs();
-
-	// 		// Show current content
-	// 		activateDiv('#photosContent');
-	// 	}
-	// });
-
-	// **************************** //
-	// Handles the Publications events
-	// **************************** //
-
-	// Copies the citation to the clipboard
-	$(document).on("click", "#citation", function(){
-		var text = $(this).parent().parent().next()[0].innerHTML;
-
-		navigator.clipboard.writeText(text);
-
-		toastr.success('Citation copied');
-	});
-
-	// ******************** //
-	// Handles the Blog events
-	// ******************** //
-
-	// Opens the blog post in a new tab
-	$('.clickable').click(function(e) {
-		window.open($(e.currentTarget)[0].childNodes[1].innerText, '_blank').focus();
-	});
-
-
-	// *************************** //
-	// Handle the rest of the content
-	// Omit this part if you don't have more content
-	// *************************** //
-	
-	// If the user has not selected a theme, then select the default one according to the user's preferences
-	if(localStorage.getItem("theme") === null){
-		localStorage.theme = "light";
-		if (window.matchMedia('(prefers-color-scheme: dark)').matches)
-			localStorage.theme = "dark";
-	}
-
-	// Always load the light theme
-	$('<link>').appendTo('head').attr({
-		type: 'text/css', 
-		rel: 'stylesheet',
-		href: 'assets/css/light.css'
-	});
-
-	// If the user has the dark theme, then replace the light theme with the dark one
-	if (localStorage.theme == "dark") {
-		$("link[href='assets/css/light.css']").remove();
-		$('<link>').appendTo('head').attr({
-			type: 'text/css', 
-			rel: 'stylesheet',
-			href: 'assets/css/dark.css'
-		});
-		$('#theme').empty().append("<i class='fa-duotone fa-lightbulb-slash'></i>");
-	}
-
-	// Controls the option menu toggler to show/hide the language and theme selectors
-	$('#options-toggler').click(function(e) {
-		if(!$(e.currentTarget).hasClass('active')) {
-			$(e.currentTarget).addClass('active');
-			$('#theme').show("fast");
-			$('#lan').show("fast");
-		}
-		else {
-			$(e.currentTarget).removeClass('active');
-			$('#theme').hide("fast");
-			$('#lan').hide("fast");
-		}
-	})
-
-	// Alternates between light and dark themes
-	$('#theme').click(function(e) {
-		if(localStorage.theme != "dark"){
-			$('#theme').empty().append("<i class='fa-duotone fa-lightbulb-slash'></i>");
-
-			localStorage.theme = "dark"
-			
-			$("link[href='assets/css/light.css']").remove();
-			$('<link>').appendTo('head').attr({
-				type: 'text/css', 
-				rel: 'stylesheet',
-				href: 'assets/css/dark.css'
-			});
-		}
-		else {
-			$('#theme').empty().append("<i class='fa-duotone fa-lightbulb'></i>");
-
-			localStorage.theme = "light"
-			
-			$("link[href='assets/css/dark.css']").remove();
-			$('<link>').appendTo('head').attr({
-				type: 'text/css', 
-				rel: 'stylesheet',
-				href: 'assets/css/light.css'
-			});
-		}
-	})
-
-	
-	// Create the language manager
-	const langManager = new LanguageManager();
-	
-	// Alternates between the different available languages
-	$('#lan').click(function() {
-        const newLang = langManager.getNextLanguage();
-        langManager.setLanguage(newLang);
-    });
+document.addEventListener('DOMContentLoaded', () => {
+  initTheme();
+  initLanguage();
+  initSmoothScroll();
+  initCopyEmail();
 });
 
-// Clears the active links
-function clearActiveLinks() {
-	$('#navbarList .nav-item .nav-link').each(function() {
-		$(this).removeClass('active');
-	});
+/* --------------------------------------------------------------------------
+   1. Theme Management (Light / Dark)
+   -------------------------------------------------------------------------- */
+function initTheme() {
+  const root = document.documentElement;
+  const themeToggleBtn = document.getElementById('theme-toggle');
+  
+  // Preferred or saved theme (Default to dark for sleek high-tech feel if not saved)
+  const savedTheme = localStorage.getItem('portfolio_theme') || 'dark';
+  setTheme(savedTheme);
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener('click', () => {
+      const currentTheme = root.getAttribute('data-theme');
+      const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+      setTheme(newTheme);
+    });
+  }
 }
 
-// Clears the active divs
-function clearActiveDivs() {
-	$('.container .content .active').each(function() {
-		$(this).removeClass('active');
-		$(this).hide();
-	});
+function setTheme(theme) {
+  const root = document.documentElement;
+  root.setAttribute('data-theme', theme);
+  localStorage.setItem('portfolio_theme', theme);
+
+  const sunIcon = document.getElementById('icon-sun');
+  const moonIcon = document.getElementById('icon-moon');
+
+  if (sunIcon && moonIcon) {
+    if (theme === 'dark') {
+      sunIcon.style.display = 'none';
+      moonIcon.style.display = 'inline-block';
+    } else {
+      sunIcon.style.display = 'inline-block';
+      moonIcon.style.display = 'none';
+    }
+  }
 }
 
-// Activates the link
-function activateLink(e) {
-	$(e.target).addClass('active');
-	
-	// Hide left panel
-	if(e.target.id == "particular")
-		$('#leftPanel').hide();
-	else
-		$('#leftPanel').show();
+/* --------------------------------------------------------------------------
+   2. Multi-Language Support (English / Indonesian / Japanese)
+   -------------------------------------------------------------------------- */
+function initLanguage() {
+  const activeLangLabel = document.getElementById('active-lang');
+  const langOptions = document.querySelectorAll('.lang-option');
+
+  const savedLang = localStorage.getItem('portfolio_lang') || 'en';
+  setLanguage(savedLang);
+
+  langOptions.forEach(opt => {
+    opt.addEventListener('click', (e) => {
+      e.preventDefault();
+      const chosenLang = opt.getAttribute('data-lang');
+      if (chosenLang) {
+        setLanguage(chosenLang);
+      }
+    });
+  });
 }
 
-// Activates the div
-function activateDiv(divId) {
-	$(divId).addClass('active');
-	$(divId).show();
+function setLanguage(lang) {
+  const root = document.documentElement;
+  root.setAttribute('lang', lang);
+  localStorage.setItem('portfolio_lang', lang);
 
-	// Scrolls to the content
-	scrollToContent(divId);
+  // Update active badge text
+  const activeLangLabel = document.getElementById('active-lang');
+  if (activeLangLabel) {
+    activeLangLabel.textContent = lang.toUpperCase();
+  }
+
+  // Translate all elements with data-en, data-id, or data-ja
+  document.querySelectorAll('[data-en], [data-id], [data-ja]').forEach(el => {
+    const translation = el.getAttribute(`data-${lang}`) || el.getAttribute('data-en');
+    if (translation !== null) {
+      el.innerHTML = translation;
+    }
+  });
 }
 
-// Scrolls to the content
-function scrollToContent(divId) {
-	if ($(window).width() < 751) {
-		$('html, body').animate({
-			scrollTop: $(divId).offset().top
-		}, 1);
-	}
+/* --------------------------------------------------------------------------
+   3. Smooth Scroll Navigation
+   -------------------------------------------------------------------------- */
+function initSmoothScroll() {
+  const navLinks = document.querySelectorAll('.nav-link[href^="#"]');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href');
+      if (targetId === '#') return;
+
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        const navHeight = document.querySelector('.navbar')?.offsetHeight || 70;
+        const targetPosition = targetElement.getBoundingClientRect().top + window.pageYOffset - navHeight;
+
+        window.scrollTo({
+          top: targetPosition,
+          behavior: 'smooth'
+        });
+
+        // Close mobile collapse navbar if open
+        const navbarCollapse = document.getElementById('navContent');
+        if (navbarCollapse && navbarCollapse.classList.contains('show')) {
+          const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+          if (bsCollapse) bsCollapse.hide();
+        }
+      }
+    });
+  });
+
+  // Active section scrollSpy highlighting
+  window.addEventListener('scroll', () => {
+    const sections = document.querySelectorAll('section[id]');
+    const scrollY = window.pageYOffset;
+    const navHeight = 90;
+
+    sections.forEach(section => {
+      const sectionHeight = section.offsetHeight;
+      const sectionTop = section.offsetTop - navHeight;
+      const sectionId = section.getAttribute('id');
+      const correspondingLink = document.querySelector(`.nav-link[href="#${sectionId}"]`);
+
+      if (scrollY > sectionTop && scrollY <= sectionTop + sectionHeight) {
+        correspondingLink?.classList.add('active');
+      } else {
+        correspondingLink?.classList.remove('active');
+      }
+    });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   4. Copy Email to Clipboard
+   -------------------------------------------------------------------------- */
+function initCopyEmail() {
+  const copyBtn = document.getElementById('btn-copy-email');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', () => {
+      const email = 'rifkysetiawan@mail.ugm.ac.id';
+      navigator.clipboard.writeText(email).then(() => {
+        const originalHtml = copyBtn.innerHTML;
+        copyBtn.innerHTML = '<i class="fa-solid fa-check me-1"></i> Copied!';
+        copyBtn.classList.add('btn-success');
+        copyBtn.classList.remove('btn-outline-glass');
+
+        setTimeout(() => {
+          copyBtn.innerHTML = originalHtml;
+          copyBtn.classList.remove('btn-success');
+          copyBtn.classList.add('btn-outline-glass');
+        }, 2000);
+      });
+    });
+  }
 }
