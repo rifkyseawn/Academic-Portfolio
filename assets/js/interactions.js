@@ -156,7 +156,7 @@
     const links=found?.sources||[{title:t[10],source:'#contact'}];
     reply.append(document.createElement('br'));
     for(const d of links){
-      const a=document.createElement('a');a.href=d.source;a.textContent=d.title+' ↗';
+      const a=document.createElement('a');a.href=d.source;if(d.source==='assets/documents/Rifky_Setiawan_CV.pdf') a.download='Rifky_Setiawan_CV.pdf';a.textContent=d.title+' ↗';
       if(d.source.startsWith('#'))a.addEventListener('click',()=>open(false));
       reply.append(a);
     }
