@@ -6,7 +6,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   initLanguage();
   initSmoothScroll();
-  initCopyEmail();
+  initContact();
 });
 
 /* --------------------------------------------------------------------------
@@ -145,25 +145,35 @@ function initSmoothScroll() {
 /* --------------------------------------------------------------------------
    4. Copy Email to Clipboard
    -------------------------------------------------------------------------- */
-function initCopyEmail() {
-  const copyBtn = document.getElementById('btn-copy-email');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', () => {
-      const email = 'rifkysetiawan@mail.ugm.ac.id';
-      navigator.clipboard.writeText(email).then(() => {
-        const originalHtml = copyBtn.innerHTML;
-        copyBtn.innerHTML = '<i class="fa-solid fa-check me-1"></i> Copied!';
-        copyBtn.style.backgroundColor = '#10b981';
-        copyBtn.style.color = '#ffffff';
-        copyBtn.style.borderColor = '#10b981';
-
-        setTimeout(() => {
-          copyBtn.innerHTML = originalHtml;
-          copyBtn.style.backgroundColor = '';
-          copyBtn.style.color = '';
-          copyBtn.style.borderColor = '';
-        }, 2000);
-      });
-    });
-  }
+function initContact() {
+  const address = document.querySelector('.contact-address');
+  const compose = document.querySelector('.letter-compose');
+  const draft = compose.querySelector('.letter-open');
+  const subject = document.getElementById('contact-subject');
+  const body = document.getElementById('contact-body');
+  compose.addEventListener('input', () => {
+    const fields = [];
+    if (subject.value.trim()) fields.push('subject=' + encodeURIComponent(subject.value.trim()));
+    if (body.value.trim()) fields.push('body=' + encodeURIComponent(body.value.replace(/\r?\n/g, '\r\n')));
+    draft.href = address.href + (fields.length ? '?' + fields.join('&') : '');
+  });
+  document.getElementById('btn-copy-email').addEventListener('click', async () => {
+    const status = document.getElementById('contact-status');
+    const lang = document.documentElement.lang;
+    try {
+      await navigator.clipboard.writeText(address.textContent);
+      status.textContent = ({id:'Alamat tersalin.', ja:'コピーしました。'})[lang] || 'Address copied.';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(address);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = ({id:'Salin alamat yang disorot.', ja:'選択したアドレスをコピーしてください。'})[lang] || 'Copy the selected address.';
+    }
+  });
 }
+const timeline = new IntersectionObserver(entries => {
+  for (const entry of entries) entry.target.classList.toggle('in-view', entry.isIntersecting);
+}, { rootMargin: '-15% 0px -25% 0px' });
+document.querySelectorAll('.timeline-card').forEach(card => timeline.observe(card));

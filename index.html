@@ -1,305 +1,270 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+
+<html data-theme="dark" lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-
-  <!-- Identity & SEO -->
-  <title>Rifky Setiawan | AI Engineer & Data Analytics Portfolio</title>
-  <meta name="description" content="Portfolio of Rifky Setiawan — Computer Science at Universitas Gadjah Mada, AI Research Intern at Institute of Science Tokyo. Experienced in AI Engineering, Temporal Knowledge Graphs, LLMs, and Data Analytics pipelines.">
-  <meta name="keywords" content="Rifky Setiawan, UGM, Science Tokyo, Komdigi, IDX, AI Engineer, Data Analytics, Knowledge Graph, Neo4j, PyTorch, Power BI, Python">
-  <meta name="author" content="Rifky Setiawan">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#090d16">
-
-  <!-- Open Graph / Social Media -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Rifky Setiawan — AI Engineer & Data Analytics Portfolio">
-  <meta property="og:description" content="Computer Science undergraduate @ UGM | AI Research Intern @ Science Tokyo. Building scalable AI systems, knowledge graphs, and data pipelines.">
-  <meta property="og:url" content="https://rifkysetiawan.space/">
-  <meta property="og:image" content="assets/documents/imgs/RifkySetiawan.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
-
-  <!-- Google Fonts & FontAwesome -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-  <!-- Custom Theme & Main Styles -->
-  <link rel="stylesheet" href="assets/css/theme.css">
-  <link rel="stylesheet" href="assets/css/main.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<!-- Identity & SEO -->
+<title>Rifky Setiawan | Portfolio</title>
+<meta content="Research and analytics portfolio of Rifky Setiawan, covering production forecasting at Toyota, political event graphs at Science Tokyo, and market data at IDX." name="description"/>
+<meta content="Rifky Setiawan, UGM, Science Tokyo, Komdigi, IDX, AI Engineer, Data Analytics, Knowledge Graph, Neo4j, PyTorch, Power BI, Python" name="keywords"/>
+<meta content="Rifky Setiawan" name="author"/>
+<meta content="index, follow" name="robots"/>
+<meta content="#090d16" name="theme-color"/>
+<!-- Open Graph / Social Media -->
+<meta content="website" property="og:type"/>
+<meta content="Rifky Setiawan | Portfolio" property="og:title"/>
+<meta content="Research and analytics portfolio of Rifky Setiawan, covering production forecasting at Toyota, political event graphs at Science Tokyo, and market data at IDX." property="og:description"/>
+<meta content="https://rifkysetiawan.cloud/" property="og:url"/>
+<meta content="https://rifkysetiawan.cloud/assets/documents/imgs/RifkySetiawan.jpg" property="og:image"/>
+<!-- Favicon -->
+<!-- Google Fonts & FontAwesome -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<!-- Custom Theme & Main Styles -->
+<link href="assets/css/theme.css" rel="stylesheet"/>
+<link href="assets/css/main.css" rel="stylesheet"/>
 </head>
 <body>
 
-  <!-- Navigation Bar -->
-  <nav class="navbar navbar-expand-lg fixed-top glass-nav py-3">
-    <div class="container">
-      <a class="navbar-brand text-decoration-none d-flex align-items-center gap-2" href="#">
-        <span class="gradient-text">Rifky Setiawan</span>
-        <span class="tech-pill ms-2 d-none d-sm-inline-flex">AI & Data</span>
-      </a>
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg fixed-top glass-nav py-3">
+<div class="container">
+<a class="navbar-brand text-decoration-none d-flex align-items-center gap-2" href="#">
+<span class="gradient-text">Rifky Setiawan</span>
+<span class="tech-pill ms-2 d-none d-sm-inline-flex">AI &amp; Data</span>
+</a>
+<button aria-controls="navContent" aria-expanded="false" aria-label="Menu" class="navbar-toggler border-0 text-white" data-bs-target="#navContent" data-bs-toggle="collapse" type="button">
+<i class="fa-solid fa-bars fs-4"></i>
+</button>
+<div class="collapse navbar-collapse" id="navContent">
+<ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+<li class="nav-item">
+<a class="nav-link active" data-en="About" data-id="Tentang" data-ja="概要" href="#about">About</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-en="Experience" data-id="Pengalaman" data-ja="職務経験" href="#experience">Experience</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-en="Projects" data-id="Proyek" data-ja="プロジェクト" href="#projects">Projects</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-en="Leadership" data-id="Kepemimpinan" data-ja="リーダーシップ" href="#leadership">Leadership</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-en="Education" data-id="Pendidikan" data-ja="学歴" href="#education">Education</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" data-en="Skills" data-id="Keahlian" data-ja="スキル" href="#skills">Skills</a>
+</li>
+</ul>
+<div class="d-flex align-items-center gap-3">
+<!-- Language Dropdown -->
+<div class="dropdown">
+<button aria-expanded="false" class="theme-btn dropdown-toggle" data-bs-toggle="dropdown" id="langDropdown" type="button">
+<i class="fa-solid fa-globe me-1"></i> <span id="active-lang">EN</span>
+</button>
+<ul aria-labelledby="langDropdown" class="dropdown-menu dropdown-menu-end glass-card shadow border-0">
+<li><a class="dropdown-item lang-option" data-lang="en" href="#">English</a></li>
+<li><a class="dropdown-item lang-option" data-lang="id" href="#">Bahasa Indonesia</a></li>
+<li><a class="dropdown-item lang-option" data-lang="ja" href="#">日本語</a></li>
+</ul>
+</div>
+<!-- Theme Toggle -->
+<button aria-label="Switch color theme" class="theme-btn" id="theme-toggle">
+<i class="fa-solid fa-sun" id="icon-sun" style="display:none;"></i>
+<i class="fa-solid fa-moon" id="icon-moon"></i>
+</button>
+<!-- Download CV Button -->
+<a class="btn-accent-primary d-none d-md-inline-flex" href="assets/documents/Rifky_Setiawan_CV.pdf" target="_blank">
+<i class="fa-solid fa-file-arrow-down"></i>
+<span data-en="CV" data-id="Unduh CV" data-ja="履歴書">CV</span>
+</a>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="hero-section" id="about">
+<div class="container">
+<div class="row align-items-center gy-5">
+<div class="col-lg-7">
+<div class="hero-status-badge">
+<span class="status-dot"></span>
+<span>AI Engineer Intern · Toyota Motor Manufacturing Indonesia</span>
+</div>
+<h1 class="hero-title">Rifky <span class="gradient-text">Setiawan</span></h1>
+<p class="hero-subtitle" data-en="I study computer science at Universitas Gadjah Mada. At Toyota, I use production records to forecast assembly line downtime. In earlier roles, I studied Indonesian political events through graph models at Science Tokyo and compared stock fundamentals with news sentiment at the Indonesia Stock Exchange." data-id="Saya mahasiswa Ilmu Komputer di Universitas Gadjah Mada. Di Toyota, saya memakai catatan produksi untuk memprediksi waktu henti lini perakitan. Sebelumnya, saya meneliti peristiwa politik Indonesia dengan model graf di Science Tokyo dan membandingkan fundamental saham dengan sentimen berita di Bursa Efek Indonesia." data-ja="ガジャマダ大学で計算機科学を専攻しています。トヨタでは生産記録から組立ラインの停止時間を予測しています。東京科学大学ではグラフモデルでインドネシアの政治イベントを研究し、インドネシア証券取引所では株式のファンダメンタルズとニュースの論調を比較しました。">I study computer science at Universitas Gadjah Mada. At Toyota, I use production records to forecast assembly line downtime. In earlier roles, I studied Indonesian political events through graph models at Science Tokyo and compared stock fundamentals with news sentiment at the Indonesia Stock Exchange.</p>
+<div class="d-flex flex-wrap align-items-center gap-3 mb-4">
+<a class="btn-accent-primary" href="assets/documents/Rifky_Setiawan_CV.pdf" target="_blank">
+<i class="fa-solid fa-download"></i>
+<span data-en="Download Resume" data-id="Unduh Resume" data-ja="履歴書ダウンロード">Download Resume</span>
+</a>
+<a class="btn-outline-glass" href="#experience">
+<span data-en="Explore Work" data-id="Lihat Pengalaman" data-ja="実績を見る">Explore Work</span>
+<i class="fa-solid fa-arrow-down-long"></i>
+</a>
+</div>
+<div class="d-flex align-items-center gap-3 text-muted fs-5">
+<a aria-label="GitHub" class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="https://github.com/rifkyseawn" target="_blank">
+<i class="fa-brands fa-github"></i>
+</a>
+<a aria-label="LinkedIn" class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="https://www.linkedin.com/in/setiawanrifky" target="_blank">
+<i class="fa-brands fa-linkedin"></i>
+</a>
+<a aria-label="Email" class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="mailto:rifkysetiawan@mail.ugm.ac.id">
+<i class="fa-solid fa-envelope"></i>
+</a>
 
-      <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" aria-controls="navContent" aria-expanded="false" aria-label="Toggle navigation">
-        <i class="fa-solid fa-bars fs-4"></i>
-      </button>
-
-      <div class="collapse navbar-collapse" id="navContent">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
-          <li class="nav-item">
-            <a class="nav-link active" href="#about" data-en="About" data-id="Tentang" data-ja="概要">About</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#experience" data-en="Experience" data-id="Pengalaman" data-ja="職務経験">Experience</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#projects" data-en="Projects" data-id="Proyek" data-ja="プロジェクト">Projects</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#leadership" data-en="Leadership" data-id="Kepemimpinan" data-ja="リーダーシップ">Leadership</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#education" data-en="Education" data-id="Pendidikan" data-ja="学歴">Education</a>
-          </li>
-          <li class="nav-item">
-            <a class="nav-link" href="#skills" data-en="Skills" data-id="Keahlian" data-ja="スキル">Skills</a>
-          </li>
-        </ul>
-
-        <div class="d-flex align-items-center gap-3">
-          <!-- Language Dropdown -->
-          <div class="dropdown">
-            <button class="theme-btn dropdown-toggle" type="button" id="langDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-              <i class="fa-solid fa-globe me-1"></i> <span id="active-lang">EN</span>
-            </button>
-            <ul class="dropdown-menu dropdown-menu-end glass-card shadow border-0" aria-labelledby="langDropdown">
-              <li><a class="dropdown-item lang-option" href="#" data-lang="en">English</a></li>
-              <li><a class="dropdown-item lang-option" href="#" data-lang="id">Bahasa Indonesia</a></li>
-              <li><a class="dropdown-item lang-option" href="#" data-lang="ja">日本語</a></li>
-            </ul>
-          </div>
-
-          <!-- Theme Toggle -->
-          <button class="theme-btn" id="theme-toggle" aria-label="Toggle theme">
-            <i class="fa-solid fa-sun" id="icon-sun" style="display:none;"></i>
-            <i class="fa-solid fa-moon" id="icon-moon"></i>
-          </button>
-
-          <!-- Download CV Button -->
-          <a href="assets/documents/Rifky_Setiawan_CV.pdf" class="btn-accent-primary d-none d-md-inline-flex" target="_blank">
-            <i class="fa-solid fa-file-arrow-down"></i>
-            <span data-en="CV" data-id="Unduh CV" data-ja="履歴書">CV</span>
-          </a>
-        </div>
-      </div>
-    </div>
-  </nav>
-
-  <!-- Hero Section -->
-  <section id="about" class="hero-section">
-    <div class="container">
-      <div class="row align-items-center gy-5">
-        <div class="col-lg-7">
-          <div class="hero-status-badge">
-            <span class="status-dot"></span>
-            <span data-en="AI Research Intern @ Institute of Science Tokyo" data-id="AI Research Intern @ Institute of Science Tokyo" data-ja="AIリサーチ・インターン @ 東京科学大学">AI Research Intern @ Institute of Science Tokyo</span>
-          </div>
-
-          <h1 class="hero-title">
-            <span data-en="Building End-to-End" data-id="Membangun Sistem" data-ja="エンドツーエンドの">Building End-to-End</span><br>
-            <span class="gradient-text" data-en="AI & Data Intelligence" data-id="Kecerdasan AI & Data" data-ja="AI・データインテリジェンス">AI & Data Intelligence</span>
-          </h1>
-
-          <p class="hero-subtitle" data-en="Computer Science undergraduate at Universitas Gadjah Mada (UGM) with hands-on experience in AI engineering, temporal event knowledge graphs, LLM corpus engineering, and business data analytics." data-id="Mahasiswa Ilmu Komputer Universitas Gadjah Mada (UGM) dengan pengalaman praktis dalam AI engineering, temporal knowledge graph, korpus LLM, dan analisis data bisnis." data-ja="ガジャマダ大学（UGM）コンピュータサイエンス専攻。AIエンジニアリング、時系列ナレッジグラフ、LLMコーパス構築、およびビジネスデータアナリティクスを専門としています。">
-            Computer Science undergraduate at Universitas Gadjah Mada (UGM) with hands-on experience in AI engineering, temporal event knowledge graphs, LLM corpus engineering, and business data analytics.
-          </p>
-
-          <div class="d-flex flex-wrap align-items-center gap-3 mb-4">
-            <a href="assets/documents/Rifky_Setiawan_CV.pdf" class="btn-accent-primary" target="_blank">
-              <i class="fa-solid fa-download"></i>
-              <span data-en="Download Resume" data-id="Unduh Resume" data-ja="履歴書ダウンロード">Download Resume</span>
-            </a>
-            <a href="#experience" class="btn-outline-glass">
-              <span data-en="Explore Work" data-id="Lihat Pengalaman" data-ja="実績を見る">Explore Work</span>
-              <i class="fa-solid fa-arrow-down-long"></i>
-            </a>
-          </div>
-
-          <div class="d-flex align-items-center gap-3 text-muted fs-5">
-            <a href="https://github.com/rifkyseawn" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="GitHub">
-              <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/setiawanrifky" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="LinkedIn">
-              <i class="fa-brands fa-linkedin"></i>
-            </a>
-            <a href="mailto:rifkysetiawan@mail.ugm.ac.id" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="Email">
-              <i class="fa-solid fa-envelope"></i>
-            </a>
-            <a href="https://rifkysetiawan.space" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover" aria-label="Website">
-              <i class="fa-solid fa-globe"></i>
-            </a>
-          </div>
-        </div>
-
-        <div class="col-lg-5 text-center">
-          <div class="hero-profile-frame">
-            <img src="assets/documents/imgs/RifkySetiawan.jpg" alt="Rifky Setiawan Profile" class="hero-profile-img">
-            
-            <div class="hero-floating-badge badge-top-left">
-              <i class="fa-solid fa-brain text-primary fs-6"></i>
-              <span>Temporal Graph Nets</span>
-            </div>
-
-            <div class="hero-floating-badge badge-bottom-right">
-              <i class="fa-solid fa-network-wired text-success fs-6"></i>
-              <span>LLM SFT & PyTorch</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- Work Experience Section -->
-  <section id="experience" class="py-5">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag" data-en="Career & Internships" data-id="Karir & Magang" data-ja="キャリア・インターン">Career & Internships</span>
-        <h2 class="section-title" data-en="Work Experience" data-id="Pengalaman Kerja" data-ja="職務経験">Work Experience</h2>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-lg-10">
-          
-          <!-- Experience Item 1: Science Tokyo -->
-          <div class="timeline-card glass-card">
-            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
-              <div>
-                <span class="company-badge">Institute of Science Tokyo (Science Tokyo)</span>
-                <h3 class="role-title" data-en="AI Research Intern" data-id="AI Research Intern" data-ja="AIリサーチ・インターン">AI Research Intern</h3>
-              </div>
-              <div class="role-meta">
-                <span><i class="fa-solid fa-location-dot me-1"></i> Tokyo, Japan</span>
-                <span><i class="fa-solid fa-calendar me-1"></i> Apr 2026 – Present</span>
-              </div>
-            </div>
-            <ul class="experience-list">
-              <li data-en="Constructed temporal event knowledge graphs from 50,000 GDELT political events each for the USA and Indonesia via a SQL-Cypher pipeline into Neo4j, applying actor normalization and entity resolution, and identifying a 115–138 day cooperative-to-conflict causal latency across 468,000+ actor interaction sequences." data-id="Membangun knowledge graph peristiwa temporal dari 50.000 peristiwa politik GDELT masing-masing untuk AS dan Indonesia via pipeline SQL-Cypher ke Neo4j, menerapkan normalisasi aktor dan resolusi entitas, serta mengidentifikasi latensi kausal kooperatif-ke-konflik 115–138 hari di lebih dari 468.000 urutan interaksi aktor." data-ja="米国およびインドネシアの各5万件のGDELT政治イベントからSQL-Cypherパイプライン経由でNeo4jへ時系列ナレッジグラフを構築。アクター正規化とエンティティ解消を適用し、46.8万件以上の相互作用シーケンスにおいて115〜138日間の協調・対立因果レイテンシーを特定。">
-                Constructed temporal event knowledge graphs from <strong>50,000 GDELT political events</strong> each for the USA and Indonesia via a SQL-Cypher pipeline into Neo4j, applying actor normalization and entity resolution, and identifying a 115–138 day cooperative-to-conflict causal latency across <strong>468,000+ actor interaction sequences</strong>.
-              </li>
-              <li data-en="Trained a dual-head Temporal Graph Network (TGN) with gSpan-lite subgraph features for 4-class relation type prediction on the Indonesian political event graph, outperforming XGBoost and logistic regression baselines across single-era and multi-year data scopes." data-id="Melatih dual-head Temporal Graph Network (TGN) dengan fitur subgraf gSpan-lite untuk prediksi tipe relasi 4-kelas pada graf peristiwa politik Indonesia, mengungguli baseline XGBoost dan regresi logistik pada cakupan data tunggal maupun multi-tahun." data-ja="インドネシアの政治イベントグラフ上で4クラス関係タイプ予測を行うgSpan-liteサブグラフ特徴量を備えたデュアルヘッドTemporal Graph Network（TGN）を学習し、単一 bucket・複数年スコープでXGBoostやロジスティック回帰のベースラインを凌駕。">
-                Trained a dual-head <strong>Temporal Graph Network (TGN)</strong> with gSpan-lite subgraph features for 4-class relation type prediction on the Indonesian political event graph, outperforming XGBoost and logistic regression baselines.
-              </li>
-            </ul>
-            <div class="mt-3 d-flex flex-wrap gap-2">
-              <span class="tech-pill">Neo4j</span>
-              <span class="tech-pill">Cypher</span>
-              <span class="tech-pill">GDELT</span>
-              <span class="tech-pill">PyTorch</span>
-              <span class="tech-pill">Temporal Graph Networks</span>
-              <span class="tech-pill">Python</span>
-            </div>
-          </div>
-
-          <!-- Experience Item 2: Komdigi -->
-          <div class="timeline-card glass-card">
-            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
-              <div>
-                <span class="company-badge">Ministry of Communications and Digital Affairs (Komdigi)</span>
-                <h3 class="role-title" data-en="AI Engineer (Part-time)" data-id="AI Engineer (Part-time)" data-ja="AIエンジニア（パートタイム）">AI Engineer (Part-time)</h3>
-              </div>
-              <div class="role-meta">
-                <span><i class="fa-solid fa-location-dot me-1"></i> Remote, Indonesia</span>
-                <span><i class="fa-solid fa-calendar me-1"></i> Feb 2026 – Jun 2026</span>
-              </div>
-            </div>
-            <ul class="experience-list">
-              <li data-en="Engineered a 200M+ token Indonesian language corpus with strict preprocessing (deduplication, toxic text filtering, and character encoding correction) optimized for government, public news, and informal social media domains." data-id="Mengembangkan korpus bahasa Indonesia 200Juta+ token dengan pra-pemrosesan ketat (deduplikasi, pemfilteran teks toksik, dan koreksi enkoding karakter) yang dioptimalkan untuk domain pemerintah, berita publik, dan media sosial informal." data-ja="政府、ニュース、ソーシャルメディア領域向けに最適化された2億トークン以上のインドネシア語コーパスを厳密な前処理（重複除去、有害テキストフィルタリング、文字エンコーディング補正）により構築。">
-                Engineered a <strong>200M+ token Indonesian language corpus</strong> with strict preprocessing (deduplication, toxic text filtering, and character encoding correction) optimized for government and news domains.
-              </li>
-              <li data-en="Produced 20,000 synthetic SFT instruction samples across 4 task types (article summarization, issue analysis, ABSA, and contextual chatbot) to fine-tune a Qwen3-4B-Base model on digital dialect, sarcasm, and aspect-based sentiment patterns in Indonesian text." data-id="Memproduksi 20.000 sampel instruksi SFT sintetis di 4 jenis tugas (pemeringkasan artikel, analisis isu, ABSA, dan chatbot kontekstual) untuk mentuning model Qwen3-4B-Base pada dialek digital, sarkasme, dan pola sentimen berbasis aspek dalam teks Indonesia." data-ja="4つのタスクタイプ（記事要約、課題分析、ABSA、文脈チャットボット）にわたる2万件の合成SFT指示文サンプルを生成し、Qwen3-4B-Baseモデルをインドネシア語の方言・皮肉・アスペクト指向感情パターンにファインチューニング。">
-                Produced <strong>20,000 synthetic SFT instruction samples</strong> across 4 task types (summarization, issue analysis, ABSA, chatbot) to fine-tune a Qwen3-4B-Base model.
-              </li>
-            </ul>
-            <div class="mt-3 d-flex flex-wrap gap-2">
-              <span class="tech-pill">LLM Fine-Tuning</span>
-              <span class="tech-pill">Qwen3-4B</span>
-              <span class="tech-pill">Corpus Engineering</span>
-              <span class="tech-pill">Hugging Face</span>
-              <span class="tech-pill">Synthetic SFT</span>
-            </div>
-          </div>
-
-          <!-- Experience Item 3: IDX -->
-          <div class="timeline-card glass-card">
-            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
-              <div>
-                <span class="company-badge">Indonesia Stock Exchange (IDX)</span>
-                <h3 class="role-title" data-en="Data Management Intern (Market Development)" data-id="Data Management Intern (Market Development)" data-ja="データマネジメント・インターン（市場開発部門）">Data Management Intern (Market Development)</h3>
-              </div>
-              <div class="role-meta">
-                <span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands, Indonesia</span>
-                <span><i class="fa-solid fa-calendar me-1"></i> Jan 2026 – Mar 2026</span>
-              </div>
-            </div>
-            <ul class="experience-list">
-              <li data-en="Built a Medallion data pipeline (Bronze-Silver-Gold) using Python and SQLite, consolidating 6 public datasets covering 604 listed companies, 55-day OHLCV trends, and 3,300+ IndoBERT-labeled news articles into a Star Schema data warehouse with a fully automated ETL script." data-id="Membangun pipeline data Medallion (Bronze-Silver-Gold) menggunakan Python dan SQLite, mengkonsolidasikan 6 dataset publik mencakup 604 perusahaan terdaftar, tren OHLCV 55 hari, dan 3.300+ artikel berita berlabel IndoBERT ke dalam gudang data Star Schema dengan skrip ETL terotomatisasi penuh." data-ja="PythonとSQLiteを用いてメダリオン・データパイプライン（Bronze-Silver-Gold）を構築。上場企業604社、55日間のOHLCVトレンド、3,300件以上のIndoBERTラベル付きニュース記事を統合するスター・スキーマデータウェアハウスを自動化ETLスクリプトで開発。">
-                Built a <strong>Medallion data pipeline (Bronze-Silver-Gold)</strong> using Python and SQLite, consolidating 6 datasets (604 companies, 55-day OHLCV, 3,300+ IndoBERT-labeled news) into a Star Schema data warehouse.
-              </li>
-              <li data-en="Developed a Power BI dashboard with SQL views and DAX measures to visualize fundamental-sentiment divergence across 114 liquid stocks, using the January 2026 MSCI rebalancing panic as a case study for the Market Development team's Sekolah Pasar Modal (SPM) program." data-id="Mengembangkan dashboard Power BI dengan SQL views dan DAX measures untuk memvisualisasikan divergensi fundamental-sentimen di 114 saham likuid, menggunakan panik rebalancing MSCI Januari 2026 sebagai studi kasus untuk program Sekolah Pasar Modal (SPM) tim Market Development." data-ja="114銘柄の流動株におけるファンダメンタルと感情の乖離を可視化するPower BIダッシュボード（SQLビュー＆DAXメジャー）を開発し、2026年1月のMSCIリバランスパニックをケーススタディとして市場開発チームのSPMプログラムに貢献。">
-                Developed a <strong>Power BI dashboard with DAX & SQL views</strong> visualizing fundamental-sentiment divergence across 114 liquid stocks for the Sekolah Pasar Modal (SPM) program.
-              </li>
-            </ul>
-            <div class="mt-3 d-flex flex-wrap gap-2">
-              <span class="tech-pill">Medallion ETL</span>
-              <span class="tech-pill">Power BI</span>
-              <span class="tech-pill">DAX</span>
-              <span class="tech-pill">SQLite</span>
-              <span class="tech-pill">Star Schema</span>
-              <span class="tech-pill">IndoBERT</span>
-            </div>
-          </div>
-
-          <!-- Experience Item 4: Pertamina Patra Niaga -->
-          <div class="timeline-card glass-card">
-            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
-              <div>
-                <span class="company-badge">Pertamina Patra Niaga</span>
-                <h3 class="role-title" data-en="Data Analyst Intern" data-id="Data Analyst Intern" data-ja="データアナリスト・インターン">Data Analyst Intern</h3>
-              </div>
-              <div class="role-meta">
-                <span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands, Indonesia</span>
-                <span><i class="fa-solid fa-calendar me-1"></i> Jul 2025 – Aug 2025</span>
-              </div>
-            </div>
-            <ul class="experience-list">
-              <li data-en="Developed an interactive Power BI dashboard for Batam's only Green Energy Station (GES) consolidating 500+ daily transactions, covering sales trend monitoring, daily and weekly performance tracking, and station ranking analysis against regional targets." data-id="Mengembangkan dashboard Power BI interaktif untuk Green Energy Station (GES) satu-satunya di Batam yang mengkonsolidasikan 500+ transaksi harian, mencakup pemantauan tren penjualan, pelacakan kinerja harian dan mingguan, serta analisis pemeringkatan stasiun terhadap target regional." data-ja="バタム唯一のグリーンエナジーステーション（GES）向けに1日500件以上の取引を統合するPower BIダッシュボードを開発。売上トレンド監視、日次・週次パフォーマンス追跡、地域目標に対するランキング分析を実現。">
-                Developed an interactive <strong>Power BI dashboard</strong> for Batam's only Green Energy Station (GES) consolidating <strong>500+ daily transactions</strong>.
-              </li>
-              <li data-en="Built a Python-based script processing 3,500+ weekly transactions to identify underperforming periods and surface actionable sales insights, presenting findings to management as data-driven operational recommendations." data-id="Membangun skrip berbasis Python yang memproses 3.500+ transaksi mingguan untuk mengidentifikasi periode berkinerja rendah dan memunculkan wawasan penjualan yang dapat ditindaklanjuti, mempresentasikan temuan kepada manajemen sebagai rekomendasi operasional berbasis data." data-ja="週3,500件以上の取引を処理するPythonスクリプトを構築し、売上不振の期間を特定。実行可能な販売インサイトを経営陣へデータ駆動型オペレーション提言として発表。">
-                Built Python automation scripts processing <strong>3,500+ weekly transactions</strong> to surface actionable sales insights to regional management.
-              </li>
-            </ul>
-            <div class="mt-3 d-flex flex-wrap gap-2">
-              <span class="tech-pill">Power BI</span>
-              <span class="tech-pill">Python Data Analytics</span>
-              <span class="tech-pill">Operational Analytics</span>
-              <span class="tech-pill">Data Pipelines</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Selected Projects Section -->
-  <section id="projects" class="py-5">
+</div>
+</div>
+<div class="col-lg-5 text-center">
+<div class="hero-profile-frame">
+<img alt="Rifky Setiawan Profile" class="hero-profile-img" src="assets/documents/imgs/RifkySetiawan.jpg"/>
+<div class="hero-floating-badge badge-top-left">
+<i class="fa-solid fa-chart-line"></i>
+<span data-en="Production forecasting" data-id="Prediksi waktu henti" data-ja="停止時間予測">Production forecasting</span>
+</div>
+<div class="hero-floating-badge badge-bottom-right">
+<i class="fa-solid fa-network-wired text-success fs-6"></i>
+<span data-en="Quality analytics" data-id="Analisis mutu" data-ja="品質データ分析">Quality analytics</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Work Experience Section -->
+<section class="py-5" id="experience">
+<div class="container">
+<div class="section-header text-center">
+<h2 class="section-title" data-en="Work Experience" data-id="Pengalaman Kerja" data-ja="職務経験">Work Experience</h2>
+</div>
+<div class="row justify-content-center">
+<div class="col-lg-10">
+<!-- Experience Item 1: Science Tokyo -->
+<div class="timeline-card glass-card">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<span class="company-badge">PT Toyota Motor Manufacturing Indonesia</span>
+<h3 class="role-title">AI Engineer Intern</h3>
+</div>
+<div class="role-meta">
+<span><i class="fa-solid fa-location-dot me-1"></i> Karawang</span>
+<span><i class="fa-solid fa-calendar me-1"></i> Aug 2026 – Present</span>
+</div>
+</div>
+<ul class="experience-list">
+<li data-en="Built a production and quality platform for 11 assembly lines across two shifts. It runs 548 download jobs a day and brings line summaries, time slots and quality records into SQLite." data-id="Membangun platform produksi dan mutu untuk 11 lini perakitan dalam dua sif. Sebanyak 548 unduhan harian menyatukan ringkasan lini, catatan waktu dan data mutu di SQLite." data-ja="組立11ライン・2交代制向けに生産・品質分析基盤を構築。毎日548件のダウンロードを自動化し、ライン集計・時間帯・品質記録をSQLiteに統合。">Built a production and quality platform for 11 assembly lines across two shifts. It runs 548 download jobs a day and brings line summaries, time slots and quality records into SQLite.</li>
+<li data-en="Compared five stop-time forecasts. Added a local Qwen assistant that answers questions about 1,892 findings and checks reported numbers against SQLite." data-id="Membandingkan lima model prediksi waktu henti. Menambahkan asisten Qwen lokal yang menjawab pertanyaan tentang 1.892 temuan dan memeriksa angka terhadap data SQLite." data-ja="停止時間予測の候補5件を比較。1,892件の所見について回答し、数値をSQLiteと照合するローカルQwenアシスタントを追加。">Compared five stop-time forecasts. Added a local Qwen assistant that answers questions about 1,892 findings and checks reported numbers against SQLite.</li>
+</ul>
+<div class="mt-3 d-flex flex-wrap gap-2"><span class="tech-pill">Go</span><span class="tech-pill">Python</span><span class="tech-pill">SQLite</span><span class="tech-pill">Playwright</span><span class="tech-pill">Ollama</span></div>
+</div><div class="timeline-card glass-card">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<span class="company-badge">Institute of Science Tokyo</span>
+<h3 class="role-title" data-en="AI Research Intern" data-id="AI Research Intern" data-ja="AIリサーチ・インターン">AI Research Intern</h3>
+</div>
+<div class="role-meta">
+<span><i class="fa-solid fa-location-dot me-1"></i> Tokyo</span>
+<span><i class="fa-solid fa-calendar me-1"></i> Apr – Aug 2026</span>
+</div>
+</div>
+<ul class="experience-list">
+<li data-en="Built 13 features for a graph of Indonesian political events. Across 834,546 triples, government actors appeared 2.71 times as often as expected in closed triads." data-id="Menyusun 13 fitur untuk graf peristiwa politik Indonesia. Dari 834.546 tripel, aktor pemerintah muncul dalam triad tertutup 2,71 kali lebih sering daripada perkiraan." data-ja="インドネシアの政治イベントグラフ向けに13特徴量を設計。834,546件の三つ組を調べると、閉じた三角関係に政府関係者が現れる頻度は期待値の2.71倍だった。">Built 13 features for a graph of Indonesian political events. Across 834,546 triples, government actors appeared 2.71 times as often as expected in closed triads.</li>
+<li data-en="Evaluated a temporal graph network on 50,000 events over three years. With focal loss and tuned decision thresholds, macro F1 reached 51.8%, compared with 24.8% for XGBoost." data-id="Menguji temporal graph network pada 50.000 peristiwa selama tiga tahun. Dengan focal loss dan penyesuaian ambang keputusan, macro F1 mencapai 51,8%, dibandingkan 24,8% pada XGBoost." data-ja="3年間の5万件のイベントで時系列グラフモデルを評価。焦点損失と判定閾値の調整後、マクロF1は51.8%に達した（XGBoostは24.8%）。">Evaluated a temporal graph network on 50,000 events over three years. With focal loss and tuned decision thresholds, macro F1 reached 51.8%, compared with 24.8% for XGBoost.</li>
+</ul>
+<div class="mt-3 d-flex flex-wrap gap-2">
+<span class="tech-pill">Neo4j</span>
+<span class="tech-pill">Cypher</span>
+<span class="tech-pill">GDELT</span>
+<span class="tech-pill">PyTorch</span>
+<span class="tech-pill">Temporal Graph Networks</span>
+<span class="tech-pill">Python</span>
+</div>
+</div>
+<!-- Experience Item 2: Komdigi -->
+<div class="timeline-card glass-card">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<span class="company-badge">Ministry of Communications and Digital Affairs (Komdigi)</span>
+<h3 class="role-title" data-en="AI Engineer (Part-time)" data-id="AI Engineer (Part-time)" data-ja="AIエンジニア（パートタイム）">AI Engineer (Part-time)</h3>
+</div>
+<div class="role-meta">
+<span><i class="fa-solid fa-location-dot me-1"></i> Remote</span>
+<span><i class="fa-solid fa-calendar me-1"></i> Feb – Jun 2026</span>
+</div>
+</div>
+<ul class="experience-list">
+<li data-en="Prepared an Indonesian corpus of over 200 million tokens from government, news and social media text. Removed duplicates, filtered toxic text and corrected encoding errors." data-id="Menyiapkan korpus bahasa Indonesia berisi lebih dari 200 juta token dari teks pemerintah, berita, dan media sosial. Membersihkan duplikat, teks toksik, dan kesalahan pengodean." data-ja="政府・報道・SNSの文書から2億トークン超のインドネシア語コーパスを整備。重複・有害なテキストを除き、文字コードを修正。">Prepared an Indonesian corpus of over 200 million tokens from government, news and social media text. Removed duplicates, filtered toxic text and corrected encoding errors.</li>
+<li data-en="Created 20,000 instruction examples for Qwen3-4B across summarization, issue analysis, aspect-based sentiment analysis and contextual dialogue." data-id="Menyusun 20.000 contoh instruksi untuk Qwen3-4B, mencakup peringkasan, analisis isu, sentimen berbasis aspek, dan dialog kontekstual." data-ja="Qwen3-4B向けに、要約・論点分析・アスペクト別感情分析・文脈対話の指示例2万件を作成。">Created 20,000 instruction examples for Qwen3-4B across summarization, issue analysis, aspect-based sentiment analysis and contextual dialogue.</li>
+</ul>
+<div class="mt-3 d-flex flex-wrap gap-2">
+<span class="tech-pill">LLM Fine-Tuning</span>
+<span class="tech-pill">Qwen3-4B</span>
+<span class="tech-pill">Corpus Engineering</span>
+<span class="tech-pill">Hugging Face</span>
+<span class="tech-pill">Synthetic SFT</span>
+</div>
+</div>
+<!-- Experience Item 3: IDX -->
+<div class="timeline-card glass-card">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<span class="company-badge">Indonesia Stock Exchange (IDX)</span>
+<h3 class="role-title">Data Market Development Intern</h3>
+</div>
+<div class="role-meta">
+<span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands</span>
+<span><i class="fa-solid fa-calendar me-1"></i> Jan – Mar 2026</span>
+</div>
+</div>
+<ul class="experience-list">
+<li data-en="Combined six public datasets in a Python and SQLite warehouse covering 604 listed companies and over 3,300 news articles labeled with IndoBERT." data-id="Menggabungkan enam dataset publik di gudang data Python dan SQLite, mencakup 604 emiten dan lebih dari 3.300 berita yang dilabeli IndoBERT." data-ja="PythonとSQLiteで公開データ6種を統合。上場604社とIndoBERTで分類したニュース3,300件超を収録。">Combined six public datasets in a Python and SQLite warehouse covering 604 listed companies and over 3,300 news articles labeled with IndoBERT.</li>
+<li data-en="Built a Power BI dashboard to compare fundamentals and news sentiment for 114 liquid stocks. The market education team used the January 2026 MSCI rebalancing as its case study." data-id="Membuat dasbor Power BI untuk membandingkan fundamental dan sentimen berita pada 114 saham likuid, dengan penyesuaian indeks MSCI Januari 2026 sebagai studi kasus untuk Sekolah Pasar Modal." data-ja="流動性の高い114銘柄を対象に、ファンダメンタルズとニュースの論調を比較するPower BI画面を作成。投資教育用に2026年1月のMSCIリバランスを事例として分析。">Built a Power BI dashboard to compare fundamentals and news sentiment for 114 liquid stocks. The market education team used the January 2026 MSCI rebalancing as its case study.</li>
+</ul>
+<div class="mt-3 d-flex flex-wrap gap-2">
+<span class="tech-pill">Medallion ETL</span>
+<span class="tech-pill">Power BI</span>
+<span class="tech-pill">DAX</span>
+<span class="tech-pill">SQLite</span>
+<span class="tech-pill">Star Schema</span>
+<span class="tech-pill">IndoBERT</span>
+</div>
+</div>
+<!-- Experience Item 4: Pertamina Patra Niaga -->
+<div class="timeline-card glass-card">
+<div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+<div>
+<span class="company-badge">Pertamina Patra Niaga</span>
+<h3 class="role-title" data-en="Data Analyst Intern" data-id="Data Analyst Intern" data-ja="データアナリスト・インターン">Data Analyst Intern</h3>
+</div>
+<div class="role-meta">
+<span><i class="fa-solid fa-location-dot me-1"></i> Riau Islands</span>
+<span><i class="fa-solid fa-calendar me-1"></i> Jul – Aug 2025</span>
+</div>
+</div>
+<ul class="experience-list">
+<li data-en="Built a Power BI dashboard for Batam’s Green Energy Station. It tracked sales from over 500 daily transactions and compared station performance with regional targets." data-id="Membuat dasbor Power BI untuk Green Energy Station di Batam. Dasbor melacak penjualan dari lebih dari 500 transaksi harian dan membandingkan kinerja stasiun dengan target regional." data-ja="バタムのGreen Energy Station向けにPower BI画面を構築。日次500件超の取引から売上と地域目標に対する実績を可視化。">Built a Power BI dashboard for Batam’s Green Energy Station. It tracked sales from over 500 daily transactions and compared station performance with regional targets.</li>
+<li data-en="Analyzed over 3,500 transactions a week in Python to identify slow sales periods and presented the findings to management." data-id="Menganalisis lebih dari 3.500 transaksi per minggu dengan Python untuk menemukan periode penjualan rendah dan mempresentasikan hasilnya kepada manajemen." data-ja="Pythonで週3,500件超の取引を分析して売上の低い時間帯を特定し、経営陣に報告。">Analyzed over 3,500 transactions a week in Python to identify slow sales periods and presented the findings to management.</li>
+</ul>
+<div class="mt-3 d-flex flex-wrap gap-2">
+<span class="tech-pill">Power BI</span>
+<span class="tech-pill">Python Data Analytics</span>
+<span class="tech-pill">Operational Analytics</span>
+<span class="tech-pill">Data Pipelines</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Selected Projects Section -->
+<section id="projects" class="py-5">
     <div class="container">
       <div class="section-header text-center">
         <span class="section-tag" data-en="AI & Analytics Systems" data-id="Sistem AI & Analisis" data-ja="AI・データ分析システム">AI & Analytics Systems</span>
@@ -440,258 +405,233 @@
     </div>
   </section>
 
-  <!-- Leadership Experience Section -->
-  <section id="leadership" class="py-5">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag" data-en="Community & Direction" data-id="Komunitas & Organisasi" data-ja="組織・リーダーシップ">Community & Direction</span>
-        <h2 class="section-title" data-en="Leadership Experience" data-id="Pengalaman Kepemimpinan" data-ja="リーダーシップ経験">Leadership Experience</h2>
-      </div>
-
-      <div class="row g-4">
-        <!-- Leadership 1 -->
-        <div class="col-md-4">
-          <div class="leadership-card glass-card">
-            <div class="d-flex justify-content-between align-items-center mb-3">
-              <span class="tech-pill">UGM KOMATIK</span>
-              <span class="small text-muted">Oct 2024 – Oct 2025</span>
-            </div>
-            <h3 class="h5 brand-font mb-1" data-en="Vice Head, Data Mining & AI Division" data-id="Vice Head, Divisi Data Mining & AI" data-ja="副責任者（データマイニング＆AI部門）">Vice Head, Data Mining & AI Division</h3>
-            <p class="small text-muted mb-3">Komunitas Mahasiswa TIK UGM | Yogyakarta, Indonesia</p>
-            <p class="small text-muted mb-0" data-en="Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops." data-id="Memimpin seleksi internal GEMASTIK (divisi Data Mining), meninjau 20+ proposal untuk mengamankan 10 delegasi nasional, serta menjalin kemitraan dengan 2 organisasi eksternal untuk menyelenggarakan workshop pelatihan AI." data-ja="GEMASTIK（データマイニング部門）の学内選考を主導し、20件以上の企画書を審査して全国代表10名を獲得。外部2団体と連携しAI・データマイニング研修を開催。">
+<!-- Leadership Experience Section -->
+<section class="py-5" id="leadership">
+<div class="container">
+<div class="section-header text-center">
+<h2 class="section-title" data-en="Leadership Experience" data-id="Pengalaman Kepemimpinan" data-ja="リーダーシップ経験">Leadership Experience</h2>
+</div>
+<div class="row g-4">
+<!-- Leadership 1 -->
+<div class="col-md-4">
+<div class="leadership-card glass-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<span class="tech-pill">UGM KOMATIK</span>
+<span class="small text-muted">Oct 2024 – Oct 2025</span>
+</div>
+<h3 class="h5 brand-font mb-1" data-en="Vice Head, Data Mining &amp; AI Division" data-id="Vice Head, Divisi Data Mining &amp; AI" data-ja="副責任者（データマイニング＆AI部門）">Vice Head, Data Mining &amp; AI Division</h3>
+<p class="small text-muted mb-3">Komunitas Mahasiswa TIK UGM | Yogyakarta, Indonesia</p>
+<p class="small text-muted mb-0" data-en="Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops." data-id="Memimpin seleksi internal GEMASTIK (divisi Data Mining), meninjau 20+ proposal untuk mengamankan 10 delegasi nasional, serta menjalin kemitraan dengan 2 organisasi eksternal untuk menyelenggarakan workshop pelatihan AI." data-ja="GEMASTIK（データマイニング部門）の学内選考を主導し、20件以上の企画書を審査して全国代表10名を獲得。外部2団体と連携しAI・データマイニング研修を開催。">
               Led internal selection for GEMASTIK (Data Mining division), reviewing 20+ proposals to secure 10 national delegates, while forging partnerships with 2 external organizations to deliver AI and data mining training workshops.
             </p>
-          </div>
-        </div>
-
-        <!-- Leadership 2 -->
-        <div class="col-md-4">
-          <div class="leadership-card glass-card">
-            <div class="d-flex justify-content-between align-items-center mb-3">
-              <span class="tech-pill">Batam Campus Expo</span>
-              <span class="small text-muted">Aug 2024 – Feb 2025</span>
-            </div>
-            <h3 class="h5 brand-font mb-1" data-en="Founder & General Coordinator" data-id="Founder & General Coordinator" data-ja="創設者・総合コーディネーター">Founder & General Coordinator</h3>
-            <p class="small text-muted mb-3">Batam Campus Expo 2025 | Riau Islands, Indonesia</p>
-            <p class="small text-muted mb-0" data-en="Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors and garnering coverage across 9 regional media outlets." data-id="Mendirikan dan mengarahkan campus expo berskala besar pertama di Batam, memimpin tim beranggotakan 138 orang untuk menghubungkan 2.000+ siswa dari 70 SMA dengan 32 institusi, mengamankan sponsor ~IDR 30Juta dari 10 perusahaan." data-ja="バタム初の大型キャンパスエキスポを創考・統括し、138名のチームを率いて高校70校2,000名以上の生徒と32機関を繋ぐ。企業10社から約3,000万ルピアのスポンサーシップを獲得。">
+</div>
+</div>
+<!-- Leadership 2 -->
+<div class="col-md-4">
+<div class="leadership-card glass-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<span class="tech-pill">Batam Campus Expo</span>
+<span class="small text-muted">Aug 2024 – Feb 2025</span>
+</div>
+<h3 class="h5 brand-font mb-1" data-en="Founder &amp; General Coordinator" data-id="Founder &amp; General Coordinator" data-ja="創設者・総合コーディネーター">Founder &amp; General Coordinator</h3>
+<p class="small text-muted mb-3">Batam Campus Expo 2025 | Riau Islands, Indonesia</p>
+<p class="small text-muted mb-0" data-en="Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors and garnering coverage across 9 regional media outlets." data-id="Mendirikan dan mengarahkan campus expo berskala besar pertama di Batam, memimpin tim beranggotakan 138 orang untuk menghubungkan 2.000+ siswa dari 70 SMA dengan 32 institusi, mengamankan sponsor ~IDR 30Juta dari 10 perusahaan." data-ja="バタム初の大型キャンパスエキスポを創考・統括し、138名のチームを率いて高校70校2,000名以上の生徒と32機関を繋ぐ。企業10社から約3,000万ルピアのスポンサーシップを獲得。">
               Founded and directed Batam's first large-scale campus expo, leading a 138-member team to connect 2,000+ students across 70 high schools with 32 institutions, securing ~IDR 30M from 10 corporate sponsors.
             </p>
-          </div>
-        </div>
-
-        <!-- Leadership 3 -->
-        <div class="col-md-4">
-          <div class="leadership-card glass-card">
-            <div class="d-flex justify-content-between align-items-center mb-3">
-              <span class="tech-pill">Awak Gadjah Mada</span>
-              <span class="small text-muted">Feb 2024 – Feb 2025</span>
-            </div>
-            <h3 class="h5 brand-font mb-1" data-en="Chairman" data-id="Ketua Umum" data-ja="代表">Chairman</h3>
-            <p class="small text-muted mb-3">Awak Gadjah Mada | Yogyakarta, Indonesia</p>
-            <p class="small text-muted mb-0" data-en="Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities to fund university preparation programs." data-id="Memimpin organisasi beranggotakan 36 orang untuk mengulirkan inisiatif penjangkauan pendidikan di 16 sekolah, mengamankan sponsor IDR 12Juta dan kemitraan dengan 3 entitas pemerintah daerah." data-ja="36名の組織を指揮して16高校への教育アウトリーチイニシアチブを立ち上げ、企業スポンサーシップ1,200万ルピアおよび地方政府3機関との連携を確保。">
+</div>
+</div>
+<!-- Leadership 3 -->
+<div class="col-md-4">
+<div class="leadership-card glass-card">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<span class="tech-pill">Awak Gadjah Mada</span>
+<span class="small text-muted">Feb 2024 – Feb 2025</span>
+</div>
+<h3 class="h5 brand-font mb-1" data-en="Chairman" data-id="Ketua Umum" data-ja="代表">Chairman</h3>
+<p class="small text-muted mb-3">Awak Gadjah Mada | Yogyakarta, Indonesia</p>
+<p class="small text-muted mb-0" data-en="Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities to fund university preparation programs." data-id="Memimpin organisasi beranggotakan 36 orang untuk mengulirkan inisiatif penjangkauan pendidikan di 16 sekolah, mengamankan sponsor IDR 12Juta dan kemitraan dengan 3 entitas pemerintah daerah." data-ja="36名の組織を指揮して16高校への教育アウトリーチイニシアチブを立ち上げ、企業スポンサーシップ1,200万ルピアおよび地方政府3機関との連携を確保。">
               Steered a 36-member organization to launch a 16-school educational outreach initiative, securing IDR 12M in corporate sponsorships and partnerships with 3 regional government entities.
             </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Education & Honors Section -->
-  <section id="education" class="py-5">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag" data-en="Academic Background" data-id="Latar Belakang Akademik" data-ja="学歴・受賞歴">Academic Background</span>
-        <h2 class="section-title" data-en="Education & Achievements" data-id="Pendidikan & Prestasi" data-ja="学歴と受賞歴">Education & Achievements</h2>
-      </div>
-
-      <div class="row g-4">
-        <!-- Education Card -->
-        <div class="col-lg-6">
-          <div class="glass-card p-4 h-100">
-            <div class="d-flex align-items-center gap-3 mb-3">
-              <div class="p-3 rounded-3 bg-primary bg-opacity-10 text-primary fs-3">
-                <i class="fa-solid fa-graduation-cap"></i>
-              </div>
-              <div>
-                <h3 class="h4 brand-font mb-0">Universitas Gadjah Mada</h3>
-                <span class="text-muted small">Yogyakarta, Indonesia | 2023 – Present</span>
-              </div>
-            </div>
-            <h4 class="h5 fw-bold text-primary mb-2">B.Sc. in Computer Science</h4>
-            <p class="mb-3">
-              <strong data-en="Current GPA:" data-id="IPK Saat Ini:" data-ja="現在のGPA：">Current GPA:</strong> 
-              <span class="badge bg-success bg-opacity-20 text-success fs-6 px-3 py-2">3.54 / 4.00</span>
-            </p>
-            <p class="text-muted small mb-0" data-en="Coursework covers algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, machine learning, and computer networks." data-id="Mata kuliah mencakup algoritma dan struktur data, probabilitas dan statistik, aljabar linier, kalkulus, basis data, sistem operasi, machine learning, dan jaringan komputer." data-ja="アルゴリズムとデータ構造、確率・統計、線形代数、微積分、データベース、オペレーティングシステム、機械学習、ネットワーク等を履修。">
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Honors Section -->
+<section class="py-5" id="education">
+<div class="container">
+<div class="section-header text-center">
+<h2 class="section-title" data-en="Education &amp; Achievements" data-id="Pendidikan &amp; Prestasi" data-ja="学歴と受賞歴">Education &amp; Achievements</h2>
+</div>
+<div class="row g-4">
+<!-- Education Card -->
+<div class="col-lg-6">
+<div class="glass-card p-4 h-100">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="p-3 rounded-3 bg-primary bg-opacity-10 text-primary fs-3">
+<i class="fa-solid fa-graduation-cap"></i>
+</div>
+<div>
+<h3 class="h4 brand-font mb-0">Universitas Gadjah Mada</h3>
+<span class="text-muted small">Yogyakarta, Indonesia | 2023 – Present</span>
+</div>
+</div>
+<h4 class="h5 fw-bold text-primary mb-2">B.Sc. in Computer Science</h4>
+<p class="mb-3">
+<strong data-en="Current GPA:" data-id="IPK Saat Ini:" data-ja="現在のGPA：">Current GPA:</strong>
+<span class="badge bg-success bg-opacity-20 text-success fs-6 px-3 py-2">3.59 / 4.00</span>
+</p><p>Google Advanced Data Analytics Professional Certificate · 2026</p>
+<p class="text-muted small mb-0" data-en="Coursework covers algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, machine learning, and computer networks." data-id="Mata kuliah mencakup algoritma dan struktur data, probabilitas dan statistik, aljabar linier, kalkulus, basis data, sistem operasi, machine learning, dan jaringan komputer." data-ja="アルゴリズムとデータ構造、確率・統計、線形代数、微積分、データベース、オペレーティングシステム、機械学習、ネットワーク等を履修。">
               Coursework covers algorithms and data structures, probability and statistics, linear algebra, calculus, databases, operating systems, machine learning, and computer networks.
             </p>
-          </div>
-        </div>
-
-        <!-- Honors & Competitions Card -->
-        <div class="col-lg-6">
-          <div class="glass-card p-4 h-100">
-            <div class="d-flex align-items-center gap-3 mb-3">
-              <div class="p-3 rounded-3 bg-warning bg-opacity-10 text-warning fs-3">
-                <i class="fa-solid fa-trophy"></i>
-              </div>
-              <div>
-                <h3 class="h4 brand-font mb-0" data-en="Honors & Awards" data-id="Penghargaan & Kompetisi" data-ja="受賞歴・表彰">Honors & Awards</h3>
-                <span class="text-muted small" data-en="Competitions & Recognition" data-id="Kompetisi Tingkat Nasional" data-ja="コンペティション実績">Competitions & Recognition</span>
-              </div>
-            </div>
-            <ul class="list-unstyled mb-0">
-              <li class="mb-3 d-flex gap-3 align-items-start">
-                <span class="tech-pill mt-1">2024</span>
-                <div>
-                  <strong class="d-block text-main" data-en="🏆 Top 10 UGM Delegate (out of 23 teams)" data-id="🏆 Top 10 UGM Delegate (dari 23 tim)" data-ja="🏆 UGM代表 トップ10（23チーム中）">🏆 Top 10 UGM Delegate (out of 23 teams)</strong>
-                  <span class="small text-muted" data-en="Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)" data-id="Data Mining — GEMASTIK 2024 (Lolos Semifinal Nasional)" data-ja="データマイニング部門 — GEMASTIK 2024（全国準決勝進出）">Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)</span>
-                </div>
-              </li>
-              <li class="mb-3 d-flex gap-3 align-items-start">
-                <span class="tech-pill mt-1">2023</span>
-                <div>
-                  <strong class="d-block text-main" data-en="🎖️ 7th Place out of 65 teams" data-id="🎖️ Juara 7 dari 65 tim" data-ja="🎖️ 第7位（65チーム中）">🎖️ 7th Place out of 65 teams</strong>
-                  <span class="small text-muted" data-en="Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-id="Kompetisi Data Science — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-ja="データサイエンスコンペ — GELAR RASA 2023（東ジャワUPNヴェテラン大学）">Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)</span>
-                </div>
-              </li>
-              <li class="d-flex gap-3 align-items-start">
-                <span class="tech-pill mt-1">2023</span>
-                <div>
-                  <strong class="d-block text-main" data-en="🥈 1st Runner-Up" data-id="🥈 Juara 2 (1st Runner-Up)" data-ja="🥈 準優勝">🥈 1st Runner-Up</strong>
-                  <span class="small text-muted" data-en="Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)" data-id="Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)" data-ja="Contest of Wits — Festival Karakter 2023（ガジャマダ大学）">Contest of Wits — Festival Karakter 2023 (Universitas Gadjah Mada)</span>
-                </div>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Technical Skills Section -->
-  <section id="skills" class="py-5">
-    <div class="container">
-      <div class="section-header text-center">
-        <span class="section-tag" data-en="Stack & Competencies" data-id="Teknologi & Keahlian" data-ja="技術スタック">Stack & Competencies</span>
-        <h2 class="section-title" data-en="Technical Skills" data-id="Keahlian Teknis" data-ja="技術スキル">Technical Skills</h2>
-      </div>
-
-      <div class="row g-4">
-        <!-- Programming & DB -->
-        <div class="col-md-6 col-lg-3">
-          <div class="skill-category-card glass-card">
-            <div class="skill-category-title">
-              <i class="fa-solid fa-code"></i>
-              <span data-en="Programming & DB" data-id="Pemrograman & DB" data-ja="プログラミング & DB">Programming & DB</span>
-            </div>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="tech-pill">Python</span>
-              <span class="tech-pill">SQL</span>
-              <span class="tech-pill">Golang</span>
-              <span class="tech-pill">C++</span>
-              <span class="tech-pill">JavaScript</span>
-              <span class="tech-pill">BigQuery</span>
-              <span class="tech-pill">Neo4j (Cypher)</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Data & Analytics -->
-        <div class="col-md-6 col-lg-3">
-          <div class="skill-category-card glass-card">
-            <div class="skill-category-title">
-              <i class="fa-solid fa-chart-column"></i>
-              <span data-en="Data & Analytics" data-id="Data & Analitis" data-ja="データ & 分析">Data & Analytics</span>
-            </div>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="tech-pill">Power BI</span>
-              <span class="tech-pill">DAX</span>
-              <span class="tech-pill">Excel (VBA)</span>
-              <span class="tech-pill">Medallion ETL</span>
-              <span class="tech-pill">Star Schema</span>
-              <span class="tech-pill">Statistical Analysis</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- ML & Frameworks -->
-        <div class="col-md-6 col-lg-3">
-          <div class="skill-category-card glass-card">
-            <div class="skill-category-title">
-              <i class="fa-solid fa-brain"></i>
-              <span data-en="ML & Frameworks" data-id="ML & Framework" data-ja="ML & フレームワーク">ML & Frameworks</span>
-            </div>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="tech-pill">PyTorch</span>
-              <span class="tech-pill">TensorFlow</span>
-              <span class="tech-pill">Hugging Face</span>
-              <span class="tech-pill">Scikit-learn</span>
-              <span class="tech-pill">Temporal Graph Net</span>
-              <span class="tech-pill">Ultralytics (YOLO)</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tools & Languages -->
-        <div class="col-md-6 col-lg-3">
-          <div class="skill-category-card glass-card">
-            <div class="skill-category-title">
-              <i class="fa-solid fa-toolbox"></i>
-              <span data-en="Tools & Languages" data-id="Alat & Bahasa" data-ja="ツール & 言語">Tools & Languages</span>
-            </div>
-            <div class="d-flex flex-wrap gap-2">
-              <span class="tech-pill">Git</span>
-              <span class="tech-pill">Docker</span>
-              <span class="tech-pill">Jupyter</span>
-              <span class="tech-pill">LaTeX</span>
-              <span class="tech-pill">Indonesian (Native)</span>
-              <span class="tech-pill">English (DET 120)</span>
-              <span class="tech-pill">Japanese (JLPT N5)</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- Contact Section & Footer CTA -->
-  <section id="contact" class="py-5">
-    <div class="container">
-      <div class="footer-cta-card">
-        <h2 class="footer-cta-title" data-en="Let's Work & Collaborate Together" data-id="Mari Bekerjasama & Berkolaborasi" data-ja="コラボレーション・お問い合わせ">Let's Work & Collaborate Together</h2>
-        <p class="footer-cta-desc" data-en="I am actively open to AI engineering, data science research, and analytics opportunities. Feel free to reach out!" data-id="Saya terbuka untuk peluang AI engineering, riset data science, dan analitik. Jangan ragu untuk menghubungi saya!" data-ja="AIエンジニアリング、データサイエンス研究、アナリティクスの機会を歓迎しています。お気軽にご連絡ください。">
-          I am actively open to AI engineering, data science research, and analytics opportunities. Feel free to reach out!
-        </p>
-
-        <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
-          <a href="mailto:rifkysetiawan@mail.ugm.ac.id" class="btn-cta-primary">
-            <i class="fa-solid fa-paper-plane"></i>
-            <span data-en="Send Email" data-id="Kirim Email" data-ja="メールを送る">Send Email</span>
-          </a>
-          <button id="btn-copy-email" class="btn-cta-outline">
-            <i class="fa-solid fa-copy"></i>
-            <span data-en="Copy Email" data-id="Salin Email" data-ja="メールアドレスをコピー">Copy Email</span>
-          </button>
-        </div>
-      </div>
-
-      <footer class="text-center py-4 border-top border-secondary border-opacity-10 text-muted small">
-        <div class="mb-2 d-flex justify-content-center gap-4">
-          <a href="https://github.com/rifkyseawn" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">GitHub</a>
-          <a href="https://www.linkedin.com/in/setiawanrifky" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">LinkedIn</a>
-          <a href="https://rifkysetiawan.space" target="_blank" class="text-reset text-decoration-none opacity-75 opacity-100-hover">rifkysetiawan.space</a>
-        </div>
-        <p class="mb-0">&copy; 2026 Rifky Setiawan. All rights reserved.</p>
-      </footer>
-    </div>
-  </section>
-
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js"></script>
+</div>
+</div>
+<!-- Honors & Competitions Card -->
+<div class="col-lg-6">
+<div class="glass-card p-4 h-100">
+<div class="d-flex align-items-center gap-3 mb-3">
+<div class="p-3 rounded-3 bg-warning bg-opacity-10 text-warning fs-3">
+<i class="fa-solid fa-trophy"></i>
+</div>
+<div>
+<h3 class="h4 brand-font mb-0" data-en="Honors &amp; Awards" data-id="Penghargaan &amp; Kompetisi" data-ja="受賞歴・表彰">Honors &amp; Awards</h3>
+<span class="text-muted small" data-en="Competitions &amp; Recognition" data-id="Kompetisi Tingkat Nasional" data-ja="コンペティション実績">Competitions &amp; Recognition</span>
+</div>
+</div>
+<ul class="list-unstyled mb-0">
+<li class="mb-3 d-flex gap-3 align-items-start">
+<span class="tech-pill mt-1">2024</span>
+<div>
+<strong class="d-block text-main" data-en="Top 10 UGM Delegate (out of 23 teams)" data-id="Top 10 UGM Delegate (dari 23 tim)" data-ja="UGM代表 トップ10（23チーム中）">Top 10 UGM Delegate (out of 23 teams)</strong>
+<span class="small text-muted" data-en="Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)" data-id="Data Mining — GEMASTIK 2024 (Lolos Semifinal Nasional)" data-ja="データマイニング部門 — GEMASTIK 2024（全国準決勝進出）">Data Mining — GEMASTIK 2024 (Advancing to National Semifinal)</span>
+</div>
+</li>
+<li class="mb-3 d-flex gap-3 align-items-start">
+<span class="tech-pill mt-1">2023</span>
+<div>
+<strong class="d-block text-main" data-en="7th Place out of 65 teams" data-id="Juara 7 dari 65 tim" data-ja="第7位（65チーム中）">7th Place out of 65 teams</strong>
+<span class="small text-muted" data-en="Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-id="Kompetisi Data Science — GELAR RASA 2023 (UPN Veteran Jawa Timur)" data-ja="データサイエンスコンペ — GELAR RASA 2023（東ジャワUPNヴェテラン大学）">Data Science Competition — GELAR RASA 2023 (UPN Veteran Jawa Timur)</span>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Skills Section -->
+<section class="py-5" id="skills">
+<div class="container">
+<div class="section-header text-center">
+<h2 class="section-title" data-en="Technical Skills" data-id="Keahlian Teknis" data-ja="技術スキル">Technical Skills</h2>
+</div>
+<div class="row g-4">
+<!-- Programming & DB -->
+<div class="col-md-6 col-lg-3">
+<div class="skill-category-card glass-card">
+<div class="skill-category-title">
+<i class="fa-solid fa-code"></i>
+<span data-en="Programming &amp; DB" data-id="Pemrograman &amp; DB" data-ja="プログラミング &amp; DB">Programming &amp; DB</span>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<span class="tech-pill">Python</span>
+<span class="tech-pill">SQL</span>
+<span class="tech-pill">Go</span>
+<span class="tech-pill">C++</span>
+<span class="tech-pill">JavaScript</span>
+<span class="tech-pill">BigQuery</span>
+<span class="tech-pill">Neo4j (Cypher)</span>
+<span class="tech-pill">SQLite</span></div>
+</div>
+</div>
+<!-- Data & Analytics -->
+<div class="col-md-6 col-lg-3">
+<div class="skill-category-card glass-card">
+<div class="skill-category-title">
+<i class="fa-solid fa-chart-column"></i>
+<span data-en="Data &amp; Analytics" data-id="Data &amp; Analitis" data-ja="データ &amp; 分析">Data &amp; Analytics</span>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<span class="tech-pill">Power BI</span>
+<span class="tech-pill">DAX</span>
+<span class="tech-pill">Excel (Pivot Tables, VBA)</span>
+<span class="tech-pill">Medallion ETL</span>
+<span class="tech-pill">Star Schema</span>
+<span class="tech-pill">Statistical Analysis</span>
+<span class="tech-pill">Walk-forward validation</span></div>
+</div>
+</div>
+<!-- ML & Frameworks -->
+<div class="col-md-6 col-lg-3">
+<div class="skill-category-card glass-card">
+<div class="skill-category-title">
+<i class="fa-solid fa-brain"></i>
+<span data-en="ML &amp; Frameworks" data-id="ML &amp; Framework" data-ja="ML &amp; フレームワーク">ML &amp; Frameworks</span>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<span class="tech-pill">PyTorch</span>
+<span class="tech-pill">TensorFlow</span>
+<span class="tech-pill">Hugging Face Transformers</span>
+<span class="tech-pill">Scikit-learn</span>
+<span class="tech-pill">Temporal Graph Net</span>
+<span class="tech-pill">Ultralytics (YOLO)</span>
+<span class="tech-pill">Ollama</span></div>
+</div>
+</div>
+<!-- Tools & Languages -->
+<div class="col-md-6 col-lg-3">
+<div class="skill-category-card glass-card">
+<div class="skill-category-title">
+<i class="fa-solid fa-toolbox"></i>
+<span data-en="Tools &amp; Languages" data-id="Alat &amp; Bahasa" data-ja="ツール &amp; 言語">Tools &amp; Languages</span>
+</div>
+<div class="d-flex flex-wrap gap-2">
+<span class="tech-pill">Git</span>
+<span class="tech-pill">Docker</span>
+<span class="tech-pill">Jupyter</span>
+<span class="tech-pill">LaTeX</span>
+<span class="tech-pill">Indonesian (Native)</span>
+<span class="tech-pill">English (DET 120)</span>
+<span class="tech-pill">Japanese (conversational)</span>
+<span class="tech-pill">Playwright</span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section & Footer CTA -->
+<section class="py-5" id="contact">
+<div class="container">
+<div class="contact-desk">
+<div class="contact-info"><h2><span data-en="Get in touch" data-id="Hubungi saya" data-ja="お問い合わせ">Get in touch</span></h2>
+<p><span data-en="Curious about a project, or have an opportunity in mind? Write me a note." data-id="Ingin membahas salah satu proyek saya atau menawarkan kesempatan kerja? Kirim pesan ke saya." data-ja="プロジェクトや仕事のご相談がありましたら、メールでご連絡ください。">Curious about a project, or have an opportunity in mind? Write me a note.</span></p>
+<a class="contact-address" href="mailto:rifkysetiawan@mail.ugm.ac.id">rifkysetiawan@mail.ugm.ac.id</a>
+<button type="button" id="btn-copy-email"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span data-en="Copy address" data-id="Salin alamat" data-ja="アドレスをコピー">Copy address</span></button><small role="status" id="contact-status"></small></div>
+<details class="contact-letter"><summary><span class="letter-top"><span class="letter-to"><span data-en="To" data-id="Kepada" data-ja="宛先">To</span></span><i class="letter-stamp" aria-hidden="true">RS</i></span>
+<span class="letter-name">Rifky Setiawan</span><span class="letter-address">rifkysetiawan@mail.ugm.ac.id</span>
+<span class="letter-toggle"><span class="when-closed"><span data-en="Write a note" data-id="Tulis pesan" data-ja="メッセージを書く">Write a note</span></span><span class="when-open"><span data-en="Fold note" data-id="Lipat pesan" data-ja="閉じる">Fold note</span></span><i aria-hidden="true">↗</i></span></summary>
+<div class="letter-compose"><label for="contact-subject"><span data-en="Subject" data-id="Subjek" data-ja="件名">Subject</span></label><input id="contact-subject" maxlength="140" autocomplete="off">
+<label for="contact-body"><span data-en="Message" data-id="Pesan" data-ja="本文">Message</span></label><textarea id="contact-body" maxlength="2000" rows="3"></textarea>
+<a class="letter-open" href="mailto:rifkysetiawan@mail.ugm.ac.id"><span data-en="Open in email app" data-id="Buka di aplikasi email" data-ja="メールアプリで開く">Open in email app</span> ↗</a></div></details></div>
+<footer class="text-center py-4 border-top border-secondary border-opacity-10 text-muted small">
+<div class="mb-2 d-flex justify-content-center gap-4">
+<a class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="https://github.com/rifkyseawn" target="_blank">GitHub</a>
+<a class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="https://www.linkedin.com/in/setiawanrifky" target="_blank">LinkedIn</a>
+<a class="text-reset text-decoration-none opacity-75 opacity-100-hover" href="https://rifkysetiawan.cloud" target="_blank">rifkysetiawan.cloud</a>
+</div>
+<p class="mb-0">© 2026 Rifky Setiawan. All rights reserved.</p>
+</footer>
+</div>
+</section>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script defer="" src="assets/js/main.js"></script>
+<button id="chat-launch" aria-expanded="false" aria-controls="portfolio-chat"><i class="chat-flyer" aria-hidden="true"><i></i></i> <span data-en="Chat" data-id="Chat" data-ja="チャット">Chat</span></button>
+<aside id="portfolio-chat" hidden aria-labelledby="chat-title">
+<header class="chat-head"><i class="chat-flyer" aria-hidden="true"><i></i></i><div><h2 id="chat-title">Rifky’s portfolio</h2><small id="chat-subtitle"></small></div><button id="chat-close" type="button" aria-label="Close">×</button></header>
+<div id="chat-log" role="log" aria-live="polite" aria-relevant="additions"><div id="chat-intro"><h3 id="chat-welcome"></h3><p id="chat-invite"></p><div id="chat-suggestions"></div></div></div>
+<form id="chat-form"><input id="chat-question" autocomplete="off" maxlength="650" required><button type="submit" id="chat-send" aria-label="Send">↑</button></form>
+</aside><script defer src="assets/js/interactions.js"></script>
+<script defer src="assets/js/motion.js"></script>
 </body>
 </html>

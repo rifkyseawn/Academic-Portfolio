@@ -16,11 +16,11 @@ html[data-theme="light"] {
   --text-muted: #475569;
   --text-light: #64748b;
 
-  --accent-primary: #2563eb;
-  --accent-secondary: #7c3aed;
+  --accent-primary: #146c63;
+  --accent-secondary: #13584e;
   --accent-teal: #0d9488;
-  --accent-gradient: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
-  --accent-glow: rgba(37, 99, 235, 0.15);
+  --accent-gradient: linear-gradient(135deg, #146c63 0%, #13584e 100%);
+  --accent-glow: rgba(24, 109, 89, 0.15);
 
   --border-subtle: #e2e8f0;
   --border-glass: rgba(226, 232, 240, 0.8);
@@ -28,14 +28,14 @@ html[data-theme="light"] {
   --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
   --shadow-md: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
   --shadow-lg: 0 20px 40px -15px rgba(15, 23, 42, 0.12);
-  --shadow-glow: 0 0 25px rgba(37, 99, 235, 0.2);
+  --shadow-glow: 0 0 25px rgba(24, 109, 89, 0.2);
 
   --nav-bg: rgba(255, 255, 255, 0.88);
   --nav-border: rgba(226, 232, 240, 0.8);
 
-  --chip-bg: #eff6ff;
-  --chip-text: #1e40af;
-  --chip-border: #bfdbfe;
+  --chip-bg: #ecf5f1;
+  --chip-text: #145546;
+  --chip-border: #c7e8dc;
 }
 
 /* Dark Theme Tokens (High Contrast Crisp Legibility) */
@@ -50,11 +50,11 @@ html[data-theme="dark"] {
   --text-muted: #cbd5e1; /* High contrast slate white/gray for dark mode */
   --text-light: #94a3b8;
 
-  --accent-primary: #60a5fa;
-  --accent-secondary: #a78bfa;
+  --accent-primary: #74d4bd;
+  --accent-secondary: #7fc6aa;
   --accent-teal: #2dd4bf;
-  --accent-gradient: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
-  --accent-glow: rgba(59, 130, 246, 0.3);
+  --accent-gradient: linear-gradient(135deg, #12695e 0%, #176154 100%);
+  --accent-glow: rgba(39, 121, 99, 0.3);
 
   --border-subtle: #334155;
   --border-glass: rgba(255, 255, 255, 0.12);
@@ -62,14 +62,14 @@ html[data-theme="dark"] {
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
-  --shadow-glow: 0 0 30px rgba(59, 130, 246, 0.35);
+  --shadow-glow: 0 0 30px rgba(39, 121, 99, 0.35);
 
   --nav-bg: rgba(9, 13, 22, 0.9);
   --nav-border: rgba(255, 255, 255, 0.12);
 
-  --chip-bg: rgba(59, 130, 246, 0.18);
-  --chip-text: #bfdbfe;
-  --chip-border: rgba(96, 165, 250, 0.35);
+  --chip-bg: rgba(39, 121, 99, 0.18);
+  --chip-text: #c7e8dc;
+  --chip-border: rgba(88, 166, 141, 0.35);
 }
 
 /* Global Reset & Typography */
@@ -123,7 +123,7 @@ code, pre, .mono-font {
 .glass-card:hover {
   transform: translateY(-4px);
   box-shadow: var(--shadow-lg), var(--shadow-glow);
-  border-color: rgba(96, 165, 250, 0.5);
+  border-color: rgba(88, 166, 141, 0.5);
 }
 
 /* Accent Buttons & Pills */
@@ -144,7 +144,7 @@ code, pre, .mono-font {
 
 .btn-accent-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 0 35px rgba(59, 130, 246, 0.55);
+  box-shadow: 0 0 35px rgba(39, 121, 99, 0.55);
   color: #ffffff !important;
 }
 
@@ -202,7 +202,7 @@ html[data-theme="dark"] div.text-muted {
 }
 
 html[data-theme="dark"] .text-primary {
-  color: #60a5fa !important; /* Bright blue for dark mode */
+  color: #74d4bd !important; /* Bright blue for dark mode */
 }
 
 html[data-theme="dark"] .text-secondary {
@@ -260,8 +260,8 @@ html[data-theme="dark"] .dropdown-item {
 
 html[data-theme="dark"] .dropdown-item:hover,
 html[data-theme="dark"] .dropdown-item:focus {
-  background-color: rgba(59, 130, 246, 0.25) !important;
-  color: #93c5fd !important;
+  background-color: rgba(39, 121, 99, 0.25) !important;
+  color: #9bdfc8 !important;
 }
 
 html[data-theme="dark"] .btn-project-link {
@@ -271,62 +271,7 @@ html[data-theme="dark"] .btn-project-link {
 }
 
 html[data-theme="dark"] .btn-project-link:hover {
-  background: #3b82f6 !important;
+  background: #12695e !important;
   color: #ffffff !important;
-  border-color: #3b82f6 !important;
-}
-
-/* Footer CTA Card Buttons (Strict High Contrast in Both Light & Dark Themes) */
-.footer-cta-card .btn-cta-primary,
-html[data-theme="dark"] .footer-cta-card .btn-cta-primary,
-html[data-theme="light"] .footer-cta-card .btn-cta-primary {
-  background-color: #ffffff !important;
-  color: #0f172a !important;
-}
-
-.footer-cta-card .btn-cta-primary span,
-.footer-cta-card .btn-cta-primary i {
-  background: transparent !important;
-  color: #0f172a !important;
-}
-
-.footer-cta-card .btn-cta-primary:hover,
-html[data-theme="dark"] .footer-cta-card .btn-cta-primary:hover,
-html[data-theme="light"] .footer-cta-card .btn-cta-primary:hover {
-  background-color: #f1f5f9 !important;
-  color: #2563eb !important;
-}
-
-.footer-cta-card .btn-cta-primary:hover span,
-.footer-cta-card .btn-cta-primary:hover i {
-  background: transparent !important;
-  color: #2563eb !important;
-}
-
-.footer-cta-card .btn-cta-outline,
-html[data-theme="dark"] .footer-cta-card .btn-cta-outline,
-html[data-theme="light"] .footer-cta-card .btn-cta-outline {
-  background-color: rgba(255, 255, 255, 0.15) !important;
-  color: #ffffff !important;
-  border-color: rgba(255, 255, 255, 0.4) !important;
-}
-
-.footer-cta-card .btn-cta-outline span,
-.footer-cta-card .btn-cta-outline i {
-  background: transparent !important;
-  color: #ffffff !important;
-}
-
-.footer-cta-card .btn-cta-outline:hover,
-html[data-theme="dark"] .footer-cta-card .btn-cta-outline:hover,
-html[data-theme="light"] .footer-cta-card .btn-cta-outline:hover {
-  background-color: rgba(255, 255, 255, 0.3) !important;
-  color: #ffffff !important;
-  border-color: #ffffff !important;
-}
-
-.footer-cta-card .btn-cta-outline:hover span,
-.footer-cta-card .btn-cta-outline:hover i {
-  background: transparent !important;
-  color: #ffffff !important;
+  border-color: #12695e !important;
 }
